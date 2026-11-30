@@ -9,6 +9,18 @@ const armies=source.rosters.map(r=>({faction:'Imperium - Adeptus Astartes - '+r.
 const result=applyMarineChaptersWebsite(original,armies,source),units=result.units;
 const get=(chapter,name)=>{const u=units.find(u=>u.faction.endsWith(' - '+chapter)&&u.name===name&&u.marineChaptersWebsiteSource);assert.ok(u,chapter+': '+name);return u;};
 const profiles=u=>engine.buildTreeIndex(u).all.flatMap(n=>n.profiles||[]);
+
+test('all Chapter website overlays preserve source faction keywords instead of granting roster allegiance',()=>{
+ const factionTags=u=>[...new Set([...(u.keywords||[]),...(u.categories||[])].filter(k=>/^Faction:/i.test(k)))].sort();
+ for(const u of units.filter(u=>u.marineChaptersWebsiteSource&&u.name!=='Kaius Konorius')){
+  const raw=original.find(raw=>raw.selectionKey===u.selectionKey&&raw.faction===u.faction);
+  assert.ok(raw,u.faction+': '+u.name);
+  assert.deepEqual(factionTags(u),[...new Set(['Faction: Adeptus Astartes',...factionTags(raw)])].sort(),u.faction+': '+u.name);
+ }
+ for(const roster of source.rosters)assert.deepEqual(factionTags(get(roster.name,'Judiciar')),['Faction: Adeptus Astartes'],roster.name);
+ for(const [chapter,name]of [['Dark Angels',"Lion El'Jonson"],['Space Wolves','Bjorn the Fell-Handed'],['Ultramarines','Roboute Guilliman'],['Raven Guard','Kayvaan Shrike']])assert.ok(factionTags(get(chapter,name)).includes('Faction: '+chapter),name);
+ assert.deepEqual(factionTags(get('Ultramarines','Kaius Konorius')),['Faction: Adeptus Astartes','Faction: Ultramarines']);
+});
 test('all 635 roster sheets import every source model and weapon with valid default loadouts',()=>{
  assert.equal(result.summary.perFaction.reduce((n,f)=>n+f.listedSheets,0),635);assert.deepEqual(result.summary.unmatchedWeapons,[]);assert.deepEqual(result.summary.unmatchedEquipment,[]);
  for(const r of source.rosters){const faction='Imperium - Adeptus Astartes - '+r.name;for(const url of r.units){const s=source.units.find(s=>s.url===url),u=units.find(u=>u.faction===faction&&u.marineChaptersWebsiteSource?.url===url&&u.rosterSelectable!==false);assert.ok(u,url);assert.ok(result.armies.find(a=>a.faction===faction).allowedSelectionKeys.includes(u.selectionKey),url+": selectable");const ps=profiles(u);for(const p of ps.filter(p=>p.typeName==='Unit'))assert.ok(s.models.some(m=>JSON.stringify(m.characteristics)===JSON.stringify(p.characteristics)),url+': '+p.name);for(const w of s.weapons)assert.ok(ps.some(p=>p.name===w.name&&JSON.stringify(p.characteristics)===JSON.stringify(w.characteristics)),url+': '+w.name);for(const a of s.abilities)assert.ok(JSON.stringify(u.selectionTree).includes(a.name),url+': '+a.name);assert.deepEqual(engine.validateLoadout(u,engine.createDefaultRosterEntry(u)),[],url);}}

@@ -8,6 +8,26 @@ const original=readSpaceMarineUnits(require.resolve('../data/manual-rules/wh40k-
 const result=applyBloodAngelsWebsite(original,[],source),units=result.units;
 const get=name=>{const u=units.find(u=>u.faction.endsWith(' - Blood Angels')&&u.name===name);assert.ok(u,name);return u;};
 const profiles=u=>engine.buildTreeIndex(u).all.flatMap(n=>n.profiles||[]);
+
+test('Blood Angels roster availability never grants generic Marines a chapter keyword',()=>{
+ const factionTags=u=>[...new Set([...(u.keywords||[]),...(u.categories||[])].filter(k=>/^Faction:/i.test(k)))].sort();
+ for(const u of units.filter(u=>u.bloodAngelsWebsiteSource)){
+  const raw=original.find(raw=>raw.selectionKey===u.selectionKey&&raw.faction===u.faction);
+  assert.ok(raw,u.name+': source unit');
+  assert.deepEqual(factionTags(u),[...new Set(['Faction: Adeptus Astartes',...factionTags(raw)])].sort(),u.name+': faction keywords');
+ }
+ for(const name of ['Judiciar','Captain','Intercessor Squad','Drop Pod'])assert.deepEqual(factionTags(get(name)),['Faction: Adeptus Astartes'],name);
+ for(const name of ['Commander Dante','Chief Librarian Mephiston','Lemartes','Sanguinary Guard'])assert.ok(factionTags(get(name)).includes('Faction: Blood Angels'),name);
+ const army=require('../src/domain/army');
+ const target={type:'keyword',value:'Blood Angels'};
+ assert.equal(army.stratagemTargetMatches(target,get('Judiciar'),{}),false);
+ assert.equal(army.stratagemTargetMatches(target,get('Commander Dante'),{}),true);
+ const {tagsForUnit,limiterMatchesUnit}=require('../src/rulesets/enhancement-eligibility');
+ const chapterArmy={faction:get('Judiciar').faction};
+ assert.equal(tagsForUnit(get('Judiciar'),null,chapterArmy).has('blood angels'),false);
+ assert.equal(limiterMatchesUnit('BLOOD ANGELS model only.',get('Judiciar'),null,chapterArmy),false);
+ assert.equal(limiterMatchesUnit('BLOOD ANGELS model only.',get('Commander Dante'),null,chapterArmy),true);
+});
 test('all 111 source datasheets have current stats, weapons, rules and valid default loadouts',()=>{
  assert.equal(new Set(result.summary.updated).size,111);assert.deepEqual(result.summary.unmatchedModels,[]);assert.deepEqual(result.summary.unmatchedWeapons,[]);assert.deepEqual(result.summary.unmatchedEquipment,[]);
  for(const s of source.units){const u=units.find(u=>u.bloodAngelsWebsiteSource?.url===s.url&&u.rosterSelectable!==false);assert.ok(u,s.name);const ps=profiles(u);

@@ -1441,7 +1441,7 @@
         ...(member.configured?.abilities || []),
         ...(member.configured?.rules || []),
         ...(member.configured?.profiles || [])
-      ]),
+      ].map(effect => ({ ...effect, providerInstanceId: member.instanceId }))),
       ...(roster.enhancements || []).filter(item => memberIds.has(item.bearerInstanceId))
     ];
     const bodyguardInstanceId = group.kind === "attached"
@@ -2188,13 +2188,31 @@
     ctx.restore();
   }
 
-  function loadImageAsset(src) {
-    return new Promise(resolve => {
-      const image = new Image();
-      image.onload = () => resolve(image);
-      image.onerror = () => resolve(null);
-      image.src = src;
-    });
+  async function loadImageAsset(src) {
+    // Blob URLs inherit our origin, including in the Android asset WebView.
+    // Never draw an unverified image onto the final export canvas.
+    let objectUrl;
+    try {
+      const response = await fetch(src);
+      if (!response.ok) return null;
+      objectUrl = URL.createObjectURL(await response.blob());
+      return await new Promise(resolve => {
+        const image = new Image();
+        image.crossOrigin = "anonymous";
+        image.onload = () => {
+          try {
+            const probe = document.createElement("canvas");
+            probe.width = probe.height = 1;
+            probe.getContext("2d").drawImage(image, 0, 0, 1, 1);
+            probe.toDataURL("image/png");
+            resolve(image);
+          } catch { resolve(null); }
+        };
+        image.onerror = () => resolve(null);
+        image.src = objectUrl;
+      });
+    } catch { return null; }
+    finally { if (objectUrl) URL.revokeObjectURL(objectUrl); }
   }
 
   function returnToListsAfterGame() {

@@ -71,7 +71,13 @@ function updateUnit(original,s,source,diagnostics,options={}){
  const factionRules=require('../../data/manual-rules/wh40k-11e-space-marines-codex.json').armyRules||[];
  for(const name of [...s.core,...s.factionAbilities]){let existing;walk(original.selectionTree,n=>{existing=existing||(n.profiles||[]).find(p=>norm(p.name)===norm(name))||(n.rules||[]).find(p=>norm(p.name)===norm(name))});const rule=factionRules.find?.(r=>norm(r.name)===norm(name));root.profiles.push(ability(root.id,name,/^(LEADER|SUPPORT)$/.test(name)?s.attachments.map(a=>a.role+': '+a.names.join(', ')).join('\n'):rule?.description||existing?.characteristics?.Description||existing?.description||name));}
  root.profiles.push(ability(root.id,'Unit composition and wargear options',s.composition.join('\n\n')));
- const tags=[...s.keywords.map(k=>k.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())),'Faction: Adeptus Astartes','Faction: '+(options.chapter||'Blood Angels')];if(/\[Legends\]/.test(u.name))tags.push('Legends');u.keywords=tags;u.categories=tags;u.conditionalKeywords=[];
+ // Website snapshots omit faction keywords. Preserve the unit's BSData faction
+ // keywords; availability in a Chapter roster does not grant its keyword.
+ // Adeptus Astartes is common to these Marine datasheets (the source Drop Pod
+ // omits it); chapter-specific faction keywords must already exist in BSData.
+ const sourceFactionTags=[...(original.keywords||[]),...(original.categories||[])].filter(k=>/^Faction:\s*/i.test(k));
+ const factionTags=[...new Set(['Faction: Adeptus Astartes',...sourceFactionTags])];
+ const tags=[...new Set([...s.keywords.map(k=>k.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())),...factionTags])];if(/\[Legends\]/.test(u.name))tags.push('Legends');u.keywords=tags;u.categories=tags;u.conditionalKeywords=[];
  const has=k=>s.keywords.includes(k);u.roles={...u.roles,character:has('CHARACTER'),epicHero:has('EPIC HERO'),battleline:has('BATTLELINE'),dedicatedTransport:has('DEDICATED TRANSPORT'),leader:s.attachments.length>0,support:s.attachments.some(a=>a.role==='Supports')};
  u.rosterRules={...u.rosterRules,leaderTargetNames:s.attachments.flatMap(a=>a.names),leaderTargetSelectionKeys:[],leaderTargetPredicates:[],allowsAdditionalLeader:u.roles.support,mfmAttachmentRole:u.roles.support?'SUPPORT':u.roles.leader?'LEADER':null,mfmAttachmentSource:s.url};
  const sizeCosts=s.costs.map(t=>t.match(/^(\d+) models?\n(\d+) pts$/)).filter(Boolean).map(m=>({count:+m[1],points:+m[2]}));const extra=s.costs.map(t=>t.match(/^(\d+)(?:st|nd|rd|th)\+ in your army\n\+(\d+) pts$/)).find(Boolean);

@@ -11,7 +11,7 @@ require("../ui/army-runtime");
 test("live roster panels feed selected unit profiles back through static effect rendering", () => {
   for (const file of ["../ui/engine-app.js", "../mobile/ui/engine-app.js"]) {
     const source = fs.readFileSync(require.resolve(file), "utf8");
-    assert.match(source, /const effects = \[\s*\.\.\.selectedArmyAndDetachmentEffects\(\),\s*\.\.\.configuredEffectSources\(configured\),/);
+    assert.match(source, /const effects = \[\s*\.\.\.selectedArmyAndDetachmentEffects\(\),\s*\.\.\.configuredEffectSources\(configured\)\.map\(effect => \(\{ \.\.\.effect, providerInstanceId: rosterEntry\.instanceId \}\)\),/);
     assert.match(source, /function configuredEffectSources[\s\S]*configured\.profiles/);
     assert.match(source, /class="modifiedCharacteristic" title="Modified from base profile"/);
     assert.match(source, /const context = \{\s*instanceId: rosterEntry\.instanceId,\s*isBodyguard:/);

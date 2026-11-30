@@ -72,7 +72,7 @@ function kaius(faction, catalogue, rulesetId) {
   root.profiles=[{id:id+'-model',name:'Kaius Konorius',typeName:'Unit',characteristics:{}}];
   return {schemaVersion:1,id,selectionKey:catalogue+':'+id,name:'Kaius Konorius',faction,rulesetId,
     source:{catalogueId:catalogue,selectionCatalogueId:catalogue,sourceFile:'40k.app Ultramarines',targetId:id},
-    rosterSelectable:true,sourceDisposition:'priced-roster-unit',keywords:[],categories:[],categoryIds:[],conditionalKeywords:[],roles:{},
+    rosterSelectable:true,sourceDisposition:'priced-roster-unit',keywords:['Faction: Adeptus Astartes','Faction: Ultramarines'],categories:['Faction: Adeptus Astartes','Faction: Ultramarines'],categoryIds:[],conditionalKeywords:[],roles:{},
     rosterRules:{canBeWarlord:true,maxCopies:1,leaderTargetNames:[],leaderTargetSelectionKeys:[],leaderTargetPredicates:[]},
     composition:[{id,name:'Kaius Konorius',min:1,max:1,defaultCount:1,points:0,source:'self-model'}],compositionConstraints:[],pricing:{},selectionTree:root};
 }
@@ -132,7 +132,7 @@ function applyMarineChaptersWebsite(units, armies, source, rulesetId='wh40k-11e-
         let u=prepareTree(original,sheet); const s=sourceForPackage(sheet,u);
         attachModelSpecificInvulnerables(u,s);
         const before=diagnostics.updated.length;
-        u=updateUnit(u,s,source,diagnostics,{chapter:roster.name,sourceField:'marineChaptersWebsiteSource',modelFor,weaponKey});
+        u=updateUnit(u,s,source,diagnostics,{sourceField:'marineChaptersWebsiteSource',modelFor,weaponKey});
         if(roster.name==='Dark Angels'){
           const tags=new Set(u.keywords.map(norm)),grants=[];
           // Internal spelling alias used by the photographed enhancement limiter.

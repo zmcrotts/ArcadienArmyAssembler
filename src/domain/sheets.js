@@ -142,7 +142,7 @@ function extractWeaponEffects(effects = []) {
     return effectTextParts(effect).flatMap(text => staticEffectClauses(text).flatMap(clause =>
       extractWeaponEffectsFromText(clause, source).map(extractedEffect => ({
         ...extractedEffect,
-        bearerInstanceId: extractedEffect.scope === "bearer" ? effect?.bearerInstanceId || null : null
+        bearerInstanceId: extractedEffect.scope === "bearer" ? effect?.bearerInstanceId || effect?.providerInstanceId || null : null
       }))
     ));
   });
@@ -309,6 +309,7 @@ function weaponEffectScope(value) {
     .replace(/\s+equipped\s+by\b.*$/i, "")
     .replace(/^(?:the\s+)?bearer['’]s\s+/i, "")
     .replace(/^this\s+model['’]s\s+/i, "")
+    .replace(/^(?:this|that)\s+unit['’]s\s+/i, "")
     .replace(/\([^)]*\)/g, "")
     .replace(/\bPistols?\b/ig, "")
     .replace(/\b(?:melee|ranged|Psychic|Torrent|Pistol)\b/ig, "")
@@ -367,7 +368,9 @@ function bracketedWeaponKeywordEffects(text) {
       const prefix = text.slice(0, match.index);
       const clause = prefix.slice(Math.max(prefix.lastIndexOf("."), prefix.lastIndexOf(";")) + 1);
       const scope = /\b(?:this\s+model['’]s|(?:the\s+)?bearer['’]s|weapons?\s+equipped\s+by\s+(?:the\s+)?(?:bearer|wearer))\b/i.test(clause) ? "bearer" : "";
-      effects.push({ kind: "keyword", weaponType: scopedWeaponTypeBefore(prefix, effectWeaponType(text)), keyword, ...(scope ? { scope } : {}) });
+      const subject = clause.match(/(.+?)\s+(?:have|has|gain|gains)\s*$/i)?.[1];
+      const weaponScope = subject && /\bweapons?\b/i.test(subject) ? weaponEffectScope(subject) : null;
+      effects.push({ kind: "keyword", ...weaponScope, weaponType: scopedWeaponTypeBefore(prefix, effectWeaponType(text)), keyword, ...(scope ? { scope } : {}) });
     }
   }
   const seen = new Set();
@@ -487,6 +490,7 @@ function effectRequiresBattleState(text) {
     || /\bin\s+a\s+turn\s+in\s+which\b/i.test(text)
     || /\b(?:this|that)\s+(?:phase|turn|battle\s+round)\b/i.test(text)
     || /\b(?:is|becomes?|remains?)\s+active\b/i.test(text)
+    || /\bEmpowered\b/i.test(text)
     || /\bif\s+the\s+Waaagh!?'?s?\s+active\b/i.test(text)
     || /\bif\s+the\s+Waaagh!?\s+is\s+active\b/i.test(text)
     || /\bwhile\s+the\s+Waaagh!?\s+is\s+active\b/i.test(text)
@@ -1232,7 +1236,7 @@ function memberRuleEffects(records, document, memberIds) {
       ...asArray(configuredFor(record).abilities),
       ...asArray(configuredFor(record).rules),
       ...asArray(configuredFor(record).profiles)
-    ]),
+    ].map(effect => ({ ...effect, providerInstanceId: record.instanceId }))),
     ...enhancementRecords(document, memberIds)
   ];
 }

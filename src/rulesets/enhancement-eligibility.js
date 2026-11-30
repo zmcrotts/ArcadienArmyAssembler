@@ -64,9 +64,7 @@ function tagsForUnit(unit, detachmentId, army = null) {
   const tags = new Set();
   addTag(tags, unit.name);
   for (const keyword of unit.keywords || unit.categories || []) addTag(tags, keyword);
-  if (army && unit.source?.importedAsFaction === army.faction) {
-    addTag(tags, army.faction.split(" - ").at(-1));
-  }
+  // Being imported into an army's catalogue does not grant its faction keyword.
   for (const grant of unit.conditionalKeywords || []) {
     if ((grant.detachmentIds || []).includes(detachmentId)) addTag(tags, grant.keyword);
   }

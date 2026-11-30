@@ -75,7 +75,14 @@ try {
     throw "The APK was not signed with the permanent Arcadien release certificate."
   }
 
-  $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $releaseApk).Hash
+  $apkStream = [IO.File]::OpenRead($releaseApk)
+  $apkHasher = [Security.Cryptography.SHA256]::Create()
+  try {
+    $hash = [BitConverter]::ToString($apkHasher.ComputeHash($apkStream)).Replace("-", "")
+  } finally {
+    $apkStream.Dispose()
+    $apkHasher.Dispose()
+  }
   Write-Output "Signed Android release: $releaseApk"
   Write-Output "SHA-256: $hash"
 } finally {

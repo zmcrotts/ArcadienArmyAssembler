@@ -754,7 +754,7 @@ function currentArmyDefinition() {
 }
 
 function sectionForCurrentArmyUnit(unit) {
-  return catalogueSections.sectionForUnit(unit, armyEngine.effectiveKeywordsForEntry(unit, armyState));
+  return catalogueSections.sectionForUnit(unit, armyEngine.effectiveKeywordsForEntry(unit, armyState, currentArmyDefinition()));
 }
 
 function uniqueRules(rules) {
@@ -1658,7 +1658,7 @@ function renderArmyAssignments() {
   armyAssignments.innerHTML = `
     <label class="optionRow"><b>Warlord</b>
       <select id="warlordSelect"><option value="">Not selected</option>${renderRosterUnitOptions(roster, {
-        legalFor: item => Boolean(item.unitPackage.definition.rosterRules?.canBeWarlord)
+        legalFor: item => armyEngine.canSelectWarlord(item, armyState, currentArmyDefinition())
       })}</select>
     </label>
     ${leaders.map(leader => {
@@ -1670,8 +1670,8 @@ function renderArmyAssignments() {
             selectedId: assignment?.targetInstanceId,
             groupByLegality: true,
             legalFor: target => armyEngine.leaderCanTarget(
-              { selectionKey: leader.unitPackage.selectionKey, name: leader.unitPackage.name, rosterRules: leader.unitPackage.definition.rosterRules },
-              { selectionKey: target.unitPackage.selectionKey, name: target.unitPackage.name }
+              leader,
+              { selectionKey: target.unitPackage.selectionKey, name: target.unitPackage.name }, armyState, currentArmyDefinition()
             )
           })}
         </select>
@@ -1841,7 +1841,7 @@ function unitStratagemEligibilityEntry(rosterEntry, groupEntries = []) {
   return {
     ...rosterEntry,
     keywords: [...new Set(members.flatMap(item =>
-      armyEngine.effectiveKeywordsForEntry?.(item, armyState)
+      armyEngine.effectiveKeywordsForEntry?.(item, armyState, currentArmyDefinition())
       || item.unitPackage?.keywords
       || item.unitPackage?.definition?.keywords
       || []
@@ -1891,7 +1891,7 @@ function renderUnits() {
   const units = factionUnits()
     .filter(unitMatchesSearch);
 
-  for (const group of catalogueSections.groupUnits(units, unit => armyEngine.effectiveKeywordsForEntry(unit, armyState))) {
+  for (const group of catalogueSections.groupUnits(units, unit => armyEngine.effectiveKeywordsForEntry(unit, armyState, currentArmyDefinition()))) {
     if (!group.units.length) continue;
     const section = document.createElement("details");
     section.className = "unitSection";
@@ -1938,7 +1938,7 @@ function renderUnits() {
 
 function unitMatchesSearch(unit) {
   if (!searchText) return true;
-  const effectiveKeywords = armyEngine.effectiveKeywordsForEntry?.(unit, armyState) || unit.keywords || [];
+  const effectiveKeywords = armyEngine.effectiveKeywordsForEntry?.(unit, armyState, currentArmyDefinition()) || unit.keywords || [];
   const configuredRules = unit.defaultSummary?.configured?.rules || [];
   const haystack = [
     unit.name,
@@ -2667,13 +2667,13 @@ function showRosterEntry(rosterEntry) {
     : [];
   const effects = [
     ...selectedArmyAndDetachmentEffects(),
-    ...configuredEffectSources(configured),
+    ...configuredEffectSources(configured).map(effect => ({ ...effect, providerInstanceId: rosterEntry.instanceId })),
     ...attachedGroupEffects(attachedGroup),
     ...assignedEnhancementsForRosterEntry(rosterEntry)
   ];
   const ruleLookup = buildRuleLookup(configured, effects, currentArmyDefinition());
   const isBodyguard = Boolean(attachedGroup && (attachedGroup.bodyguard?.instanceId || attachedGroup.memberInstanceIds?.[0]) === rosterEntry.instanceId);
-  const effectiveKeywords = armyEngine.effectiveKeywordsForEntry?.(rosterEntry, armyState) || unit.keywords || unit.definition.keywords || [];
+  const effectiveKeywords = armyEngine.effectiveKeywordsForEntry?.(rosterEntry, armyState, currentArmyDefinition()) || unit.keywords || unit.definition.keywords || [];
 
   details.innerHTML = `
     <h3>${sizePrefix}${escapeHtml(configuredRosterUnitName(rosterEntry))} <span class="pts">${formatEntryPoints(rosterEntry)}</span></h3>
@@ -2786,7 +2786,7 @@ function renderAttachedConfigured(groupEntries) {
         ...(configured.rules || []),
         ...(configured.profiles || []),
         ...assignedEnhancementsForRosterEntry(rosterEntry)
-      ];
+      ].map(effect => ({ ...effect, providerInstanceId: rosterEntry.instanceId }));
     })
   ];
   for (const rosterEntry of groupEntries) {
@@ -2835,7 +2835,7 @@ function attachedGroupEffects(group) {
         ...(configured.abilities || []),
         ...(configured.rules || []),
         ...(configured.profiles || [])
-      ];
+      ].map(effect => ({ ...effect, providerInstanceId: rosterEntry.instanceId }));
     });
 }
 
@@ -2919,7 +2919,7 @@ function renderUnitAssignments(rosterEntry) {
       <summary>Unit Assignments</summary>
       <div>
         ${assignment.showWarlord ? `<label class="assignmentRow">
-          <span><b>Warlord</b><small>${armyEngine.canSelectWarlord({ roles: definition.roles, rosterRules: definition.rosterRules, alliedFor: unit.alliedFor }) ? "Eligible" : "Selection will produce a warning"}</small></span>
+          <span><b>Warlord</b><small>${armyEngine.canSelectWarlord(rosterEntry, armyState, currentArmyDefinition()) ? "Eligible" : "Selection will produce a warning"}</small></span>
           <input class="warlordToggle" data-instance-id="${escapeHtml(rosterEntry.instanceId)}" type="checkbox" ${assignment.isWarlord ? "checked" : ""}>
         </label>` : ""}
         ${definition.roles?.leader ? `
@@ -2932,8 +2932,8 @@ function renderUnitAssignments(rosterEntry) {
                 selectedId: assignment.leaderAssignment?.targetInstanceId,
                 groupByLegality: true,
                 legalFor: target => armyEngine.leaderCanTarget(
-                  { selectionKey: unit.selectionKey, name: unit.name, rosterRules: definition.rosterRules },
-                  { selectionKey: target.unitPackage.selectionKey, name: target.unitPackage.name }
+                  rosterEntry,
+                  { selectionKey: target.unitPackage.selectionKey, name: target.unitPackage.name }, armyState, currentArmyDefinition()
                 )
               })}
             </select>
@@ -2948,8 +2948,8 @@ function renderUnitAssignments(rosterEntry) {
                 .filter(Boolean), {
                 groupByLegality: true,
                 legalFor: leader => armyEngine.leaderCanTarget(
-                  { selectionKey: leader.unitPackage.selectionKey, name: leader.unitPackage.name, rosterRules: leader.unitPackage.definition.rosterRules },
-                  { selectionKey: unit.selectionKey, name: unit.name }
+                  leader,
+                  { selectionKey: unit.selectionKey, name: unit.name }, armyState, currentArmyDefinition()
                 )
               })}
             </select>
@@ -4220,7 +4220,7 @@ function currentRosterDocumentUncached() {
       configuredModels: engine.getConfiguredModels,
       configuredUnitName: engine.getConfiguredUnitName,
       unitSizeState: engine.getUnitSizeState,
-      effectiveKeywords: item => armyEngine.effectiveKeywordsForEntry(item, armyState),
+      effectiveKeywords: item => armyEngine.effectiveKeywordsForEntry(item, armyState, currentArmyDefinition()),
       selectedDetachment: armyEngine.selectedDetachment,
       selectedDetachments: armyEngine.selectedDetachments
     }

@@ -66,7 +66,9 @@ function enhancementAvailable(enhancement, armyState) {
   return selected.some(detachmentId => (enhancement.detachmentIds || []).includes(detachmentId));
 }
 
-function canSelectWarlord(entry, armyState = null) {
+function canSelectWarlord(entry, armyState = null, armyDefinition = null) {
+  if (!entry) return false;
+  entry = normalizeRosterEntries([entry], armyState, armyDefinition)[0];
   const rules = entry?.rosterRules || {};
   const conditional = (rules.warlordDetachmentIds || []).some(id => selectedDetachmentIds(armyState).includes(id));
   return Boolean((rules.canBeWarlord || conditional) && entry?.roles?.character && !entry?.alliedFor);
@@ -76,8 +78,9 @@ function normalizeTargetName(value) {
   return String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
-function leaderCanTarget(leader, target) {
+function leaderCanTarget(leader, target, armyState = null, armyDefinition = null) {
   if (!leader || !target) return false;
+  leader = normalizeRosterEntries([leader], armyState, armyDefinition)[0];
   const rules = leader.rosterRules || {};
   if ((rules.leaderTargetSelectionKeys || []).includes(target.selectionKey)) return true;
   const targetName = normalizeTargetName(target.name);
@@ -95,7 +98,7 @@ function leaderCanTarget(leader, target) {
   );
 }
 
-function effectiveKeywordsForEntry(item, armyState) {
+function effectiveKeywordsForEntry(item, armyState, armyDefinition = null) {
   const definition = item?.definition || item?.unitPackage?.definition || {};
   const selectedIds = new Set(selectedDetachmentIds(armyState));
   const keywords = new Map((item?.keywords || item?.unitPackage?.keywords || definition.keywords || definition.categories || [])
@@ -112,7 +115,16 @@ function effectiveKeywordsForEntry(item, armyState) {
     }
     if (grant.keyword) keywords.set(normalizeTargetName(grant.keyword), grant.keyword);
   }
+  if (assignedUpgradeNames(item, armyState, armyDefinition).includes("flyboss")) keywords.set("character", "Character");
   return [...keywords.values()];
+}
+
+function assignedUpgradeNames(item, armyState, armyDefinition) {
+  const instanceId = item?.instanceId || item?.entry?.instanceId;
+  return (armyState?.enhancements || []).filter(assignment => assignment.bearerInstanceId === instanceId)
+    .map(assignment => (armyDefinition?.enhancements || []).find(enhancement => enhancement.id === assignment.enhancementId))
+    .filter(Boolean).filter(enhancement => enhancementAvailable(enhancement, armyState))
+    .map(enhancement => normalizeTargetName(enhancement.name).replace(/ upgrade$/, ""));
 }
 
 function normalizeKeyword(value) {
@@ -221,16 +233,23 @@ function eligibleStratagemsForEntry(armyDefinition, armyState, item) {
     : stratagemDescriptionTargetMatches(stratagem.description, item, armyState));
 }
 
-function normalizeRosterEntries(rosterEntries, armyState = null) {
+function normalizeRosterEntries(rosterEntries, armyState = null, armyDefinition = null) {
   return (rosterEntries || []).map(item => {
     const definition = item.definition || item.unitPackage?.definition || {};
     const keywords = [...new Set([
-      ...effectiveKeywordsForEntry(item, armyState),
+      ...effectiveKeywordsForEntry(item, armyState, armyDefinition),
       ...selectedGodBlessings(item, definition)
     ])];
     const roles = { ...(item.roles || definition.roles || {}) };
     if (keywords.some(keyword => normalizeTargetName(keyword) === "battleline")) roles.battleline = true;
     if (keywords.some(keyword => normalizeTargetName(keyword) === "character")) roles.character = true;
+    const upgrades = assignedUpgradeNames(item, armyState, armyDefinition);
+    const rosterRules = { ...(item.rosterRules || definition.rosterRules || {}) };
+    if (upgrades.includes("flyboss")) rosterRules.canBeWarlord = true;
+    if (upgrades.includes("kaptin s hat")) {
+      roles.leader = true;
+      rosterRules.leaderTargetNames = [...new Set([...(rosterRules.leaderTargetNames || []), "Flash Gitz"])];
+    }
     return {
       split: item.entry?.split || item.split || null,
       displayName: (item.name || item.unitPackage?.name || definition.name || "Unknown unit") + (item.entry?.split ? " · Squad " + item.entry.split.label + item.entry.split.half + " (paired with " + item.entry.split.label + (item.entry.split.half === "A" ? "B" : "A") + ")" : ""),
@@ -242,7 +261,7 @@ function normalizeRosterEntries(rosterEntries, armyState = null) {
       roles,
       categories: [...new Set([...(item.categories || definition.categories || []), ...keywords])],
       keywords,
-      rosterRules: item.rosterRules || definition.rosterRules || {},
+      rosterRules,
       alliedFor: item.alliedFor || item.unitPackage?.alliedFor || null
     };
   });
@@ -265,7 +284,7 @@ function selectedGodBlessings(item, definition) {
 }
 
 function getEnhancementStates(armyDefinition, armyState, rosterEntries) {
-  const entries = normalizeRosterEntries(rosterEntries, armyState);
+  const entries = normalizeRosterEntries(rosterEntries, armyState, armyDefinition);
   const assignments = armyState?.enhancements || [];
   return (armyDefinition?.enhancements || [])
     .filter(item => enhancementAvailable(item, armyState))
@@ -314,8 +333,8 @@ function selectionKeyMatchesAny(selectionKey, eligibleSelectionKeys = []) {
 }
 
 function getUnitAssignmentState(armyDefinition, armyState, rosterEntries, rosterEntry) {
-  const entries = normalizeRosterEntries(rosterEntries, armyState);
-  const selected = normalizeRosterEntries([rosterEntry], armyState)[0] || entries.find(entry => entry.instanceId === rosterEntry?.instanceId);
+  const entries = normalizeRosterEntries(rosterEntries, armyState, armyDefinition);
+  const selected = normalizeRosterEntries([rosterEntry], armyState, armyDefinition)[0] || entries.find(entry => entry.instanceId === rosterEntry?.instanceId);
   if (!selected) {
     return {
       showWarlord: false,
@@ -629,7 +648,7 @@ function isNativeSummonedDaemon(armyDefinition, entry) {
 }
 
 function validateRosterLegality(armyDefinition, armyState, rosterEntries, options = {}) {
-  const entries = normalizeRosterEntries(rosterEntries, armyState);
+  const entries = normalizeRosterEntries(rosterEntries, armyState, armyDefinition);
   const byInstance = new Map(entries.map(entry => [entry.instanceId, entry]));
   const warnings = [];
   const detachments = selectedDetachments(armyDefinition, armyState);
@@ -884,7 +903,7 @@ function enhancementPointsByBearer(armyDefinition, armyState) {
 }
 
 function getRosterPresentation(armyDefinition, armyState, rosterEntries, options = {}) {
-  const entries = normalizeRosterEntries(rosterEntries, armyState);
+  const entries = normalizeRosterEntries(rosterEntries, armyState, armyDefinition);
   const byInstance = new Map(entries.map(entry => [entry.instanceId, entry]));
   const enhancementPoints = enhancementPointsByBearer(armyDefinition, armyState);
   const displayPoints = entry => Number(entry?.points || 0) + Number(enhancementPoints.get(entry?.instanceId) || 0);
