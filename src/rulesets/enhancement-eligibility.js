@@ -167,11 +167,10 @@ function applyEnhancementEligibilityRestrictions(units, armies) {
     ...army,
     enhancements: (army.enhancements || []).map(enhancement => {
       const limiter = explicitLimiter(enhancement);
-      if (!limiter) return enhancement;
       const eligibleSelectionKeys = (enhancement.eligibleSelectionKeys || []).filter(selectionKey => {
         const unit = unitsByKey.get(selectionKey);
-        return unit && (enhancement.detachmentIds || [])
-          .some(detachmentId => limiterMatchesUnit(limiter, unit, detachmentId, army));
+        return unit && !unit.rosterRules?.cannotHaveEnhancements && (!limiter || (enhancement.detachmentIds || [])
+          .some(detachmentId => limiterMatchesUnit(limiter, unit, detachmentId, army)));
       });
       const removed = (enhancement.eligibleSelectionKeys || []).length - eligibleSelectionKeys.length;
       if (removed > 0) {

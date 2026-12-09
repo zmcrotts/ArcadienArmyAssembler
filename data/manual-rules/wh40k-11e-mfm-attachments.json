@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "source": "https://mfm.warhammer-community.com/en",
-  "version": "1.4",
-  "generatedAt": "2026-09-08T04:10:58.549863Z",
+  "source": "https://40k-rules.warhammer-community.com/en",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:56:40.528934Z",
   "factions": [
     {
       "name": "Adepta Sororitas",
       "slug": "adepta-sororitas",
-      "url": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "url": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "attachments": [
         {
           "unitName": "AESTRED THURGA AND AGATHAE DOLAN",
@@ -148,9 +148,78 @@
       ]
     },
     {
+      "name": "Adeptus Custodes",
+      "slug": "adeptus-custodes",
+      "url": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
+      "attachments": [
+        {
+          "unitName": "BLADE CHAMPION",
+          "role": "LEADER",
+          "targets": [
+            "CUSTODIAN GUARD SODALITY",
+            "CUSTODIAN WARDENS",
+            "SENTINEL GUARD SODALITY"
+          ]
+        },
+        {
+          "unitName": "SHIELD-CAPTAIN",
+          "role": "LEADER",
+          "targets": [
+            "CUSTODIAN GUARD SODALITY",
+            "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
+            "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
+            "CUSTODIAN WARDENS",
+            "SAGITTARUM CUSTODIANS SODALITY",
+            "SENTINEL GUARD SODALITY"
+          ]
+        },
+        {
+          "unitName": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR",
+          "role": "LEADER",
+          "targets": [
+            "ALLARUS CUSTODIANS",
+            "AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS",
+            "AQUILON TERMINATORS WITH SOLARITE POWER TALONS"
+          ]
+        },
+        {
+          "unitName": "SHIELD-CAPTAIN ON DAWNEAGLE JETBIKE",
+          "role": "LEADER",
+          "targets": [
+            "GYRFALCON JETBIKE SODALITY",
+            "VERTUS PRAETORS"
+          ]
+        },
+        {
+          "unitName": "TRAJANN VALORIS",
+          "role": "LEADER",
+          "targets": [
+            "ALLARUS CUSTODIANS",
+            "AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS",
+            "AQUILON TERMINATORS WITH SOLARITE POWER TALONS",
+            "CUSTODIAN GUARD SODALITY",
+            "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
+            "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
+            "CUSTODIAN WARDENS",
+            "SAGITTARUM CUSTODIANS SODALITY",
+            "SENTINEL GUARD SODALITY"
+          ]
+        },
+        {
+          "unitName": "KNIGHT-CENTURA",
+          "role": "SUPPORT",
+          "targets": [
+            "PROSECUTOR SQUAD",
+            "VIGILATOR SQUAD",
+            "WITCHSEEKER SQUAD"
+          ]
+        }
+      ]
+    },
+    {
       "name": "Adeptus Mechanicus",
       "slug": "adeptus-mechanicus",
-      "url": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "url": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "attachments": [
         {
           "unitName": "CYBERNETICA DATASMITH",
@@ -231,7 +300,7 @@
     {
       "name": "Aeldari",
       "slug": "aeldari",
-      "url": "https://mfm.warhammer-community.com/en/aeldari",
+      "url": "https://40k-rules.warhammer-community.com/en/aeldari",
       "attachments": [
         {
           "unitName": "ASURMEN",
@@ -381,6 +450,13 @@
           ]
         },
         {
+          "unitName": "TROUPE MASTER",
+          "role": "LEADER",
+          "targets": [
+            "TROUPE"
+          ]
+        },
+        {
           "unitName": "THE VISARCH",
           "role": "SUPPORT",
           "targets": [
@@ -398,13 +474,6 @@
           "targets": [
             "YNNARI INCUBI",
             "YNNARI KABALITE WARRIORS"
-          ]
-        },
-        {
-          "unitName": "TROUPE MASTER",
-          "role": "LEADER",
-          "targets": [
-            "TROUPE"
           ]
         },
         {
@@ -432,7 +501,7 @@
     {
       "name": "Astra Militarum",
       "slug": "astra-militarum",
-      "url": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "url": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "attachments": [
         {
           "unitName": "CADIAN CASTELLAN",
@@ -575,13 +644,15 @@
     {
       "name": "Black Templars",
       "slug": "black-templars",
-      "url": "https://mfm.warhammer-community.com/en/black-templars",
+      "url": "https://40k-rules.warhammer-community.com/en/black-templars",
       "attachments": [
         {
           "unitName": "CASTELLAN",
           "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
@@ -632,6 +703,8 @@
           "role": "LEADER",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD"
@@ -642,6 +715,7 @@
           "role": "LEADER",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
@@ -658,15 +732,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -677,7 +749,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -686,11 +759,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -698,7 +771,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -706,7 +779,8 @@
           "role": "SUPPORT",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -728,6 +802,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -735,7 +810,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -744,7 +819,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -758,7 +834,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -769,7 +846,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -790,7 +876,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -800,7 +885,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -811,7 +896,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -834,7 +920,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -846,19 +932,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -871,31 +945,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -906,11 +975,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         }
       ]
@@ -918,7 +986,7 @@
     {
       "name": "Blood Angels",
       "slug": "blood-angels",
-      "url": "https://mfm.warhammer-community.com/en/blood-angels",
+      "url": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "attachments": [
         {
           "unitName": "ASTORATH",
@@ -935,8 +1003,16 @@
             "COMPANY HEROES",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
+          ]
+        },
+        {
+          "unitName": "BLOOD ANGELS CHAPLAIN WITH JUMP PACK",
+          "role": "LEADER",
+          "targets": [
+            "ASSAULT INTERCESSORS WITH JUMP PACKS",
+            "DEATH COMPANY MARINES WITH JUMP PACKS",
+            "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
           ]
         },
         {
@@ -952,8 +1028,7 @@
           "unitName": "DEATH COMPANY CAPTAIN",
           "role": "LEADER",
           "targets": [
-            "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES"
+            "DEATH COMPANY MARINES"
           ]
         },
         {
@@ -976,13 +1051,12 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -994,15 +1068,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -1013,7 +1085,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1022,11 +1095,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -1034,7 +1107,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1042,7 +1115,8 @@
           "role": "SUPPORT",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -1064,6 +1138,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -1071,7 +1146,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -1080,7 +1155,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -1094,7 +1170,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -1105,7 +1182,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -1126,7 +1212,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -1136,7 +1221,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1147,7 +1232,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1170,7 +1256,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -1182,19 +1268,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -1205,14 +1279,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1223,7 +1296,9 @@
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SCOUT SQUAD",
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -1234,7 +1309,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1247,31 +1323,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -1282,11 +1353,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         }
       ]
@@ -1294,7 +1364,7 @@
     {
       "name": "Chaos Daemons",
       "slug": "chaos-daemons",
-      "url": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "url": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "attachments": [
         {
           "unitName": "BLOODMASTER",
@@ -1429,13 +1499,13 @@
     {
       "name": "Chaos Knights",
       "slug": "chaos-knights",
-      "url": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "url": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "attachments": []
     },
     {
       "name": "Chaos Space Marines",
       "slug": "chaos-space-marines",
-      "url": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "url": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "attachments": [
         {
           "unitName": "ABADDON THE DESPOILER",
@@ -1614,13 +1684,13 @@
     {
       "name": "Chaos Titan Legions",
       "slug": "chaos-titan-legions",
-      "url": "https://mfm.warhammer-community.com/en/chaos-titan-legions",
+      "url": "https://40k-rules.warhammer-community.com/en/chaos-titan-legions",
       "attachments": []
     },
     {
       "name": "Dark Angels",
       "slug": "dark-angels",
-      "url": "https://mfm.warhammer-community.com/en/dark-angels",
+      "url": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "attachments": [
         {
           "unitName": "ASMODAI",
@@ -1632,8 +1702,7 @@
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1642,12 +1711,12 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1670,8 +1739,7 @@
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1680,11 +1748,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1712,15 +1780,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -1731,7 +1797,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1740,11 +1807,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -1752,7 +1819,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1760,7 +1827,8 @@
           "role": "SUPPORT",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -1782,6 +1850,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -1789,7 +1858,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -1798,7 +1867,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -1812,7 +1882,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -1823,7 +1894,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -1844,7 +1924,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -1854,7 +1933,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1865,7 +1944,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1888,7 +1968,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -1900,19 +1980,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -1923,14 +1991,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -1941,7 +2008,9 @@
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SCOUT SQUAD",
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -1952,7 +2021,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -1965,31 +2035,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -2000,11 +2065,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         }
       ]
@@ -2012,7 +2076,7 @@
     {
       "name": "Death Guard",
       "slug": "death-guard",
-      "url": "https://mfm.warhammer-community.com/en/death-guard",
+      "url": "https://40k-rules.warhammer-community.com/en/death-guard",
       "attachments": [
         {
           "unitName": "BIOLOGUS PUTRIFIER",
@@ -2102,7 +2166,7 @@
     {
       "name": "Deathwatch",
       "slug": "deathwatch",
-      "url": "https://mfm.warhammer-community.com/en/deathwatch",
+      "url": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "attachments": [
         {
           "unitName": "WATCH CAPTAIN ARTEMIS",
@@ -2131,15 +2195,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -2150,7 +2212,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -2159,11 +2222,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -2171,7 +2234,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -2179,7 +2242,8 @@
           "role": "SUPPORT",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -2201,6 +2265,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -2208,7 +2273,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -2217,7 +2282,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -2231,7 +2297,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -2242,7 +2309,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -2263,7 +2339,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -2273,7 +2348,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -2284,7 +2359,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -2307,7 +2383,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -2319,19 +2395,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -2342,14 +2406,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -2360,7 +2423,9 @@
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SCOUT SQUAD",
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -2371,7 +2436,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -2384,31 +2450,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -2419,11 +2480,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         }
       ]
@@ -2431,7 +2491,7 @@
     {
       "name": "Drukhari",
       "slug": "drukhari",
-      "url": "https://mfm.warhammer-community.com/en/drukhari",
+      "url": "https://40k-rules.warhammer-community.com/en/drukhari",
       "attachments": [
         {
           "unitName": "ARCHON",
@@ -2484,7 +2544,7 @@
     {
       "name": "Emperor's Children",
       "slug": "emperors-children",
-      "url": "https://mfm.warhammer-community.com/en/emperors-children",
+      "url": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "attachments": [
         {
           "unitName": "LORD EXULTANT",
@@ -2523,7 +2583,7 @@
     {
       "name": "Genestealer Cults",
       "slug": "genestealer-cults",
-      "url": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "url": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "attachments": [
         {
           "unitName": "ABOMINANT",
@@ -2544,7 +2604,7 @@
         },
         {
           "unitName": "BENEFICTUS",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ACOLYTE HYBRIDS WITH AUTOPISTOLS",
             "ACOLYTE HYBRIDS WITH HAND FLAMERS",
@@ -2632,7 +2692,7 @@
     {
       "name": "Grey Knights",
       "slug": "grey-knights",
-      "url": "https://mfm.warhammer-community.com/en/grey-knights",
+      "url": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "attachments": [
         {
           "unitName": "BROTHER-CAPTAIN",
@@ -2703,7 +2763,7 @@
     {
       "name": "Imperial Agents",
       "slug": "imperial-agents",
-      "url": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "url": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "attachments": [
         {
           "unitName": "INQUISITOR",
@@ -2811,13 +2871,13 @@
     {
       "name": "Imperial Knights",
       "slug": "imperial-knights",
-      "url": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "url": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "attachments": []
     },
     {
       "name": "Leagues of Votann",
       "slug": "leagues-of-votann",
-      "url": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "url": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "attachments": [
         {
           "unitName": "BEREHK STORNBRÖW",
@@ -2877,7 +2937,7 @@
     {
       "name": "Necrons",
       "slug": "necrons",
-      "url": "https://mfm.warhammer-community.com/en/necrons",
+      "url": "https://40k-rules.warhammer-community.com/en/necrons",
       "attachments": [
         {
           "unitName": "CHRONOMANCER",
@@ -2993,7 +3053,7 @@
     {
       "name": "Orks",
       "slug": "orks",
-      "url": "https://mfm.warhammer-community.com/en/orks",
+      "url": "https://40k-rules.warhammer-community.com/en/orks",
       "attachments": [
         {
           "unitName": "BANNERNOB",
@@ -3026,6 +3086,7 @@
             "BOYZ",
             "BREAKA BOYZ",
             "FLASH GITZ",
+            "LOOTAS",
             "MEK GUNZ",
             "NOBZ",
             "TANKBUSTAS"
@@ -3044,6 +3105,7 @@
           "role": "LEADER",
           "targets": [
             "BOYZ",
+            "LOOTAS",
             "MEK GUNZ",
             "NOBZ",
             "TANKBUSTAS"
@@ -3069,6 +3131,7 @@
           "targets": [
             "BOYZ",
             "FLASH GITZ",
+            "LOOTAS",
             "MEK GUNZ",
             "NOBZ",
             "TANKBUSTAS"
@@ -3095,7 +3158,9 @@
           "targets": [
             "BOYZ",
             "BREAKA BOYZ",
+            "BURNA BOYZ",
             "FLASH GITZ",
+            "LOOTAS",
             "NOBZ",
             "TANKBUSTAS"
           ]
@@ -3143,7 +3208,7 @@
     {
       "name": "Space Marines",
       "slug": "space-marines",
-      "url": "https://mfm.warhammer-community.com/en/space-marines",
+      "url": "https://40k-rules.warhammer-community.com/en/space-marines",
       "attachments": [
         {
           "unitName": "ANCIENT",
@@ -3154,15 +3219,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -3173,7 +3236,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3182,11 +3246,11 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
+            "COMPANY HEROES",
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -3194,7 +3258,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3202,7 +3266,8 @@
           "role": "SUPPORT",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -3224,6 +3289,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -3231,7 +3297,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -3240,7 +3306,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -3254,7 +3321,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3265,7 +3333,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -3286,7 +3363,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -3296,7 +3372,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3307,7 +3383,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3330,7 +3407,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -3342,19 +3419,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -3365,14 +3430,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3383,7 +3447,9 @@
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SCOUT SQUAD",
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3394,7 +3460,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3407,31 +3474,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3442,11 +3504,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3458,21 +3519,12 @@
           ]
         },
         {
-          "unitName": "PEDRO KANTOR",
-          "role": "LEADER",
-          "targets": [
-            "BLADEGUARD VETERAN SQUAD",
-            "COMPANY HEROES",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
           "unitName": "TOR GARADON",
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD"
           ]
         },
@@ -3489,7 +3541,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD"
           ]
         },
@@ -3503,7 +3556,7 @@
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3511,9 +3564,12 @@
           "role": "LEADER",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "COMPANY HEROES",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "INFERNUS SQUAD",
-            "TACTICAL SQUAD"
+            "STERNGUARD VETERAN SQUAD",
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3530,13 +3586,18 @@
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
-            "COMPANY HEROES",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "VICTRIX HONOUR GUARD",
-            "WARDENS OF ULTRAMAR"
+            "VANGUARD VETERAN SQUAD"
+          ]
+        },
+        {
+          "unitName": "CATO SICARIUS",
+          "role": "LEADER",
+          "targets": [
+            "VICTRIX HONOUR GUARD"
           ]
         },
         {
@@ -3553,30 +3614,52 @@
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
+            "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
-          "unitName": "MARNEUS CALGAR IN ARMOUR OF ANTILOCHUS",
+          "unitName": "KAIUS KONORIUS",
+          "role": "SUPPORT",
+          "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
+            "STERNGUARD VETERAN SQUAD",
+            "VANGUARD VETERAN SQUAD",
+            "VICTRIX HONOUR GUARD"
+          ]
+        },
+        {
+          "unitName": "MARNEUS CALGAR",
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
             "COMPANY HEROES",
-            "ERADICATOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TERMINATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INFERNUS SQUAD",
             "INTERCESSOR SQUAD",
-            "TACTICAL SQUAD",
+            "STERNGUARD VETERAN SQUAD",
             "TERMINATOR ASSAULT SQUAD",
             "TERMINATOR SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
+          ]
+        },
+        {
+          "unitName": "WARDENS OF ULTRAMAR",
+          "role": "SUPPORT",
+          "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
+            "INTERCESSOR SQUAD",
+            "STERNGUARD VETERAN SQUAD",
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3588,7 +3671,7 @@
             "COMPANY HEROES",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3597,41 +3680,20 @@
           "targets": [
             "OUTRIDER SQUAD"
           ]
-        },
-        {
-          "unitName": "URIEL VENTRIS",
-          "role": "LEADER",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "COMPANY HEROES",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD",
-            "VICTRIX HONOUR GUARD"
-          ]
-        },
-        {
-          "unitName": "WARDENS OF ULTRAMAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
-          ]
         }
       ]
     },
     {
       "name": "Space Wolves",
       "slug": "space-wolves",
-      "url": "https://mfm.warhammer-community.com/en/space-wolves",
+      "url": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "attachments": [
         {
           "unitName": "ARJAC ROCKFIST",
           "role": "LEADER",
           "targets": [
+            "TERMINATOR ASSAULT SQUAD",
+            "TERMINATOR SQUAD",
             "WOLF GUARD TERMINATORS"
           ]
         },
@@ -3639,8 +3701,10 @@
           "unitName": "IRON PRIEST",
           "role": "LEADER",
           "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
             "BLOOD CLAWS",
             "GREY HUNTERS",
+            "INTERCESSOR SQUAD",
             "WOLF GUARD HEADTAKERS"
           ]
         },
@@ -3648,6 +3712,8 @@
           "unitName": "LOGAN GRIMNAR",
           "role": "LEADER",
           "targets": [
+            "TERMINATOR ASSAULT SQUAD",
+            "TERMINATOR SQUAD",
             "WOLF GUARD TERMINATORS"
           ]
         },
@@ -3655,8 +3721,11 @@
           "unitName": "NJAL STORMCALLER",
           "role": "LEADER",
           "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "BLOOD CLAWS",
             "GREY HUNTERS",
+            "INTERCESSOR SQUAD",
             "WOLF GUARD HEADTAKERS"
           ]
         },
@@ -3672,8 +3741,11 @@
           "unitName": "ULRIK THE SLAYER",
           "role": "LEADER",
           "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "BLOOD CLAWS",
             "GREY HUNTERS",
+            "INTERCESSOR SQUAD",
             "WOLF GUARD HEADTAKERS"
           ]
         },
@@ -3681,8 +3753,11 @@
           "unitName": "WOLF GUARD BATTLE LEADER",
           "role": "LEADER",
           "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "BLOOD CLAWS",
             "GREY HUNTERS",
+            "INTERCESSOR SQUAD",
             "WOLF GUARD HEADTAKERS"
           ]
         },
@@ -3690,8 +3765,11 @@
           "unitName": "WOLF PRIEST",
           "role": "LEADER",
           "targets": [
+            "ASSAULT INTERCESSOR SQUAD",
+            "BLADEGUARD VETERAN SQUAD",
             "BLOOD CLAWS",
             "GREY HUNTERS",
+            "INTERCESSOR SQUAD",
             "WOLF GUARD HEADTAKERS"
           ]
         },
@@ -3704,15 +3782,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -3723,7 +3799,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3743,6 +3820,7 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
@@ -3750,7 +3828,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD",
+            "VANGUARD VETERAN SQUAD",
             "VICTRIX HONOUR GUARD"
           ]
         },
@@ -3759,7 +3837,8 @@
           "role": "LEADER",
           "targets": [
             "AGGRESSOR SQUAD",
-            "ERADICATOR SQUAD",
+            "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+            "ERADICATOR SQUAD WITH MELTA RIFLES",
             "HEAVY INTERCESSOR SQUAD",
             "INDOMITOR KILL TEAM"
           ]
@@ -3773,7 +3852,8 @@
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
             "SCOUT SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3784,7 +3864,16 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
+          ]
+        },
+        {
+          "unitName": "CAPTAIN ON BIKE",
+          "role": "LEADER",
+          "targets": [
+            "OUTRIDER SQUAD",
+            "RAVENWING BLACK KNIGHTS"
           ]
         },
         {
@@ -3805,7 +3894,6 @@
             "BLADEGUARD VETERAN SQUAD",
             "CRUSADER SQUAD",
             "DEATH COMPANY MARINES",
-            "DEATH COMPANY MARINES WITH BOLT RIFLES",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "FORTIS KILL TEAM",
@@ -3815,7 +3903,7 @@
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3826,7 +3914,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3849,7 +3938,7 @@
         },
         {
           "unitName": "JUDICIAR",
-          "role": "LEADER",
+          "role": "SUPPORT",
           "targets": [
             "ASSAULT INTERCESSOR SQUAD",
             "BLADEGUARD VETERAN SQUAD",
@@ -3861,19 +3950,7 @@
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
-          ]
-        },
-        {
-          "unitName": "JUDICIAR",
-          "role": "SUPPORT",
-          "targets": [
-            "ASSAULT INTERCESSOR SQUAD",
-            "BLADEGUARD VETERAN SQUAD",
-            "INFERNUS SQUAD",
-            "INTERCESSOR SQUAD",
-            "STERNGUARD VETERAN SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
@@ -3884,14 +3961,13 @@
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         },
         {
@@ -3902,7 +3978,9 @@
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
+            "SCOUT SQUAD",
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3913,7 +3991,8 @@
             "DEATHWING KNIGHTS",
             "DEATHWING TERMINATOR SQUAD",
             "TERMINATOR ASSAULT SQUAD",
-            "TERMINATOR SQUAD"
+            "TERMINATOR SQUAD",
+            "WOLF GUARD TERMINATORS"
           ]
         },
         {
@@ -3926,31 +4005,26 @@
             "CRUSADER SQUAD",
             "DEATHWATCH VETERANS",
             "DECIMUS KILL TEAM",
+            "DESOLATION SQUAD",
             "FORTIS KILL TEAM",
             "HELLBLASTER SQUAD",
             "INFERNUS SQUAD",
             "INNER CIRCLE COMPANIONS",
             "INTERCESSOR SQUAD",
             "STERNGUARD VETERAN SQUAD",
-            "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "SWORD BRETHREN SQUAD"
           ]
         },
         {
           "unitName": "LIEUTENANT IN PHOBOS ARMOUR",
           "role": "SUPPORT",
           "targets": [
+            "ELIMINATOR SQUAD",
             "INCURSOR SQUAD",
             "INFILTRATOR SQUAD",
             "REIVER SQUAD",
-            "SPECTRUS KILL TEAM"
-          ]
-        },
-        {
-          "unitName": "LIEUTENANT IN REIVER ARMOUR",
-          "role": "SUPPORT",
-          "targets": [
-            "REIVER SQUAD"
+            "SPECTRUS KILL TEAM",
+            "WOLF SCOUTS"
           ]
         },
         {
@@ -3961,11 +4035,10 @@
             "CRUSADER SQUAD",
             "DECIMUS KILL TEAM",
             "DESOLATION SQUAD",
-            "DEVASTATOR SQUAD",
             "FORTIS KILL TEAM",
             "INTERCESSOR SQUAD",
             "SWORD BRETHREN SQUAD",
-            "TACTICAL SQUAD"
+            "VANGUARD VETERAN SQUAD"
           ]
         }
       ]
@@ -3973,7 +4046,7 @@
     {
       "name": "T'au Empire",
       "slug": "tau-empire",
-      "url": "https://mfm.warhammer-community.com/en/tau-empire",
+      "url": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "attachments": [
         {
           "unitName": "CADRE FIREBLADE",
@@ -4054,7 +4127,7 @@
     {
       "name": "Thousand Sons",
       "slug": "thousand-sons",
-      "url": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "url": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "attachments": [
         {
           "unitName": "AHRIMAN",
@@ -4116,13 +4189,13 @@
     {
       "name": "Titan Legions",
       "slug": "titan-legions",
-      "url": "https://mfm.warhammer-community.com/en/titan-legions",
+      "url": "https://40k-rules.warhammer-community.com/en/titan-legions",
       "attachments": []
     },
     {
       "name": "Tyranids",
       "slug": "tyranids",
-      "url": "https://mfm.warhammer-community.com/en/tyranids",
+      "url": "https://40k-rules.warhammer-community.com/en/tyranids",
       "attachments": [
         {
           "unitName": "BROODLORD",
@@ -4192,7 +4265,7 @@
     {
       "name": "World Eaters",
       "slug": "world-eaters",
-      "url": "https://mfm.warhammer-community.com/en/world-eaters",
+      "url": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "attachments": [
         {
           "unitName": "KHÂRN THE BETRAYER",
@@ -4232,75 +4305,6 @@
           "targets": [
             "EIGHTBOUND",
             "EXALTED EIGHTBOUND"
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Adeptus Custodes",
-      "slug": "adeptus-custodes",
-      "url": "https://mfm.warhammer-community.com/en/adeptus-custodes",
-      "attachments": [
-        {
-          "unitName": "BLADE CHAMPION",
-          "role": "LEADER",
-          "targets": [
-            "CUSTODIAN GUARD SODALITY",
-            "CUSTODIAN WARDENS",
-            "SENTINEL GUARD SODALITY"
-          ]
-        },
-        {
-          "unitName": "SHIELD-CAPTAIN",
-          "role": "LEADER",
-          "targets": [
-            "CUSTODIAN GUARD SODALITY",
-            "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
-            "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
-            "CUSTODIAN WARDENS",
-            "SAGITTARUM CUSTODIANS SODALITY",
-            "SENTINEL GUARD SODALITY"
-          ]
-        },
-        {
-          "unitName": "SHIELD-CAPTAIN IN ALLARUS TERMINATOR ARMOUR",
-          "role": "LEADER",
-          "targets": [
-            "ALLARUS CUSTODIANS",
-            "AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS",
-            "AQUILON TERMINATORS WITH SOLARITE POWER TALONS"
-          ]
-        },
-        {
-          "unitName": "SHIELD-CAPTAIN ON DAWNEAGLE JETBIKE",
-          "role": "LEADER",
-          "targets": [
-            "GYRFALCON JETBIKE SODALITY",
-            "VERTUS PRAETORS"
-          ]
-        },
-        {
-          "unitName": "TRAJANN VALORIS",
-          "role": "LEADER",
-          "targets": [
-            "ALLARUS CUSTODIANS",
-            "AQUILON TERMINATORS WITH SOLARITE POWER GAUNTLETS",
-            "AQUILON TERMINATORS WITH SOLARITE POWER TALONS",
-            "CUSTODIAN GUARD SODALITY",
-            "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
-            "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
-            "CUSTODIAN WARDENS",
-            "SAGITTARUM CUSTODIANS SODALITY",
-            "SENTINEL GUARD SODALITY"
-          ]
-        },
-        {
-          "unitName": "KNIGHT-CENTURA",
-          "role": "SUPPORT",
-          "targets": [
-            "PROSECUTOR SQUAD",
-            "VIGILATOR SQUAD",
-            "WITCHSEEKER SQUAD"
           ]
         }
       ]

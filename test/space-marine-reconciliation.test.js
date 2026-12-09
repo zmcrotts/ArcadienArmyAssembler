@@ -18,7 +18,7 @@ test('all current Marine size/copy bands and paid wargear rows reconcile', () =>
   assert.deepEqual(report.defaults, []);
   assert.deepEqual(report.failures, []);
   assert.deepEqual(report.gearFailures, []);
-  assert.equal(report.summary.paidWargearRows, 51);
+  assert.equal(report.summary.paidWargearRows, 77);
   assert.deepEqual(report.missing.map(i => i.change.unitName), ['KAIUS KONORIUS']);
 });
 test('standard Chaplain costs 60 in all twelve chapter catalogues', () => {
@@ -38,7 +38,7 @@ test('storm shield costs scale with squad size, including the sergeant', () => {
   for (const size of [5, 10]) {
     const e = l.setUnitSize(u, l.createDefaultRosterEntry(u), size);
     const calculated = calculateEntryPoints(u, e);
-    assert.equal(calculated.points - calculated.applied[0].value, size * 5);
+    assert.equal(calculated.points - calculated.applied[0].value, size * 10);
     assert.deepEqual(l.validateLoadout(u, e), []);
   }
 });
@@ -51,7 +51,7 @@ test('Wolf Scout bundle labels resolve actual six- and twelve-model squads', () 
   }
 });
 test('new Victrix defaults and solo Calgar use current MFM composition', () => {
-  for (const [name, size, points] of [['Victrix Honour Guard', 3, 120], ['Marneus Calgar in Armour of Antilochus', 1, 180]]) {
+  for (const [name, size, points] of [['Victrix Honour Guard', 3, 120], ['Marneus Calgar in Armour of Antilochus', 1, 200]]) {
     const u = unit(name), e = l.createDefaultRosterEntry(u);
     assert.equal(l.getUnitSizeState(u, e).current, size);
     assert.equal(cost(u, e), points);

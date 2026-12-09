@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "name": "Local 11e Core Stratagems",
-  "version": "faction-pack-update-2026-08-26",
-  "updatedAt": "2026-08-26",
+  "version": "december-dataslate-1.7",
+  "updatedAt": "2026-12-09",
   "notes": [
     "Recovered from Codex chat screenshots supplied by the user after installer data loss.",
     "These records are the current core stratagem set shown in those screenshots."
@@ -17,7 +17,9 @@
       "phase": "Any phase",
       "legend": "A great commander can bend even the vagaries of fate and fortune to their will, the better to ensure victory.",
       "description": "<b>WHEN:</b> Any phase, just after you make one of the following rolls for a friendly unit or model: Advance roll; Charge roll; Damage roll; Hazard roll; Hit roll; Save roll; Wound roll; a roll to determine the number of attacks generated with a weapon.<br><br><b>TARGET:</b> That unit or model.<br><br><b>EFFECT:</b> You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll, excluding charge rolls, which you must re-roll in full.",
-      "target": { "type": "any" }
+      "target": {
+        "type": "any"
+      }
     },
     {
       "id": "core-epic-challenge",
@@ -28,7 +30,10 @@
       "phase": "Fight phase",
       "legend": "The legends of the 41st millennium are replete with deadly duels between mighty champions.",
       "description": "<b>WHEN:</b> Fight phase, just after a friendly CHARACTER unit is selected to fight.<br><br><b>TARGET:</b> That CHARACTER unit.<br><br><b>EFFECT:</b> Select one CHARACTER model in your unit. Until the end of the phase, that model's melee weapons have the [PRECISION] ability.",
-      "target": { "type": "keyword", "value": "CHARACTER" }
+      "target": {
+        "type": "keyword",
+        "value": "CHARACTER"
+      }
     },
     {
       "id": "core-insane-bravery",
@@ -39,7 +44,9 @@
       "phase": "Command phase",
       "legend": "Indifferent to their own survival, these warriors hold their ground against seemingly impossible odds.",
       "description": "<b>WHEN:</b> Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit.<br><br><b>TARGET:</b> That unit.<br><br><b>EFFECT:</b> That battle-shock roll is automatically successful.<br><br><b>RESTRICTIONS:</b> You cannot use this stratagem more than once per battle.",
-      "target": { "type": "any" }
+      "target": {
+        "type": "any"
+      }
     },
     {
       "id": "core-explosives",
@@ -50,7 +57,19 @@
       "phase": "Shooting phase",
       "legend": "Priming grenades or other explosives, these warriors draw back and hurl death into the enemy's midst.",
       "description": "<b>WHEN:</b> Your Shooting phase.<br><br><b>TARGET:</b> One friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn.<br><br><b>EFFECT:</b> Resolve the following sequence:<br>1. Select one EXPLOSIVES/GRENADES model in your unit.<br>2. Select one unengaged enemy unit within 8\" of and visible to that model.<br>3. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound (06.02).",
-      "target": { "op": "OR", "operands": [{ "type": "keyword", "value": "EXPLOSIVES" }, { "type": "keyword", "value": "GRENADES" }] }
+      "target": {
+        "op": "OR",
+        "operands": [
+          {
+            "type": "keyword",
+            "value": "EXPLOSIVES"
+          },
+          {
+            "type": "keyword",
+            "value": "GRENADES"
+          }
+        ]
+      }
     },
     {
       "id": "core-crushing-impact",
@@ -61,7 +80,19 @@
       "phase": "Charge phase",
       "legend": "In extremis, armoured vehicles and rampaging monsters can use their sheer size as a weapon, ramming and crushing enemies beneath their colossal bulk, though doing so risks sustaining damage in return.",
       "description": "<b>WHEN:</b> Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move.<br><br><b>TARGET:</b> That MONSTER/VEHICLE unit.<br><br><b>EFFECT:</b> Resolve the following sequence:<br>1. Select one enemy unit engaged with your unit.<br>2. Select one model in your unit engaged with that enemy unit.<br>3. Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound, to a maximum of 6 mortal wounds per unit.",
-      "target": { "op": "OR", "operands": [{ "type": "keyword", "value": "MONSTER" }, { "type": "keyword", "value": "VEHICLE" }] }
+      "target": {
+        "op": "OR",
+        "operands": [
+          {
+            "type": "keyword",
+            "value": "MONSTER"
+          },
+          {
+            "type": "keyword",
+            "value": "VEHICLE"
+          }
+        ]
+      }
     },
     {
       "id": "core-rapid-ingress",
@@ -72,7 +103,15 @@
       "phase": "Movement phase",
       "legend": "Be it cunning strategy, potent technology or supernatural ritual, there are many means by which a commander may hasten their warriors' onset.",
       "description": "<b>WHEN:</b> End of your opponent's Movement phase.<br><br><b>TARGET:</b> One friendly unit that is in strategic reserves, excluding AIRCRAFT.<br><br><b>EFFECT:</b> Your unit makes an ingress move (20.04).<br><br><b>RESTRICTIONS:</b> You cannot use this stratagem during the first battle round.",
-      "target": { "op": "NOT", "operands": [{ "type": "keyword", "value": "AIRCRAFT" }] }
+      "target": {
+        "op": "NOT",
+        "operands": [
+          {
+            "type": "keyword",
+            "value": "AIRCRAFT"
+          }
+        ]
+      }
     },
     {
       "id": "core-fire-overwatch",
@@ -83,7 +122,15 @@
       "phase": "Movement phase",
       "legend": "A hail of fire can drive back advancing foes.",
       "description": "<b>WHEN:</b> End of your opponent's Movement phase.<br><br><b>TARGET:</b> One friendly unengaged unit, excluding TITANIC units.<br><br><b>EFFECT:</b> Your unit shoots using snap shooting.",
-      "target": { "op": "NOT", "operands": [{ "type": "keyword", "value": "TITANIC" }] }
+      "target": {
+        "op": "NOT",
+        "operands": [
+          {
+            "type": "keyword",
+            "value": "TITANIC"
+          }
+        ]
+      }
     },
     {
       "id": "core-snap-shooting",
@@ -93,7 +140,9 @@
       "turn": "Either player's turn",
       "phase": "As specified",
       "description": "<b>ELIGIBLE IF:</b> As stated in the rule allowing this shooting type.<br><br><b>EFFECT:</b> Your unit shoots as described in Making Attacks (04).<br><br><b>WHILE SHOOTING:</b><br>- You can only target one visible enemy unit within 24&quot; of your unit, and only if it is an eligible target.<br>- Each attack only hits on an unmodified hit roll of 6, irrespective of the attacking weapon's BS characteristic or any modifiers.<br>- You cannot re-roll hit rolls.<br><br><b>AFTER SHOOTING:</b> Until the end of the phase, your unit is not eligible to start an action.",
-      "target": { "type": "any" }
+      "target": {
+        "type": "any"
+      }
     },
     {
       "id": "core-smokescreen",
@@ -104,7 +153,10 @@
       "phase": "Shooting phase",
       "legend": "Even the most skilled marksmen struggle to hit targets veiled by billowing screens of smoke.",
       "description": "<b>WHEN:</b> Start of your opponent's Shooting phase.<br><br><b>TARGET:</b> One friendly SMOKE unit.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08).",
-      "target": { "type": "keyword", "value": "SMOKE" }
+      "target": {
+        "type": "keyword",
+        "value": "SMOKE"
+      }
     },
     {
       "id": "core-heroic-intervention",
@@ -115,7 +167,28 @@
       "phase": "Charge phase",
       "legend": "Voices raised in furious war cries, your warriors surge forth to meet the enemy's onslaught head-on.",
       "description": "<b>WHEN:</b> End of your opponent's Charge phase.<br><br><b>TARGET:</b> One friendly unengaged unit within 12&quot; of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.<br><br><b>EFFECT:</b> Resolve a charge with your unit (11.02). While doing so, before making the charge roll, you must select one of the following modes:<br><br><b>Leap to Defend!</b> When selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance.<br><br><b>Into the Fray (+1CP):</b> When making the charge roll, if the result is greater than 6 after modifiers, change it to 6. When selecting charge targets, you can select any enemy units within 6&quot; of your unit and within the maximum distance.",
-      "target": { "op": "OR", "operands": [{ "op": "NOT", "operands": [{ "type": "keyword", "value": "VEHICLE" }] }, { "type": "keyword", "value": "CHARACTER" }, { "type": "keyword", "value": "WALKER" }] }
+      "target": {
+        "op": "OR",
+        "operands": [
+          {
+            "op": "NOT",
+            "operands": [
+              {
+                "type": "keyword",
+                "value": "VEHICLE"
+              }
+            ]
+          },
+          {
+            "type": "keyword",
+            "value": "CHARACTER"
+          },
+          {
+            "type": "keyword",
+            "value": "WALKER"
+          }
+        ]
+      }
     },
     {
       "id": "core-counteroffensive",
@@ -126,14 +199,18 @@
       "phase": "Fight phase",
       "legend": "In close-quarters combat, the slightest hesitation can leave an opening for a swift foe to exploit.",
       "description": "<b>WHEN:</b> Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks.<br><br><b>TARGET:</b> One friendly unit that is eligible to fight.<br><br><b>EFFECT:</b> Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04).",
-      "target": { "type": "any" }
+      "target": {
+        "type": "any"
+      }
     }
   ],
   "coreRules": [
     {
       "id": "core-cleave",
       "name": "Cleave",
-      "alias": ["CLEAVE"],
+      "alias": [
+        "CLEAVE"
+      ],
       "description": "This ability takes the form [CLEAVE X]. Each time you gather attack dice for a melee weapon with this ability, add X additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down).",
       "source": "Codex: Orks (2026)",
       "sourceKind": "core-rule-update"
@@ -141,7 +218,9 @@
     {
       "id": "core-hunter",
       "name": "Hunter",
-      "alias": ["HUNTER"],
+      "alias": [
+        "HUNTER"
+      ],
       "description": "Hunter profiles can only target units with the keywords specified after the colon.",
       "source": "Codex: Orks (2026)",
       "sourceKind": "core-rule-update"
@@ -152,6 +231,796 @@
       "description": "If a rule allows a unit to be eligible to declare a charge after disembarking from a TRANSPORT model that made a normal move that turn, that unit makes an assault disembark move (18.06) for that disembarkation instead of a disembark move. If a rule allows a unit to disembark from a TRANSPORT model that made an advance move that turn, that unit makes a shock disembark move (18.07) for that disembarkation instead of a disembark move.",
       "source": "Universal Rules Updates v1.1, page 1",
       "sourceKind": "core-rule-update"
+    },
+    {
+      "id": "dec2026-000",
+      "name": "Errata: Chapter Approved Mission Deck, Determined Acquisition Primary Mission",
+      "description": "Any Battle Round Condition: Change to: ‘You control one or more objectives that you did not control at the start of the turn (excluding your home objective).’\nSecond Battle Round Onwards Condition: Change to: ‘For each objective you control (excluding your home objective).’",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-001",
+      "name": "FAQ: On layouts that have a terrain area 6\" from a battlefield edge, can a unit come in 6\" from the battlefield edge via strategic reserves and start the Plunder action for that terrain area, or contest that objective?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-002",
+      "name": "FAQ: When using the Punishment Primary Mission, can I condemn an enemy Aircraft unit?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-003",
+      "name": "Errata: 01.02.06",
+      "description": "Add:\n\n▪ A unit must be split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units).  If a rule states a specific starting strength of the split units, but this is not possible based on the number of models in the unit being split (e.g. due to attached Leader/Support models), split the unit as stated above.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-004",
+      "name": "Errata: 09.07.02 Desperate Escape and Moving Through Models",
+      "description": "When you select a unit to make a fall-back move, if that unit has an ability that allows models in that unit to move through all types of model, you do not need to select the desperate escape mode for models in that unit to move through enemy models.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-005",
+      "name": "Errata: 12.08 - Consolidation Move, After Moving Section, Ongoing Consolidation",
+      "description": "Change to:\n\nEach model that started this move engaged with an enemy unit must still be engaged with that enemy unit. If one or more enemy units engaged with your unit have not been selected to fight this phase, your opponent must select each of those units, one at a time; when each is selected, it becomes eligible to fight and is selected to fight",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-006",
+      "name": "Errata: 13.09 - Change to First Bullet Point",
+      "description": "Change to: 'That model has the INFANTRY/BEASTS/SWARM keyword and is within a terrain area that contains one or more light/dense terrain features.'",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-007",
+      "name": "Errata: 17.01 Moving Monsters And Vehicles Update",
+      "description": "Change to:\nEach time you make a normal or advance move with a unit, MONSTER/VEHICLE models in that unit can be moved through friendly and enemy models (excluding enemy MONSTER/VEHICLE models).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-008",
+      "name": "Errata: 17.03 - Change to First Sentence",
+      "description": "Add the following to the first sentence: '(excluding attacks made with [BLAST] weapons)'.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-010",
+      "name": "Errata: 18.05 EMERGENCY DISEMBARK MOVE, While Moving Section Update",
+      "description": "Change to:\nWHILE MOVING: Set up each model in your unit:Wholly within the set-up distance of that TRANSPORT, and within 3” of that TRANSPORT if possible.Or: If the above is not possible while remaining unengaged, set up that model wholly within the set-up distance of that TRANSPORT, within 3” of that TRANSPORT if possible, and engaged.Each model that cannot be set up in this way is destroyed.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-011",
+      "name": "Errata: 24.18 [IGNORES COVER] Update",
+      "description": "Change to:\nWhen an [Ignores Cover] attack targets a unit:\nIf that unit has Stealth, [Ignores Cover] has no effect.\nOtherwise, that unit cannot have the benefit of cover against that attack (13.08), including from other rules that give a model or unit the benefit of cover.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-012",
+      "name": "Errata: Add new ‘SOLID TERRAIN’ section after the Designer’s Note",
+      "description": "SOLID TERRAIN \n\nIf a terrain feature has the Solid rule (13.11), as dense terrain features do, a model cannot end a move such that any part of it is through any enclosed part of that terrain feature that is 3\" or less from ground level – not even through small openings such as doors and windows. This ensures that protruding elements of models cannot be used to circumvent the visibility restrictions of the Solid rule.\n\nTo clarify for the Battlefields: Armageddon terrain set, the highlighted areas on the following images are considered to be enclosed.’",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-013",
+      "name": "Errata: CP Generated by a Warlord",
+      "description": "When a rule states that 'At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP.' you do not gain the 1CP while your WARLORD is destroyed.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-014",
+      "name": "Errata: Desperate Escape Test Updates",
+      "description": "Second example added, and the following section updated:\n\nIf a stratagem or ability instructs a unit to make a Desperate Escape test, that unit:\nMust use the desperate escape mode when it is selected to make a fall-back move.\nMust make one hazard roll for each model in that unit.\nMust make a battle-shock roll.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-015",
+      "name": "Errata: Drawing a Line",
+      "description": "When a rule tells you to draw a line, unless otherwise stated:That line has no thickness.That line must be straight.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-016",
+      "name": "Errata: Grenades Stratagem",
+      "description": "The Grenade Stratagem is the same as the Explosives stratagem.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-017",
+      "name": "Errata: Replacing One Model with Another",
+      "description": "When a rule tells you to place one model where another model was, or to replace one model with another:\nMark the point on the battlefield beneath the centre of the base of the model to be replaced (or its central axis, for a unit with FRAME).\nPlace the other model so that the centre of its base (or its central axis, for a unit with FRAME) is directly over that point.\nIf you cannot do the above because you would need to place one model on top of another model, or because you would need to place a model overhanging the battlefield edge, instead place the new model as close as possible to that point.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-018",
+      "name": "Errata: SUPER-HEAVY WALKER Update",
+      "description": "24.35 SUPER-HEAVY WALKER Update\nChange to:\nEach time a unit with this ability makes a normal, advance or fall-back move: \n\n▪ Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height. \n▪ Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-019",
+      "name": "Errata: Tank Shock Stratagem",
+      "description": "The Tank Shock Stratagem is the same as the Crushing Impact stratagem.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-020",
+      "name": "FAQ: Aerialists ability allows you to get into a transport even though they disembarked a transport this turn?",
+      "description": "Yes, as the unit embarking is not making a normal, advance or fall-back move as part of this embarkation.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-021",
+      "name": "FAQ: After using an ability that increases the CP cost of a stratagem, if my opponent does not have the necessary CP available for the selected stratagem, what happens?",
+      "description": "No CP are spent and that stratagem's effects are not resolved (but that stratagem still counts as having been used this phase).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-022",
+      "name": "FAQ: After using an ability that increases the CP cost of a stratagem, must my opponent continue to use the selected stratagem at the increased cost if they have the necessary CP available?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-023",
+      "name": "FAQ: Are models that are within the boundary of a terrain area, but not on the ground floor of a terrain area (e.g. overhanging parts of FRAME VEHICLES or models on terrain features that are within that terrain area) within that terrain area?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-024",
+      "name": "FAQ: Are Upgrades enhancements?",
+      "description": "Yes, Upgrades are a type of enhancement (but not all enhancements are Upgrades).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-025",
+      "name": "FAQ: A unit cannot normally embark in a turn it was set up (e.g. because it disembarked from a TRANSPORT earlier that turn). Can a stratagem/ability overrule this restriction?",
+      "description": "Yes, if the stratagem/ability explicitly states this (e.g. the Venom's Aerialists ability). Otherwise, no.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-026",
+      "name": "FAQ: Can a model be within range of a weapon if it is not visible",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-027",
+      "name": "FAQ: Can an attached unit be given an Upgrade?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-028",
+      "name": "FAQ: Can an Epic Hero unit form an attached unit with a unit that has an enhancement?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-029",
+      "name": "FAQ: Can a unit be controlling more than one objective at once?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-030",
+      "name": "FAQ: Can a unit have both an Upgrade and an enhancement?",
+      "description": "No, units are prevented from having two enhancements, and Upgrades are enhancements.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-031",
+      "name": "FAQ: Can a unit that used the rapid disembark mode this turn (e.g. using a Trukk's Pilin' Out ability) be targeted with the Heroic Intervention stratagem?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-032",
+      "name": "FAQ: Can I group or allocate a wound to a destroyed model?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-033",
+      "name": "FAQ: Can I select a unit to shoot or fight if it doesn't have melee or ranged weapons?",
+      "description": "Yes, it just makes no attacks and then the fight type or shoot type is resolved.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-034",
+      "name": "FAQ: Can I use a stratagem that specifically targets a stated number of units (e.g. 'two') when I have fewer than that number of eligible units to target?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-035",
+      "name": "FAQ: Can I use the Insane Bravery stratagem on a battle-shocked unit?",
+      "description": "No, as a unit's controlling player cannot target that unit with stratagems (01.07).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-036",
+      "name": "FAQ: Do a unit's abilities continue to function while they are embarked within a TRANSPORT?",
+      "description": "Yes, within the restrictions specified by the ability itself.  Embarked units are Not On The Battlefield (01.02.04), so any ability requiring visibility or measurement to another unit will fail.\n\nExample: Azrael is attached to an Intercessor Squad unit and embarked within a TRANSPORT, and that TRANSPORT is making a shooting attack using the Firing Deck ability.  While Azrael's Supreme Grand Master ability is still technically active, it will have no effect, as the requirements of the ability are not met (the ability affects 'weapons equipped by models' in Azrael's unit, and for the purposes of Firing Deck, the TRANSPORT itself is equipped with those weapons instead).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-037",
+      "name": "FAQ: Does an Arkanyst Evaluator's Science Guild Support ability give that model Lone Operative if the only other unit within 3\" is another Arkanyst Evaluator?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-038",
+      "name": "FAQ: Does my model or unit become engaged while moving through a enemy units engagement range during a move?",
+      "description": "No",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-039",
+      "name": "FAQ: Does the limit to the combined points value of my units in strategic reserves only apply until the start of the first battle round?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-040",
+      "name": "FAQ: Does vertical movement in a unit that has taken to the skies count towards the distance a model has used for the purposes of [Heavy]?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-041",
+      "name": "FAQ: Do models destroyed when a unit is out of coherency count for mission objectives?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-042",
+      "name": "FAQ: Do rules that affect a keyword include multi-word keywords that contain that keyword? For example, would rules that affect Commissar units affect a unit that has the Commissar Graves keyword?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-043",
+      "name": "FAQ: How do modifiers to the charge roll (or to the maximum distance of the charge move, such as Take to the Skies) affect the selection of charge targets?",
+      "description": "A charging unit may only select charge targets that are within the maximum distance of their charge roll, including any modifiers. If such a modifier occurs after selecting a charge target and causes that charge target to no longer be within the maximum distance, the charging unit would then select new targets (Target No Longer Eligible Or Viable, 04.03.03). \n\nExample: A unit's charge roll is 7\", and that unit has a datasheet ability which adds 1 to charge rolls: that charge's maximum distance is 8\", so you can select charge targets within 8\".\n\nExample: A FLYING unit chooses to take to the skies and rolls a charge roll of 9\"; that charge's maximum distance is 7\" (9\" minus the 2\" from taking to the skies), so you can select charge targets within 7\".",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-044",
+      "name": "FAQ: How many mortals do you take from Hazardous tests for a combined vehicle/monster and Infantry unit",
+      "description": "The roll would be all at once and it would be 1 MW per fail",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-045",
+      "name": "FAQ: If a stratagem contains a section that carries an additional CP cost (such as the Into the Fray option of Heroic Intervention), is that additional cost considered to be a modifier?",
+      "description": "No, a stratagem that costs 1CP and is making use of an optional +1CP section has an original cost of 2CP.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-046",
+      "name": "FAQ: I failed hazard rolls from [Hazardous] weapons, do those mortal wounds have to be allocated to the models with the [Hazardous] weapons?",
+      "description": "No, you allocate the mortal wounds to the unit as per Mortal Wounds(06.02). (This represents Bob the guardsmen picking up his fallen squad mates plasma gun or that the twisting power of James the Chaos Sorcerer pulling his followers into the warp.)",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-047",
+      "name": "FAQ: If an ability places my unit in strategic reserves and says that my unit must make an ingress move in this/my next Movement phase, can that unit make an ingress move in my first turn?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-048",
+      "name": "FAQ: If an ability says that when my unit arrives from strategic reserves, I treat the battle round number as being one higher than it is, can the unit using that ability make an ingress move in my first turn?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-049",
+      "name": "FAQ: If an attached unit with a Character model contains a bodyguard unit with an enhancement, and that bodyguard unit is destroyed, does the Character model still have the benefit of the enhancement?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-050",
+      "name": "FAQ: If a rule allows my unit to pile-in or consolidate an extra distance in the Fight phase, when can I use that rule?",
+      "description": "For pile-in moves, during the Pile-in step(12.02), and for consolidation moves, during the Consolidate step(12.07) of the Fight phase.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-051",
+      "name": "FAQ: If a rule modifies how far a unit or model can move during a pile-in move or consolidation move does it also change the distance of the target units?",
+      "description": "No",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-052",
+      "name": "FAQ: If a rule refers to an 'objective marker', does this mean an 'objective'?",
+      "description": "Yes (excluding rules in the Core Rules)'.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-053",
+      "name": "FAQ: If a rule says a unit auto passes Desperate Escape tests does that mean it would auto pass the hazard rolls from a desperate escape move?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-054",
+      "name": "FAQ: If a rule says a unit can embark into a Transport in a turn that unit disembarked, does this ignore the core rules restriction on embarking in a turn that unit made a set up move (see 18.02)?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-055",
+      "name": "FAQ: If a rule says my unit must make a hazard roll does every model in the unit make a hazard roll?",
+      "description": "No, the unit would make 1 single hazard roll.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-056",
+      "name": "FAQ: If a rule's effect lasts until the end of a specific part of the battle (e.g. until the end of the phase, until the end of the turn), is that rule still in effect at the end of that part of the battle?",
+      "description": "Yes. For example, if an ability gave a unit +1 OC until the end of the turn, at the end of the turn, that unit would still have +1 OC. That unit would not have +1 OC at the start of the next turn.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-057",
+      "name": "FAQ: If a unit becomes battle-shocked after starting an action does it stop performing that action?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-058",
+      "name": "FAQ: If a unit has a rule that allows it to start an action when it is battle-shocked can it also continue doing that action if it becomes battle-shocked after starting an action?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-059",
+      "name": "FAQ: If a unit makes any disembark move in a turn (i.e. Disembark move, Emergency Disembark move etc.) has it disembarked that turn?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-060",
+      "name": "FAQ: If a weapon has a [Rapid Fire] ability that includes a random number – e.g. [Rapid Fire D6+3] – is the +3 a modifier, and can I use the Command Re-roll stratagem to re-roll that dice?",
+      "description": "The +3 is not a modifier, and you can use the Command Re-roll stratagem to re-roll that dice, as it is a roll to determine the number of attacks generated with a weapon.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-061",
+      "name": "FAQ: If a weapon has a [Rapid Fire] ability that includes a random number – e.g. [Rapid Fire D6+3] – is the +3 a modifier, and can I use the Command Re-roll stratagem to re-roll that dice?",
+      "description": "The +3 is not a modifier, and you can use the Command Re-roll stratagem to re-roll that dice, as it is a roll to determine the number of attacks generated with a weapon.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-062",
+      "name": "FAQ: If both players have units with the Scouts ability, do they alternate resolving scout moves?",
+      "description": "Yes, players alternate resolving any pre-battle rules units from their army may have, starting with the player who will take the first turn.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-063",
+      "name": "FAQ: If I attach a Character model to a unit that is later split, which of the two 'new' units benefits from that Character model's 'while leading'/'this unit' abilities?",
+      "description": "Only the unit that includes that Character model.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-064",
+      "name": "FAQ: If I have an ability that reduces damage, does this work against [Devastating Wounds]?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-065",
+      "name": "FAQ: If I have a rule that says my unit can move up to 6\" when it makes a pile-in move or consolidation move, does this also mean it changes the maximum distance of those moves to 6\"?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-066",
+      "name": "FAQ: If I have given an upgrade enhancement to my CHARACTER leader/support unit that is part of an attached unit, if the bearer of the upgrade enhancement is then destroyed (via [Precision] attacks or other means), does the unit still benefit from the upgrade enhancement?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-067",
+      "name": "FAQ: If I place units in strategic reserves during the battle, can this exceed the 50% of my points limit for the battle restriction as mentioned in Placing Units in Strategic Reserves (20.01)?",
+      "description": "Yes. That restriction is applicable before the battle, in the Declare Battle Formations step.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-068",
+      "name": "FAQ: If my unit has an ability that says it automatically passes Desperate Escape tests, does that mean that when it makes a fall-back move using the desperate escape mode, it automatically passes the battle-shock roll?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-069",
+      "name": "FAQ: If my unit has taken control of an objective at the end of my movement phase and that unit has as an ability that secures an objective they control, can they secure that objective?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-070",
+      "name": "FAQ: If my unit has the Deadly Demise ability and has an ability that allows it to Fight on Death, how do I resolve this?",
+      "description": "Fight on Death rules are resolved before Deadly Demise abilities, meaning that your unit's Deadly Demise will resolve after your unit has fought/at the end of the phase and the relevant models have been removed from the battlefield.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-071",
+      "name": "FAQ: If my unit has weapons that are identical in characteristics, but some of those weapons have [PRECISION] and those weapons targeted a unit without the character keyword, do I roll all of those weapons together?",
+      "description": "Yes, the [PRECISION] ability is not an applicable ability for those attacks as there is no CHARACTER in the target unit for the ability to trigger its rule.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-072",
+      "name": "FAQ: If the [ANTI] ability on my unit is ANTI-non-Monster/Vehicle does it mean the [ANTI] rule triggers when targeting units that do not have the Monster or Vehicle keyword?",
+      "description": "Yes, ANTI-non-(any keyword) will trigger on any unit that does not have the specified keyword.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-073",
+      "name": "FAQ: I have a rule that triggers when a mortal wound is allocated to a model, when does this happen?",
+      "description": "When you select a model in the Select Model step of Mortal Wounds (06.02).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-074",
+      "name": "FAQ: I have a unit being attacked with weapons that will modify some of their save rolls to be worse then 6 should I make those save rolls?",
+      "description": "Yes, because other models in your unit may have Sv's that are better those models you've mentioned, this means that enough save rolls could be allocated to the those models that the rest of the results are not greater then the Sv's of the other models in your unit.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-075",
+      "name": "FAQ: In the Deploy Armies step, can I set up a model (excluding models with Frame) so that its base is wholly within my deployment zone but part of the model is overhanging my deployment zone?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-076",
+      "name": "FAQ: In what step during the attack sequence do I roll for Feel No Pain?",
+      "description": "In the Resolve Damage step of the Inflict Damage step (05.04).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-077",
+      "name": "FAQ: Is being within range of a terrain objective the same as being within range of an objective marker?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-078",
+      "name": "FAQ: My attack has a rule that means it results in a critical hit on a hit roll of 4+, and I would otherwise need a 5+ to hit. Does a 4+ hit?",
+      "description": "Yes, except when snap shooting: when snap shooting, each attack only hits on a roll of 6.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-079",
+      "name": "FAQ: My attack has a rule that means it results in a critical hit on a hit roll of 4+. Does this work when snap shooting?",
+      "description": "Unless otherwise stated, no: when snap shooting, each attack only hits on a roll of 6.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-080",
+      "name": "FAQ: My rule says that \"this units ranged attacks have +1 A\", do each of my attacks get an extra attack dice?",
+      "description": "No, it increases the A characteristics of the unit's ranged weapons by 1.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-081",
+      "name": "FAQ: My unit has access to a rule that changes the Damage characteristic of an incoming attack to 0. When such an attack is allocated to a model in that unit, is the Damage changed before or after save rolls?",
+      "description": "After.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-082",
+      "name": "FAQ: Q: Fight On Death (05.04.05) requires models awaiting such an ability to stay on the battlefield until their unit has attacked (or until the end of the phase). How do these models function while this is the case?",
+      "description": "A: Models awaiting a Fight On Death ability are still present on the battlefield for all rules purposes. This includes (but is not limited to) the following regarding such models:\nThey can be measured to by friendly/enemy abilities.\nThey can be considered visible to friendly/enemy models where relevant.\nThey can use their datasheet abilities.\nWhile making attacks, the destroyed model is considered to have 1 wound remaining, unless otherwise stated.\nThey can be targeted by stratagems.\nEnemy units can still be engaged with them (which may restrict the opposing player's consolidation/pile-In moves made as part of an overrun fight).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-083",
+      "name": "FAQ: The Munitorium Field Manual shows my unit can attach to different units then are on it's datasheet, which do I use?",
+      "description": "Use the Munitorium Field Manual.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-084",
+      "name": "FAQ: Units have all the keywords of all their models, and attached units have all the keywords of all of their component units. How are destroyed models taken into account for these purposes?",
+      "description": "These statements are only true so long as the models possessing those keywords remain part of the unit; destroyed models do not contribute their keywords to their prior unit.\n\nExample: The Aspiring Sorcerer model in a unit of Rubric Marines is destroyed; as none of the remaining models in the unit possess the PSYKER keyword, that unit is no longer a PSYKER unit.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-085",
+      "name": "FAQ: What does the X\" in Lone Operative X\" mean?",
+      "description": "The X is a placeholder for a number of inches that the ability might appear in a rule with, like Lone Operative 15\" where the X has been replaced with 15\"",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-086",
+      "name": "FAQ: What happens if a Fight on Death ability triggers for a model in a phase in which that model's unit cannot be selected to fight?",
+      "description": "That model is removed from the battlefield at the end of the phase. Until then, use the rules as described in Fight on Death (05.04.05).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-087",
+      "name": "FAQ: When a model makes a surge move, do I have to move the model the maximum distance? For example, if I rolled a maximum distance of 6\" and my model's surge target is only 3\" away.",
+      "description": "No, you have to move the model as close as possible to the surge target (up to the maximum distance permitted for that move). In this example, you can simply move your model 3\" into base contact. (You can move your model further than that 3\", as long as it still ends that move as close as possible to the surge target, i.e. in base contact in this example.)",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-088",
+      "name": "FAQ: When a model overhangs the edge of the battlefield, how does that affect its visibility?",
+      "description": "That model's controlling player can draw line of sight from any part of that model that is not overhanging the edge of the battlefield. Their opponent can draw line of sight to any part of that model.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-089",
+      "name": "FAQ: When a model with a 'fight on death' ability is destroyed, do that model's keywords still apply to that model's unit until that model is removed from the battlefield?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-090",
+      "name": "FAQ: When a move says that a model or unit must move in a way if it is able, can that requirement force the unit to end their move not in coherency?",
+      "description": "No, when a model or unit is making a move it must follow requirements while ending that move in coherency",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-091",
+      "name": "FAQ: When are two FRAME models in base-to-base contact?",
+      "description": "When a point on one of those models (including a base, if it has one) is touching any point on the other model (including a base, if it has one).",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-092",
+      "name": "FAQ: When a revived CHARACTER model comes back as a new unit, do that unit's 'while leading' abilities still work?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-093",
+      "name": "FAQ: When a rule instructs you to perform a charge outside of the charge phase, do I resolve step 2 and 3 of the Charge step(11.02)?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-094",
+      "name": "FAQ: When a unit with Firing Deck is equipped with another unit's weapons, do abilities that affect those weapons while they are equipped by that other unit affect those weapons while they are equipped by the unit with Firing Deck?",
+      "description": "No.\n\nFor example, if a unit of Flash Gitz with the Supa-snazz Dakka upgrade and an attached Big Mek is embarked within a Trukk, when that Trukk uses Firing Deck to equip the Flash Gitz' Snazzguns, those weapons:\nDo not benefit from the Flash Gitz' Finderz Keeperz ability.\nDo not benefit from the Big Mek's More Dakka ability.\nDo not benefit from the Supa-snazz Dakka upgrade.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-095",
+      "name": "FAQ: When a unit with Firing Deck is equipped with another unit's weapons, do abilities that affect those weapons while they are equipped by that other unit affect those weapons while they are equipped by the unit with Firing Deck?",
+      "description": "No.\n\nFor example, if a unit of Flash Gitz with an attached Big Mek with the Targetin' Squigs enhancement is embarked within a Trukk, when that Trukk uses Firing Deck to equip the Flash Gitz' Snazzguns, those weapons:\nDo not benefit from the Flash Gitz' Finderz Keeperz ability.\nDo not benefit from the Big Mek's More Dakka ability.\nDo not benefit from the Targetin' Squigs enhancement.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-096",
+      "name": "FAQ: When a unit with Firing Deck is equipped with another unit's weapons, do abilities that affect those weapons while they are equipped by that other unit affect those weapons while they are equipped by the unit with Firing Deck?",
+      "description": "No.\n\nFor example, if a unit of Flash Gitz with the Supa-snazz Dakka upgrade and an attached Big Mek with the Targetin' Squigs enhancement is embarked within a Trukk, when that Trukk uses Firing Deck to equip the Flash Gitz' Snazzguns, those weapons:\nDo not benefit from the Flash Gitz' Finderz Keeperz ability.\nDo not benefit from the Big Mek's More Dakka ability.\nDo not benefit from the Targetin' Squigs enhancement.\nDo not benefit from the Supa-snazz Dakka upgrade.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-097",
+      "name": "FAQ: When checking coherency for my unit can my unit be in multiple groups?",
+      "description": "No, it must be in a single contiguous group as per Units and Models (01.02) and What is Coherency in the core rules.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-098",
+      "name": "FAQ: When checking line of sight from one model to another, is this drawn between the bases of those models, or between any part of them?",
+      "description": "Line of sight is drawn from any part of the observing model to any part of the model being observed.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-099",
+      "name": "FAQ: When declaring the allocation order of groups in my unit I have more than one non-CHARACTER groups that contain a model with a missing wound, how must I select the order?",
+      "description": "Those groups can be selected in an order of your choosing but must be in an order that makes them come before any non-CHARACTER groups that do not contain a model with a missing wound.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-100",
+      "name": "FAQ: When determining control over an objective, can the same model's OC count towards more than one objective that model is within range of?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-101",
+      "name": "FAQ: When does a model's or unit's ability in an attached unit apply to all models in that unit?",
+      "description": "A rule that applies to 'this/that unit' or 'models in this/that unit' applies to all models in an attached unit. Rules that just apply to one model in an attached unit (for example, a rule that grants a model Feel No Pain or Lone Operative) only apply to that model, not to all models in the attached unit.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-102",
+      "name": "FAQ: When do the effects of a FLYING unit taking to the skies apply?",
+      "description": "When that unit is selected to make a normal/advance/fall-back/charge move. Note that for an advance/charge move, this means you must declare that a unit will take to the skies before rolling for that advance/charge move.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-103",
+      "name": "FAQ: When I’m moving a model (excluding INFANTRY/BEASTS/SWARM/MOBILE models) horizontally through a dense terrain feature, and the path that model takes only goes over parts of that dense terrain feature that are less than 2\" in height, do I have to move that model vertically?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-104",
+      "name": "FAQ: When I select a unit to shoot, if that unit makes no attacks, is it still hidden?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-105",
+      "name": "FAQ: When I select one of Thulia Ghuld’s Icon of War abilities, when do I select the unit that ability affects?",
+      "description": "When you have selected the Icon of War ability you want to use.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-106",
+      "name": "FAQ: When making a normal move, can a model move a distance in inches greater than its M characteristic?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-107",
+      "name": "FAQ: When my Biovores unit uses the Seed Spore Mines ability, does my unit lose hidden?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-108",
+      "name": "FAQ: When my unit shoots at another unit, how does it work if some models in the target unit are fully visible to some models in my unit, while others are within a terrain area/not fully visible?",
+      "description": "For each attacking model in your unit, determine whether the target unit has the benefit of cover, as described in Terrain and Visibility. In this scenario, the target unit will likely have the benefit of cover against some of the attacking models, but not all. \nThis means that, in an example unit where all attacking models are using the same weapon, when you get to the Resolve Attacks step of the Attack Sequence, you will collect dice for attacks made by models against which the target unit has the benefit of cover separately from the dice for attacks made by models against which the target unit does not have the benefit of cover.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-109",
+      "name": "FAQ: When selecting a target unit can the enemy model that is visible to my model and the enemy model that is in range of my model's weapon be different enemy models in the same unit?",
+      "description": "Yes",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-110",
+      "name": "FAQ: When using the Grot Shields stratagem, are hits by [TORRENT] weapons considered 'hit rolls that result in a hit'?",
+      "description": "No.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-111",
+      "name": "FAQ: When using the Windrider Host detachment, does the Ride the Wind detachment rule allow ASURYANI MOUNTED or VYPER units from my army to make an ingress move in the first battle round?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-112",
+      "name": "FAQ: While making a move type other than a normal/advance move, can my MONSTER/VEHICLE unit move through friendly units?",
+      "description": "Yes.",
+      "sourceKind": "core-rule",
+      "source": "https://40k-rules.warhammer-community.com/en/update-log"
+    },
+    {
+      "id": "dec2026-ignores-cover",
+      "name": "Ignores Cover",
+      "description": "When an [Ignores Cover] attack targets a unit: If that unit has Stealth, [Ignores Cover] has no effect. Otherwise, that unit cannot have the benefit of cover against that attack (13.08), including from other rules that give a model or unit the benefit of cover.",
+      "sourceKind": "core-rule"
     }
   ]
 }

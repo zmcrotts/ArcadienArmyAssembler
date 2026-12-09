@@ -95,7 +95,7 @@ def extract_page(path: Path, slug: str, helpers):
     document = html.fromstring(path.read_bytes())
     replacements = helpers.replacement_map(document)
     faction = FACTIONS[slug]
-    source_url = f"https://mfm.warhammer-community.com/en/{slug}"
+    source_url = f"https://40k-rules.warhammer-community.com/en/{slug}"
     rows = []
 
     for card in document.xpath("//div[contains(@class,'print:break-inside-avoid-page')]"):
@@ -197,7 +197,7 @@ def main():
                 row["section"] = active[status_key(row)]["section"]
     payload = {
         "schemaVersion": 1,
-        "source": "https://mfm.warhammer-community.com/en",
+        "source": "https://40k-rules.warhammer-community.com/en",
         "version": args.version,
         "generatedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         "pages": len(FACTIONS),

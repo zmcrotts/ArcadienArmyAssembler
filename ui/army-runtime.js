@@ -242,15 +242,21 @@ function getEnhancementStates(armyDefinition, armyState, rosterEntries) {
         bearerInstanceId: selectedAssignments[0]?.bearerInstanceId || null,
         bearerOptions: entries.map(entry => ({
           ...entry,
-          eligible: canBearEnhancement(enhancement, entry)
+          eligible: canBearEnhancement(enhancement, entry, armyDefinition)
         })),
         selectable: selectedDetachmentIds(armyState).length > 0 && entries.length > 0
       };
     });
 }
 
-function canBearEnhancement(enhancement, entry) {
+function canBearEnhancement(enhancement, entry, armyDefinition = null) {
   if (!entry || !selectionKeyMatchesAny(entry.selectionKey, enhancement?.eligibleSelectionKeys)) return false;
+  if (armyDefinition?.faction?.startsWith("Imperium - Adeptus Astartes") && !armyDefinition.faction.endsWith(" - Deathwatch")
+      && (entry.keywords || []).some(k => normalizeKeyword(k) === "deathwatch")) {
+    const supportIds = new Set((armyDefinition.detachments || []).filter(d => d.name === "Deathwatch Support").map(d => d.id));
+    if (!(enhancement.detachmentIds || []).some(id => supportIds.has(id))) return false;
+  }
+  if (entry.roles?.epicHero || entry.rosterRules?.cannotHaveEnhancements) return false;
   if (enhancement.kind === "upgrade") return true;
   const description = [
     ...(enhancement.profiles || []).map(profile => profile.characteristics?.Description),
@@ -532,6 +538,33 @@ function validateRosterLegality(armyDefinition, armyState, rosterEntries, option
     .filter(item => item.gate && !item.gate.selected);
 
   if (!detachments.length) warnings.push(warning("DETACHMENT_REQUIRED", "Select at least one valid detachment."));
+  if (detachments.some(d => d.name === "Houndpack Lance")) {
+    const dogs = entries.filter(e => (e.keywords || []).some(k => normalizeTargetName(k) === "war dog"));
+    const chosen = dogs.filter(e => (armyState.keywordAssignments || []).some(a => a.instanceId === e.instanceId && normalizeTargetName(a.keyword) === "character"));
+    if (dogs.length < 3) warnings.push(warning("HOUNDPACK_WAR_DOGS_REQUIRED", "Houndpack Lance requires at least three War Dog units.", dogs.map(e => e.instanceId)));
+    if (chosen.length !== 3) warnings.push(warning("HOUNDPACK_CHARACTERS_REQUIRED", "Select exactly three War Dog units to gain Character and Strategic Commander.", chosen.map(e => e.instanceId)));
+  }
+  if (armyDefinition?.faction?.startsWith("Imperium - Adeptus Astartes") && !armyDefinition.faction.endsWith(" - Deathwatch")) {
+    const deathwatch = entries.filter(e => (e.keywords || []).some(k => normalizeKeyword(k) === "deathwatch"));
+    if (deathwatch.length) {
+      const support = detachments.find(d => d.name === "Deathwatch Support");
+      const teams = deathwatch.filter(e => (e.keywords || []).some(k => normalizeKeyword(k) === "kill team"));
+      const characters = deathwatch.filter(e => e.roles?.character);
+      if (!support || teams.length > 1 || characters.length > 1 || deathwatch.some(e => !e.roles?.character && !(e.keywords || []).some(k => normalizeKeyword(k) === "kill team")))
+        warnings.push(warning("DEATHWATCH_SUPPORT_LIMIT", "Deathwatch Support permits up to one Deathwatch Kill Team and one Deathwatch Character.", deathwatch.map(e => e.instanceId)));
+      if (deathwatch.some(e => e.instanceId === armyState.warlordInstanceId && !e.rosterRules?.canBeAlliedWarlord))
+        warnings.push(warning("DEATHWATCH_ALLY_WARLORD", "A Deathwatch ally cannot be your Warlord unless explicitly permitted.", [armyState.warlordInstanceId]));
+    }
+  }
+  const chapterNames = ["Black Templars", "Blood Angels", "Dark Angels", "Deathwatch", "Imperial Fists", "Iron Hands", "Raven Guard", "Salamanders", "Space Wolves", "Ultramarines", "White Scars"];
+  for (const restriction of new Set(detachments.map(d => d.chapterRestriction).filter(Boolean))) {
+    const other = entries.filter(e => (e.keywords || []).some(k => {
+      const tag = normalizeKeyword(k);
+      if (tag === "deathwatch" && detachments.some(d => d.name === "Deathwatch Support")) return false;
+      return chapterNames.some(c => normalizeTargetName(c) === tag) && tag !== normalizeTargetName(restriction);
+    }));
+    if (other.length) warnings.push(warning("CHAPTER_RESTRICTION_CONFLICT", `${restriction} detachments cannot include units from another Chapter, except permitted Deathwatch Support allies.`, other.map(e => e.instanceId)));
+  }
   const detachmentPoints = detachments.reduce((sum, item) => sum + Number(item.detachmentPoints || 0), 0);
   const pointsLimit = Number(options.pointsLimit || 0);
   const detachmentPointLimit = detachmentPointLimitFor(pointsLimit);

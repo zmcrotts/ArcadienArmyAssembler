@@ -17,7 +17,10 @@ const ENHANCEMENT_ALIASES = new Map(Object.entries({
   "sharp eyes light fingers": "sharp eyes",
   "slaugterthirst": "slaughterthirst",
   "spy skull datalink": "spy skull data link",
-  "stormseers wisdom": "stormseer s wisdom",
+  "stormseers wisdom": "stormseer",
+  "stormseer s wisdom": "stormseer",
+  "the thief of secrets": "thief of secrets",
+  "the tome of ectoclades": "tome of ectoclades",
   "sublime presence": "sublime prescience",
   "synaptic synergy": "synaptic strategy",
   "tl 4o9": "tl 409"
@@ -64,7 +67,9 @@ function canonicalUnitName(value) {
 
 function canonicalEnhancementName(value) {
   const normalized = normalizeMfmName(value)
-    .replace(/(?:\s+(?:upgrade|aura|psychic))+$/, "");
+    .replace(/\bone per army\b/g, "")
+    .replace(/(?:\s+(?:upgrade|aura|psychic))+$/, "")
+    .trim();
   return ENHANCEMENT_ALIASES.get(normalized) || normalized;
 }
 

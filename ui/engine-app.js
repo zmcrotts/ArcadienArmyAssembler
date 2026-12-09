@@ -2366,6 +2366,7 @@ function renderPrimaryMissionCard(forceDisposition, opponentDisposition, mission
   const images = mission.cardImages || {};
   return `
     <article class="primaryMissionCard">
+      ${mission.errataText ? `<details class="card"><summary>Updated mission rules</summary><p>${escapeHtml(mission.errataText)}</p></details>` : ""}
       ${images.front ? `
         <div class="missionCardImageShell" data-mission-card>
           ${images.back ? `<button type="button" class="missionCardToggle" aria-label="Flip mission card">1/2</button>` : ""}

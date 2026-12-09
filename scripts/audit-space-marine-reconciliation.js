@@ -32,7 +32,9 @@ function audit(ruleset) {
     for (const option of loadout.listSelectableOptions(unit)) options.push({ unit: unit.name, faction: unit.faction, ...option, profiles: undefined });
   }
   const document = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../data/manual-rules/wh40k-11e-mfm-points.json')));
-  const slugs = new Set(document.marineReconciliation.pages);
+  const slugs = new Set(document.marineReconciliation?.pages || [
+    "space-marines", "black-templars", "blood-angels", "dark-angels", "deathwatch", "space-wolves"
+  ]);
   const paidRows = document.changes.filter(c => slugs.has(c.factionSlug) && c.kind === 'wargear' && !c.legends);
   const gearFailures = [];
   for (const row of paidRows) {

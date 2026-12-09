@@ -1,17 +1,17 @@
 {
   "windows": {
-    "version": "1.0.42",
+    "version": "1.0.43",
     "asset": "Arcadien-Army-Assembler-Windows.exe",
-    "sha256": "02A271C24205FA28CE396E2D169E48ABBC6EC7A47E0DCD24812164644A09742B"
+    "sha256": "4CE44F9719B6C0D5F5C34BB1F676853F5AAFD42F22B7079D90FF1393EDFE07A2"
   },
   "android": {
-    "version": "0.1.80",
+    "version": "0.1.81",
     "asset": "Arcadien-Army-Assembler-Android.apk",
-    "sha256": "A7737E3415F78175A6229C52BD1EE2B1ACCD8759C8CC0F33ED159D056C00B528"
+    "sha256": "36E58C6F80724371E6A95E3FAE4375442B879038C8C1C9A5795B86D68F5E8A30"
   },
   "ios": {
-    "version": "0.1.80",
+    "version": "0.1.81",
     "asset": "Arcadien-Army-Assembler-iOS-Web-App.zip",
-    "sha256": "7B2BA533E5FC7927BB1D14CDDE072A9053586809769F8616F3F7AC8E893E7F6C"
+    "sha256": "612A277647C26F870296772C618589098CAC3D6A601394F9234F251C40D34A91"
   }
 }

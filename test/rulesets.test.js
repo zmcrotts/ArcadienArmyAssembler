@@ -113,10 +113,10 @@ test("every New List faction configuration renders Army Rule text in Config", ()
 test("Aeldari and Drukhari only expose their own imported army rules", () => {
   const ruleset = extractNormalizedRuleset(DEFAULT_RULESET_SOURCE_ID);
   const ruleNames = faction => ruleset.armies.find(army => army.faction === faction)
-    .armyRules.map(rule => rule.name).sort();
+    .armyRules.filter(rule => !rule.referenceOnly).map(rule => rule.name).sort();
 
-  assert.deepEqual(ruleNames("Xenos - Aeldari"), ["Battle Focus", "Disparate Paths"]);
-  assert.deepEqual(ruleNames("Xenos - Drukhari"), ["Corsairs and Travelling Players", "Power from Pain"]);
+  assert.deepEqual(ruleNames("Xenos - Aeldari"), ["Battle Focus", "Disparate Paths", "Strategic Commander"]);
+  assert.deepEqual(ruleNames("Xenos - Drukhari"), ["Corsairs and Travelling Players", "Power from Pain", "Strategic Commander"]);
 });
 
 test("normalized enhancements and detachments expose only their always-on characteristic changes", () => {
@@ -433,7 +433,7 @@ test("11e ruleset gap-fills missing Tyranids detachment stratagems without repla
   ]) {
     const detachment = tyranids.detachments.find(item => item.name === detachmentName);
     assert.equal(detachment.stratagems.length, 6, `${detachmentName} should have six gap-filled stratagems`);
-    assert.ok(detachment.stratagems.every(stratagem => stratagem.sourceUrl?.includes("wahapedia.ru")));
+    assert.ok(detachment.stratagems.every(stratagem => stratagem.sourceUrl?.includes("wahapedia.ru") || stratagem.sourceUrl === "https://40k-rules.warhammer-community.com/en/update-log"));
   }
 
   const talons = tyranids.detachments.find(item => item.name === "Talons of the Norn Queen");
@@ -570,7 +570,7 @@ test("11e ruleset skips unpriced model shells but keeps priced Legends units", (
   assert.equal(byName("Shas'o R'alai").length, 0);
   assert.equal(byName("Shas'o R'alai [Legends]").length, 1);
   assert.equal(calculateEntryPoints(byName("Shas'o R'alai [Legends]")[0], createDefaultRosterEntry(byName("Shas'o R'alai [Legends]")[0])).points, 80);
-  assert.equal(calculateEntryPoints(byName("The Twin Lance")[0], createDefaultRosterEntry(byName("The Twin Lance")[0])).points, 240);
+  assert.equal(calculateEntryPoints(byName("The Twin Lance")[0], createDefaultRosterEntry(byName("The Twin Lance")[0])).points, 250);
 });
 
 test("11e Astartes chapter catalogues include shared Space Marine units and support leader targets", () => {
@@ -887,9 +887,9 @@ test("11e specialist models replace baseline members without increasing unit siz
     ["Chaos - Chaos Space Marines", "Nemesis Claw", "Legionary w/ heavy weapon", "Legionary w/ boltgun", 10, 8],
     ["Xenos - Aeldari", "Corsair Voidreavers", "Voidreaver with Heavy weapon", "Voidreaver with Shuriken rifle", 10, 8],
     ["Xenos - Aeldari", "Corsair Skyreavers", "Skyreaver w/ blaster", "Skyreaver w/ pistol and blade", 5, 3],
-    ["Xenos - Aeldari", "Corsair Voidscarred", "Shade Runner", "Voidscarred w/ pistol and sword", 5, 3],
-    ["Xenos - Aeldari", "Corsair Voidscarred", "Soul Weaver", "Voidscarred w/ pistol and sword", 5, 3],
-    ["Xenos - Aeldari", "Corsair Voidscarred", "Way Seeker", "Voidscarred w/ pistol and sword", 5, 3]
+    ["Xenos - Aeldari", "Corsair Voidscarred", "Shade Runner", "Voidscarred w/ pistol and sword", 10, 8],
+    ["Xenos - Aeldari", "Corsair Voidscarred", "Soul Weaver", "Voidscarred w/ pistol and sword", 10, 8],
+    ["Xenos - Aeldari", "Corsair Voidscarred", "Way Seeker", "Voidscarred w/ pistol and sword", 10, 8]
   ];
 
   for (const [faction, unitName, specialistName, baselineName, size, baselineCount] of cases) {
@@ -1295,9 +1295,9 @@ test("11e copy-count point modifiers apply only to third and later copies", () =
   };
 
   for (const [name, expected] of [
-    ["Big Mek Dakkarig", 160],
-    ["Breaka Boyz", 120],
-    ["Gorkanaut", 325]
+    ["Big Mek Dakkarig", 165],
+    ["Breaka Boyz", 110],
+    ["Gorkanaut", 305]
   ]) {
     const definition = unit(name);
     const entry = createDefaultRosterEntry(definition);
@@ -1305,9 +1305,9 @@ test("11e copy-count point modifiers apply only to third and later copies", () =
   }
 
   for (const [name, expected] of [
-    ["Big Mek Dakkarig", 180],
-    ["Breaka Boyz", 130],
-    ["Gorkanaut", 355]
+    ["Big Mek Dakkarig", 190],
+    ["Breaka Boyz", 120],
+    ["Gorkanaut", 335]
   ]) {
     const definition = unit(name);
     const entry = createDefaultRosterEntry(definition);
@@ -1317,8 +1317,8 @@ test("11e copy-count point modifiers apply only to third and later copies", () =
 
   const nobz = unit("Nobz");
   const nobzEntry = setUnitSize(nobz, createDefaultRosterEntry(nobz), 10);
-  assert.equal(calculateEntryPoints(nobz, nobzEntry).points, 230);
-  assert.equal(calculateEntryPoints(nobz, { ...nobzEntry, context: { previousCopies: 2 } }).points, 260);
+  assert.equal(calculateEntryPoints(nobz, nobzEntry).points, 220);
+  assert.equal(calculateEntryPoints(nobz, { ...nobzEntry, context: { previousCopies: 2 } }).points, 240);
 });
 
 test("11e Ork Boyz allow a second Nob only in a full 20-model mob", () => {
@@ -1360,7 +1360,7 @@ test("11e selected wargear direct points are included in entry totals", () => {
   assert.ok(riptide, "Missing Riptide Battlesuit");
 
   const entry = createDefaultRosterEntry(riptide);
-  assert.equal(calculateEntryPoints(riptide, entry).points, 190);
+  assert.equal(calculateEntryPoints(riptide, entry).points, 180);
 
   const ionAccelerator = getOptionStates(riptide, entry).find(option => option.name === "Ion accelerator");
   assert.ok(ionAccelerator, "Missing Ion accelerator option");
@@ -1368,7 +1368,7 @@ test("11e selected wargear direct points are included in entry totals", () => {
 
   const upgraded = setSelection(riptide, entry, ionAccelerator.id, 1);
   const pricing = calculateEntryPoints(riptide, upgraded);
-  assert.equal(pricing.points, 215);
+  assert.equal(pricing.points, 205);
   assert.ok(pricing.applied.some(item =>
     item.source === "bsdata-selection-tree"
     && item.name === "Ion accelerator"
@@ -1471,8 +1471,8 @@ test("before-any copy-count modifiers apply their later-copy points tax", () => 
   const ruleset = extractNormalizedRuleset("wh40k-11e-vflam");
   for (const [faction, name, previousCopies, expectedPoints] of [
     ["Chaos - Chaos Daemons", "Khorne Soul Grinder", 2, 195],
-    ["Chaos - Chaos Space Marines", "Noise Marines", 2, 175],
-    ["Chaos - Thousand Sons", "Rubric Marines", 3, 125]
+    ["Chaos - Chaos Space Marines", "Noise Marines", 2, 165],
+    ["Chaos - Thousand Sons", "Rubric Marines", 3, 115]
   ]) {
     const definition = ruleset.units.find(unit => unit.faction === faction && unit.name === name);
     assert.ok(definition, `${faction}: ${name}`);

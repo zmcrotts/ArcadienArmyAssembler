@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "source": "https://mfm.warhammer-community.com/en",
-  "version": "1.6",
-  "generatedAt": "2026-11-24T03:56:55.738491Z",
+  "source": "https://40k-rules.warhammer-community.com/en",
+  "version": "1.7",
+  "generatedAt": "2026-12-09T14:54:39.434678Z",
   "detachments": [
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "ARMY OF FAITH",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -19,7 +19,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "BRINGERS OF FLAME",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -32,7 +32,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "CHAMPIONS OF FAITH",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -47,7 +47,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "CHORUS OF CONDEMNATION",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -60,7 +60,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "HALLOWED MARTYRS",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -74,7 +74,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "PENITENT HOST",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -87,7 +87,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "SACRED CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -102,7 +102,7 @@
     },
     {
       "factionSlug": "adepta-sororitas",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adepta-sororitas",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
       "detachmentName": "SANCTIFIED ORATORS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -115,7 +115,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "AQUILAN SHIELD",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -130,7 +130,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "AURIC CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -143,7 +143,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "DREAD HOST",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -158,7 +158,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "EMISSARIES IMPERATUS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -173,7 +173,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "EMPEROR’S CHOSEN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -188,7 +188,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "GRAV‑ASSAULT FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -201,7 +201,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "GUARDIANS OF THE THRONE",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -215,7 +215,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "HONOURED COMPANIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -228,7 +228,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "LIONS OF THE EMPEROR",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -241,7 +241,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "MIGHT OF THE MORITOI",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -254,7 +254,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "NULL MAIDEN VIGIL",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -267,7 +267,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "SHADOWKEEPERS",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -282,7 +282,7 @@
     },
     {
       "factionSlug": "adeptus-custodes",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-custodes",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-custodes",
       "detachmentName": "SOLAR WATCH",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -297,7 +297,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "COHORT ACQUISITUS",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -310,7 +310,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "COHORT CYBERNETICA",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -323,7 +323,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "DATA-PSALM CONCLAVE",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -338,7 +338,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "ERADICATION COHORT",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -351,7 +351,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "EXPLORATOR MANIPLE",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -364,7 +364,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "HALOSCREED BATTLE CLADE",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -378,7 +378,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "LORDS OF THE FORGE",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -391,7 +391,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "LUMINEN AUTO-CHOIR",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -406,7 +406,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "RAD-ZONE CORPS",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -419,7 +419,7 @@
     },
     {
       "factionSlug": "adeptus-mechanicus",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/adeptus-mechanicus",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/adeptus-mechanicus",
       "detachmentName": "SKITARII HUNTER COHORT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -432,7 +432,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "ARMOURED WARHOST",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -445,7 +445,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "ASPECT HOST",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -459,7 +459,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "CORSAIR COTERIE",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -472,7 +472,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "DEVOTED OF YNNEAD",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -485,7 +485,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "ELDRITCH RAIDERS",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -498,7 +498,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "FATEFUL PERFORMANCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -511,7 +511,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "GHOSTS OF THE WEBWAY",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -524,7 +524,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "GUARDIAN BATTLEHOST",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -537,7 +537,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "PATH OF THE OUTCAST",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -550,7 +550,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "SEER COUNCIL",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -563,7 +563,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "SERPENT’S BROOD",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -576,7 +576,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "SPIRIT CONCLAVE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -589,7 +589,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "TWILIGHT FLICKERS",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -602,7 +602,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "WARHOST",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -615,7 +615,7 @@
     },
     {
       "factionSlug": "aeldari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/aeldari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/aeldari",
       "detachmentName": "WINDRIDER HOST",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -628,7 +628,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "ABHUMAN AUXILIARIES",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -643,7 +643,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "ARMOURED INFANTRY",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -656,7 +656,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "BRIDGEHEAD STRIKE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -669,7 +669,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "COMBINED ARMS",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -682,7 +682,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "DESIGNATION FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -697,23 +697,23 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "GRIZZLED COMPANY",
       "detachmentPoints": 3,
-      "forceDisposition": "Priority Assets",
+      "forceDisposition": "Take and Hold",
       "forceDispositions": [
-        "Priority Assets",
+        "Take and Hold",
         "Purge the Foe"
       ],
       "uniqueTags": [
         "ABHUMAN"
       ],
-      "dispositionChanged": false,
+      "dispositionChanged": true,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "HAMMER OF THE EMPEROR",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -726,7 +726,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "MECHANISED ASSAULT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -739,7 +739,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "RECON ELEMENT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -754,7 +754,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "SIEGE REGIMENT",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -767,7 +767,7 @@
     },
     {
       "factionSlug": "astra-militarum",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/astra-militarum",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/astra-militarum",
       "detachmentName": "STEEL HAMMER",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -780,7 +780,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -795,7 +795,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "DEATHWATCH SUPPORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -808,7 +808,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -823,7 +823,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "FIST OF THE GOD-EMPEROR",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -836,7 +836,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -849,7 +849,21 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
+      "detachmentName": "GLADIUS TASK FORCE",
+      "detachmentPoints": 3,
+      "forceDisposition": "Take and Hold",
+      "forceDispositions": [
+        "Take and Hold",
+        "Priority Assets"
+      ],
+      "uniqueTags": [],
+      "dispositionChanged": false,
+      "detachmentPointsChanged": false
+    },
+    {
+      "factionSlug": "black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -864,7 +878,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -879,7 +893,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -892,7 +906,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -907,7 +921,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "MARSHAL'S HOUSEHOLD",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -920,7 +934,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -935,7 +949,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -950,7 +964,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -963,7 +977,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -978,7 +992,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -993,7 +1007,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1008,7 +1022,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1023,7 +1037,7 @@
     },
     {
       "factionSlug": "black-templars",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/black-templars",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/black-templars",
       "detachmentName": "VOW-SWORN CRUSADERS",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -1036,7 +1050,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "ANGELIC INHERITORS",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -1050,7 +1064,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1065,7 +1079,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "DEATHWATCH SUPPORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1078,7 +1092,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -1093,7 +1107,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "ENCARMINE SPEARTIP",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1106,7 +1120,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1119,7 +1133,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "GLADIUS TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -1133,7 +1147,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1148,7 +1162,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1163,7 +1177,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1176,7 +1190,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -1191,7 +1205,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1206,7 +1220,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1221,7 +1235,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1234,7 +1248,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1249,7 +1263,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1264,7 +1278,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1279,7 +1293,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1294,7 +1308,7 @@
     },
     {
       "factionSlug": "blood-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/blood-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/blood-angels",
       "detachmentName": "WRATH OF THE DOOMED",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -1307,7 +1321,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "BLOOD LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -1320,7 +1334,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "CAVALCADE OF CHAOS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1333,7 +1347,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "DAEMONIC INCURSION",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -1347,7 +1361,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "LEGION OF EXCESS",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -1360,7 +1374,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "LORDS OF THE WARP",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1373,7 +1387,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "PLAGUE LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -1386,7 +1400,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "SCINTILLATING LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -1399,7 +1413,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "SHADOW LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -1412,7 +1426,7 @@
     },
     {
       "factionSlug": "chaos-daemons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-daemons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-daemons",
       "detachmentName": "WARPTIDE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1425,7 +1439,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "BASTIONS OF TYRANNY",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1438,7 +1452,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "HELHUNT LANCE",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -1451,7 +1465,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "HOUNDPACK LANCE",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -1464,7 +1478,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "HUNTING WARPACK",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1477,7 +1491,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "ICONOCLAST FIEFDOM",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1490,7 +1504,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "INFERNAL LANCE",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -1504,7 +1518,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "LORDS OF DREAD",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -1517,7 +1531,7 @@
     },
     {
       "factionSlug": "chaos-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-knights",
       "detachmentName": "TRAITORIS LANCE",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -1530,7 +1544,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "CABAL OF CHAOS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1543,7 +1557,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "CHAOS CULT",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -1556,21 +1570,20 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "CREATIONS OF BILE",
-      "detachmentPoints": 3,
-      "forceDisposition": "Take and Hold",
+      "detachmentPoints": 2,
+      "forceDisposition": "Purge the Foe",
       "forceDispositions": [
-        "Take and Hold",
         "Purge the Foe"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "CULT OF THE ARKIFANE",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -1583,7 +1596,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "DECEPTORS",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -1596,7 +1609,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "DEVOTEES OF DESTRUCTION",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1609,7 +1622,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "DREAD TALONS",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -1622,7 +1635,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "FELLHAMMER SIEGE-HOST",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -1635,21 +1648,20 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "HURON’S MARAUDERS",
-      "detachmentPoints": 3,
-      "forceDisposition": "Disruption",
+      "detachmentPoints": 2,
+      "forceDisposition": "Purge the Foe",
       "forceDispositions": [
-        "Disruption",
         "Purge the Foe"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "MURDERTALON RAIDERS",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1664,22 +1676,22 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "NIGHTMARE HUNT",
       "detachmentPoints": 2,
-      "forceDisposition": "Disruption",
+      "forceDisposition": "Reconnaissance",
       "forceDispositions": [
-        "Disruption"
+        "Reconnaissance"
       ],
       "uniqueTags": [
         "NIGHTMARE"
       ],
-      "dispositionChanged": false,
+      "dispositionChanged": true,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "PACTBOUND ZEALOTS",
       "detachmentPoints": 3,
       "forceDisposition": "Disruption",
@@ -1693,21 +1705,20 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "RENEGADE RAIDERS",
-      "detachmentPoints": 3,
-      "forceDisposition": "Priority Assets",
+      "detachmentPoints": 2,
+      "forceDisposition": "Reconnaissance",
       "forceDispositions": [
-        "Priority Assets",
         "Reconnaissance"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "RENEGADE WARBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -1720,7 +1731,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "SOULFORGED WARPACK",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -1733,7 +1744,7 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "VETERANS OF THE LONG WAR",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -1746,20 +1757,20 @@
     },
     {
       "factionSlug": "chaos-space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/chaos-space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/chaos-space-marines",
       "detachmentName": "WARPSTRIKE CHAMPIONS",
       "detachmentPoints": 2,
-      "forceDisposition": "Disruption",
+      "forceDisposition": "Purge the Foe",
       "forceDispositions": [
-        "Disruption"
+        "Purge the Foe"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
+      "dispositionChanged": true,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1774,20 +1785,22 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "DARKFLIGHT PURSUIT",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
       "forceDispositions": [
         "Reconnaissance"
       ],
-      "uniqueTags": [],
+      "uniqueTags": [
+        "IRONSTORM"
+      ],
       "dispositionChanged": false,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "DEATHWATCH SUPPORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1800,7 +1813,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -1815,7 +1828,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1828,7 +1841,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "GLADIUS TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -1842,7 +1855,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1857,7 +1870,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1872,7 +1885,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "INNER CIRCLE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1885,7 +1898,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1898,7 +1911,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -1913,7 +1926,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1928,7 +1941,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -1943,7 +1956,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -1956,7 +1969,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -1971,7 +1984,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -1986,7 +1999,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2001,7 +2014,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2016,7 +2029,7 @@
     },
     {
       "factionSlug": "dark-angels",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/dark-angels",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/dark-angels",
       "detachmentName": "WRATH OF THE ROCK",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2031,7 +2044,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "CHAMPIONS OF CONTAGION",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2044,7 +2057,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "CONTAGION ENGINES",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2057,7 +2070,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "DEATH LORD’S CHOSEN",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2070,7 +2083,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "FLYBLOWN HOST",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2083,7 +2096,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "MORTARION’S HAMMER",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2096,7 +2109,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "PARAGONS OF PUTRESCENCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2109,7 +2122,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "SHAMBLEROT VECTORIUM",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -2122,7 +2135,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "TALLYBAND SUMMONERS",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -2135,7 +2148,7 @@
     },
     {
       "factionSlug": "death-guard",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/death-guard",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/death-guard",
       "detachmentName": "VIRULENT VECTORIUM",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -2149,7 +2162,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2164,7 +2177,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "BLACK SPEAR TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -2178,7 +2191,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -2193,7 +2206,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2206,7 +2219,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "GLADIUS TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -2220,7 +2233,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2235,7 +2248,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2250,7 +2263,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2263,7 +2276,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -2278,7 +2291,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2293,7 +2306,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2308,7 +2321,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2321,7 +2334,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2336,7 +2349,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2351,7 +2364,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2366,7 +2379,7 @@
     },
     {
       "factionSlug": "deathwatch",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/deathwatch",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/deathwatch",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2381,7 +2394,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "COVENITE COTERIE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2394,7 +2407,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "EXHIBITION OF SLAUGHTER",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2407,7 +2420,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "KABALITE AGONYSTS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2420,7 +2433,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "KABALITE CARTEL",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -2433,7 +2446,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "REALSPACE RAIDERS",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2446,21 +2459,20 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "REAPER’S WAGER",
-      "detachmentPoints": 3,
+      "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
       "forceDispositions": [
-        "Priority Assets",
-        "Purge the Foe"
+        "Priority Assets"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "SKYSPLINTER ASSAULT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -2473,7 +2485,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "SPECTACLE OF SPITE",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2486,7 +2498,7 @@
     },
     {
       "factionSlug": "drukhari",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/drukhari",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/drukhari",
       "detachmentName": "TOOLS OF TORMENT",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2499,7 +2511,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "CARNIVAL OF EXCESS",
       "detachmentPoints": 3,
       "forceDisposition": "Disruption",
@@ -2513,7 +2525,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "COTERIE OF THE CONCEITED",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -2527,7 +2539,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "COURT OF THE PHOENICIAN",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2540,7 +2552,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "ELEGANT BRUTES",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -2553,7 +2565,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "FRENZIED HOST",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2566,7 +2578,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "MERCURIAL HOST",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -2579,7 +2591,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "PEERLESS BLADESMEN",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2592,7 +2604,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "RAPID EVISCERATION",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -2605,7 +2617,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "SLAANESH’S CHOSEN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -2618,7 +2630,7 @@
     },
     {
       "factionSlug": "emperors-children",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/emperors-children",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/emperors-children",
       "detachmentName": "SPECTACLE OF SLAUGHTER",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2631,7 +2643,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "BIOSANCTIC BROODSURGE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2644,7 +2656,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "BROOD BROTHERS AUXILIA",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2657,7 +2669,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "FINAL DAY",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2670,7 +2682,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "HEROES OF THE UPRISING",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2683,7 +2695,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "HOST OF ASCENSION",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -2699,7 +2711,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "OUTLANDER CLAW",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -2712,7 +2724,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "PURESTRAIN BROODSWARM",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2725,7 +2737,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "XENOCREED CONGREGATION",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2738,7 +2750,7 @@
     },
     {
       "factionSlug": "genestealer-cults",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/genestealer-cults",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/genestealer-cults",
       "detachmentName": "XENOCULT MASSES",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2753,7 +2765,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "ARGENT ASSAULT",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2766,7 +2778,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "AUGURIUM TASK FORCE",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -2779,7 +2791,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "BANISHERS",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -2792,7 +2804,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "BROTHERHOOD STRIKE",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2805,7 +2817,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "FIRES OF PURGATION",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2818,7 +2830,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "HALLOWED CONCLAVE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2831,7 +2843,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "IMMATERIAL INTERDICTION",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -2844,7 +2856,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "SANCTIC SPEARHEAD",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2857,7 +2869,7 @@
     },
     {
       "factionSlug": "grey-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/grey-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/grey-knights",
       "detachmentName": "WARPBANE TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -2871,7 +2883,7 @@
     },
     {
       "factionSlug": "imperial-agents",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "detachmentName": "IMPERIALIS FLEET",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -2884,7 +2896,7 @@
     },
     {
       "factionSlug": "imperial-agents",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "detachmentName": "ORDO HERETICUS, PURGATION FORCE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2897,7 +2909,7 @@
     },
     {
       "factionSlug": "imperial-agents",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "detachmentName": "ORDO MALLEUS, DAEMON HUNTERS",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -2910,7 +2922,7 @@
     },
     {
       "factionSlug": "imperial-agents",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "detachmentName": "ORDO XENOS, ALIEN HUNTERS",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -2923,7 +2935,7 @@
     },
     {
       "factionSlug": "imperial-agents",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-agents",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-agents",
       "detachmentName": "VEILED BLADE ELIMINATION FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2936,7 +2948,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "DOMINUS FOEBREAKERS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -2949,7 +2961,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "FREEBLADE COMPANY",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -2963,7 +2975,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "GATE WARDEN LANCE",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -2976,7 +2988,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "QUESTOR FORGEPACT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -2989,21 +3001,20 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "QUESTORIS COMPANIONS",
-      "detachmentPoints": 3,
+      "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
       "forceDispositions": [
-        "Take and Hold",
-        "Reconnaissance"
+        "Take and Hold"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "SPEARHEAD-AT-ARMS",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -3018,7 +3029,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "THRONE-BONDED OUTRIDERS",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3033,7 +3044,7 @@
     },
     {
       "factionSlug": "imperial-knights",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/imperial-knights",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/imperial-knights",
       "detachmentName": "VALOURSTRIKE LANCE",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3046,7 +3057,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "ARMOURED TRAILBLAZERS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3059,7 +3070,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "BRANDFAST OATHBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -3072,7 +3083,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "DÊLVE ASSAULT SHIFT",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3085,7 +3096,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "FARSEEKERS",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3098,7 +3109,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "HEARTHBAND",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -3114,7 +3125,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "HEARTHFYRE ARSENAL",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -3127,7 +3138,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "HEARTHGUARD COVENANT",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3142,7 +3153,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "MERCENARY OATHBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -3155,7 +3166,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "NEEDGAÂRD OATHBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3168,7 +3179,7 @@
     },
     {
       "factionSlug": "leagues-of-votann",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/leagues-of-votann",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/leagues-of-votann",
       "detachmentName": "PERSECUTION PROSPECT",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -3181,7 +3192,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "ANNIHILATION LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3194,7 +3205,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "AWAKENED DYNASTY",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -3210,7 +3221,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "CANOPTEK COURT",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -3223,7 +3234,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "CRYPTEK CONCLAVE",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -3236,7 +3247,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "CURSED LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3249,7 +3260,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "HAND OF THE DYNASTY",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3264,7 +3275,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "HYPERCRYPT LEGION",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -3279,7 +3290,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "OBEISANCE PHALANX",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -3292,7 +3303,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "PANTHEON OF WOE",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -3305,7 +3316,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "SKYSHROUD SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3318,7 +3329,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "STARSHATTER ARSENAL",
       "detachmentPoints": 3,
       "forceDisposition": "Priority Assets",
@@ -3332,7 +3343,7 @@
     },
     {
       "factionSlug": "necrons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/necrons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/necrons",
       "detachmentName": "THE PHAERON'S ARMOURY",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3347,7 +3358,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "BLITZ BRIGADE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3360,7 +3371,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "BRUTE BOSSES",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3373,7 +3384,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "BULLY BOYZ",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3386,7 +3397,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "DA BIG HUNT",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3399,7 +3410,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "DREAD MOB",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3412,7 +3423,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "FLYBOYZ",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3425,7 +3436,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "GREEN TIDE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3438,7 +3449,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "KULT OF SPEED",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3451,7 +3462,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "MADCAP MEKS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3464,7 +3475,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "RUNT SWARM",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3477,7 +3488,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "SHOOTA BOYZ",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3490,7 +3501,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "TAKTIKAL BRIGADE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3503,7 +3514,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "WAR HORDE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -3517,7 +3528,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "WRECKAS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3530,7 +3541,7 @@
     },
     {
       "factionSlug": "orks",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/orks",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/orks",
       "detachmentName": "WURRBAND",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3543,7 +3554,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3558,7 +3569,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "BLADE OF ULTRAMAR",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -3572,7 +3583,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "CERAMITE SENTINELS",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -3585,7 +3596,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "DEATHWATCH SUPPORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3598,7 +3609,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3613,7 +3624,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "FORGEFATHER’S SEEKERS",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -3626,7 +3637,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3639,7 +3650,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "GLADIUS TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -3653,7 +3664,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3668,7 +3679,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3683,7 +3694,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3696,7 +3707,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3711,7 +3722,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "MEDUSA'S WRATH",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -3726,7 +3737,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3741,7 +3752,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3756,7 +3767,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "SHADOWMARK TALON",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -3771,7 +3782,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "SPEARPOINT TASK FORCE",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -3784,7 +3795,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3797,7 +3808,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3812,7 +3823,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3827,7 +3838,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3842,7 +3853,7 @@
     },
     {
       "factionSlug": "space-marines",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-marines",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-marines",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3857,7 +3868,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "ASSAULT BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3872,7 +3883,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "CHAMPIONS OF FENRIS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3887,7 +3898,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "DEATHWATCH SUPPORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -3900,7 +3911,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "DEVASTATOR BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -3915,7 +3926,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "GAUNTLET TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -3928,7 +3939,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "GLADIUS TASK FORCE",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -3942,7 +3953,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "GRAVIS LINEBREAKER FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3957,7 +3968,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "GRAVIS SIEGE FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -3972,7 +3983,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "IRONCLAD CHAMPIONS",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -3985,7 +3996,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "IRONSTORM SPEARHEAD",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -4000,7 +4011,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "PHOBOS SHADOW FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4015,7 +4026,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "PHOBOS SHOCK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4030,7 +4041,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "SAGA OF THE BEASTSLAYER",
       "detachmentPoints": 1,
       "forceDisposition": "Purge the Foe",
@@ -4043,7 +4054,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "SAGA OF THE GREAT WOLF",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -4056,7 +4067,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "STORMLANCE TASK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -4069,7 +4080,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "TACTICAL BRETHREN",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -4084,7 +4095,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "TACTICUS ATTACK FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -4099,7 +4110,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "TACTICUS FIRESTORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -4114,7 +4125,7 @@
     },
     {
       "factionSlug": "space-wolves",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/space-wolves",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/space-wolves",
       "detachmentName": "TERMINATOR STORM FORCE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -4129,7 +4140,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "ADVANCED ACQUISITION CADRE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
@@ -4142,7 +4153,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "AUXILIARY CADRE",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4157,7 +4168,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "EXPERIMENTAL PROTOTYPE CADRE",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",
@@ -4172,7 +4183,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "KAUYON",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -4185,7 +4196,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "KROOT HUNTING PACK",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -4200,7 +4211,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "MONT’KA",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -4214,7 +4225,7 @@
     },
     {
       "factionSlug": "tau-empire",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tau-empire",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tau-empire",
       "detachmentName": "RETALIATION CADRE",
       "detachmentPoints": 3,
       "forceDisposition": "Purge the Foe",
@@ -4230,7 +4241,7 @@
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "CHANGEHOST OF DECEIT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -4243,62 +4254,64 @@
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "GRAND COVEN",
       "detachmentPoints": 3,
-      "forceDisposition": "Disruption",
+      "forceDisposition": "Priority Assets",
       "forceDispositions": [
-        "Disruption",
-        "Priority Assets"
+        "Priority Assets",
+        "Purge the Foe"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
+      "dispositionChanged": true,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "HEXWARP THRALLBAND",
-      "detachmentPoints": 3,
-      "forceDisposition": "Take and Hold",
-      "forceDispositions": [
-        "Take and Hold",
-        "Reconnaissance"
-      ],
-      "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
-    },
-    {
-      "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
-      "detachmentName": "RITUAL OF REGENERATION",
-      "detachmentPoints": 1,
+      "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
       "forceDispositions": [
         "Take and Hold"
       ],
       "uniqueTags": [],
-      "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
-      "detachmentName": "RUBRICAE PHALANX",
-      "detachmentPoints": 3,
-      "forceDisposition": "Take and Hold",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
+      "detachmentName": "RITUAL OF REGENERATION",
+      "detachmentPoints": 1,
+      "forceDisposition": "Priority Assets",
       "forceDispositions": [
-        "Take and Hold",
         "Priority Assets"
       ],
-      "uniqueTags": [],
-      "dispositionChanged": false,
+      "uniqueTags": [
+        "RUBRICAE"
+      ],
+      "dispositionChanged": true,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
+      "detachmentName": "RUBRICAE PHALANX",
+      "detachmentPoints": 2,
+      "forceDisposition": "Take and Hold",
+      "forceDispositions": [
+        "Take and Hold"
+      ],
+      "uniqueTags": [
+        "RUBRICAE"
+      ],
+      "dispositionChanged": true,
+      "detachmentPointsChanged": true
+    },
+    {
+      "factionSlug": "thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "SEKHETAR COHORT",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4311,22 +4324,20 @@
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "SERVANTS OF CHANGE",
       "detachmentPoints": 1,
       "forceDisposition": "Reconnaissance",
       "forceDispositions": [
         "Reconnaissance"
       ],
-      "uniqueTags": [
-        "MUTANT"
-      ],
+      "uniqueTags": [],
       "dispositionChanged": false,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "WARPFORGED CABAL",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -4339,22 +4350,20 @@
     },
     {
       "factionSlug": "thousand-sons",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/thousand-sons",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/thousand-sons",
       "detachmentName": "WARPMELD PACT",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
       "forceDispositions": [
         "Purge the Foe"
       ],
-      "uniqueTags": [
-        "MUTANT"
-      ],
+      "uniqueTags": [],
       "dispositionChanged": false,
       "detachmentPointsChanged": false
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "AMBUSH PREDATORS",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4367,7 +4376,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "ASSIMILATION SWARM",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -4380,7 +4389,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "CRUSHER STAMPEDE",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -4393,7 +4402,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "INVASION FLEET",
       "detachmentPoints": 3,
       "forceDisposition": "Take and Hold",
@@ -4407,7 +4416,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "SUBTERRANEAN ASSAULT",
       "detachmentPoints": 3,
       "forceDisposition": "Disruption",
@@ -4421,7 +4430,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "SYNAPTIC NEXUS",
       "detachmentPoints": 2,
       "forceDisposition": "Disruption",
@@ -4434,7 +4443,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "TALONS OF THE NORN QUEEN",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -4447,20 +4456,20 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "UNENDING SWARM",
-      "detachmentPoints": 2,
+      "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
       "forceDispositions": [
         "Take and Hold"
       ],
       "uniqueTags": [],
       "dispositionChanged": false,
-      "detachmentPointsChanged": false
+      "detachmentPointsChanged": true
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "VANGUARD ONSLAUGHT",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -4473,7 +4482,7 @@
     },
     {
       "factionSlug": "tyranids",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/tyranids",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/tyranids",
       "detachmentName": "WARRIOR BIOFORM ONSLAUGHT",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -4486,7 +4495,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "BERZERKER WARBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -4499,7 +4508,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "BRAZEN ENGINES",
       "detachmentPoints": 1,
       "forceDisposition": "Disruption",
@@ -4512,7 +4521,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "BUTCHERS OF KHORNE",
       "detachmentPoints": 1,
       "forceDisposition": "Take and Hold",
@@ -4525,7 +4534,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "CULT OF BLOOD",
       "detachmentPoints": 2,
       "forceDisposition": "Priority Assets",
@@ -4538,7 +4547,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "GORETRACK ONSLAUGHT",
       "detachmentPoints": 2,
       "forceDisposition": "Take and Hold",
@@ -4551,7 +4560,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "KHORNE DAEMONKIN",
       "detachmentPoints": 2,
       "forceDisposition": "Reconnaissance",
@@ -4564,7 +4573,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "POSSESSED SLAUGHTERBAND",
       "detachmentPoints": 2,
       "forceDisposition": "Purge the Foe",
@@ -4577,7 +4586,7 @@
     },
     {
       "factionSlug": "world-eaters",
-      "sourceUrl": "https://mfm.warhammer-community.com/en/world-eaters",
+      "sourceUrl": "https://40k-rules.warhammer-community.com/en/world-eaters",
       "detachmentName": "VESSELS OF WRATH",
       "detachmentPoints": 1,
       "forceDisposition": "Priority Assets",

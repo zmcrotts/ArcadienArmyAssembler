@@ -13,9 +13,9 @@ function detachment(ruleset, faction, name) {
   return result;
 }
 
-test("every available MFM v1.6 detachment schedule attaches to normalized data", () => {
+test("every available MFM v1.7 detachment schedule attaches to normalized data", () => {
   const source = extractNormalizedRuleset("wh40k-11e-vflam").mfmDetachmentSource;
-  assert.equal(source.version, "1.6");
+  assert.equal(source.version, "1.7");
   assert.equal(source.total, require("../data/manual-rules/wh40k-11e-mfm-detachments.json").detachments.length);
   assert.equal(source.matched, source.total);
   assert.equal(source.unmatched, 0);
@@ -23,7 +23,7 @@ test("every available MFM v1.6 detachment schedule attaches to normalized data",
   assert.equal(source.detachmentPointFlags, require("../data/manual-rules/wh40k-11e-mfm-detachments.json").detachments.filter(d=>d.detachmentPointsChanged).length);
 });
 
-test("MFM v1.6 overrides current force dispositions", () => {
+test("MFM v1.7 overrides current force dispositions", () => {
   const ruleset = extractNormalizedRuleset("wh40k-11e-vflam");
   const cases = [
     ["Imperium - Imperial Knights", "Dominus Foebreakers", "Priority Assets"],
@@ -31,12 +31,12 @@ test("MFM v1.6 overrides current force dispositions", () => {
     ["Imperium - Adeptus Custodes", "Lions of the Emperor", "Disruption"],
     ["Xenos - Aeldari", "Aspect Host", "Priority Assets"],
     ["Chaos - Chaos Daemons", "Daemonic Incursion", "Take and Hold"],
-    ["Chaos - Chaos Space Marines", "Huron's Marauders", "Disruption"]
+    ["Chaos - Chaos Space Marines", "Huron's Marauders", "Purge the Foe"]
   ];
   for (const [faction, name, disposition] of cases) {
     const result = detachment(ruleset, faction, name);
     assert.equal(result.forceDisposition.name, disposition);
-    assert.equal(result.forceDispositionSource, "mfm-1.6");
+    assert.equal(result.forceDispositionSource, "mfm-1.7");
   }
 });
 
@@ -52,7 +52,7 @@ test("MFM unique detachment tags are preserved for legality checks", () => {
   );
 });
 
-test("MFM v1.6 applies current detachment points", () => {
+test("MFM v1.7 applies current detachment points", () => {
   const ruleset = extractNormalizedRuleset("wh40k-11e-vflam");
   const cases = [
     ["Imperium - Adepta Sororitas", "Bringers of Flame", 2],
@@ -63,14 +63,14 @@ test("MFM v1.6 applies current detachment points", () => {
     ["Imperium - Agents of the Imperium", "Ordo Xenos Alien Hunters", 2],
     ["Imperium - Agents of the Imperium", "Veiled Blade Elimination Force", 1],
     ["Xenos - T'au Empire", "Retaliation Cadre", 3],
-    ["Chaos - Thousand Sons", "Hexwarp Thrallband", 3],
+    ["Chaos - Thousand Sons", "Hexwarp Thrallband", 2],
     ["Imperium - Adeptus Custodes", "Lions of the Emperor", 1],
     ["Imperium - Astra Militarum", "Recon Element", 2]
   ];
   for (const [faction, name, points] of cases) {
     const result = detachment(ruleset, faction, name);
     assert.equal(result.detachmentPoints, points);
-    assert.equal(result.detachmentPointsSource, "mfm-1.6");
+    assert.equal(result.detachmentPointsSource, "mfm-1.7");
   }
 });
 
@@ -106,7 +106,7 @@ test("every live 3DP detachment retains all MFM disposition choices after Codex 
   const normalize = value => value.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim()
     .replace("haloscreed battle clade", "haloscreed battleclade");
   for (const army of ruleset.armies) {
-    for (const item of army.detachments.filter(d => d.detachmentPointsSource === "mfm-1.6" && d.detachmentPoints === 3)) {
+    for (const item of army.detachments.filter(d => d.detachmentPointsSource === "mfm-1.7" && d.detachmentPoints === 3)) {
       assert.ok(item.forceDispositions.length > 1, army.faction + " / " + item.name);
       const state = setSelectedDetachments(army, createArmyState(army), [item.id]);
       assert.deepEqual(availableForceDispositions(army, state).map(d => d.name), item.forceDispositions.map(d => d.name));

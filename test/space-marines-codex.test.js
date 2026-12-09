@@ -6,6 +6,17 @@ const {createArmyState,setSelectedDetachments,availableForceDispositions,getUnit
 const doc=readSpaceMarinesCodex(path.join(__dirname,"../data/manual-rules/wh40k-11e-space-marines-codex.json"));
 let cached;function ruleset(){return cached ||= extractNormalizedRuleset();}function marine(){return ruleset().armies.find(a=>a.faction.endsWith(" - Space Marines"));}
 const normal=v=>v.toLowerCase().replace(/[’']/g,"").replace(/\s*\((?:upgrade|aura)\)/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const { canonicalFaction } = require('../src/rulesets/mfm-points');
+const { canonicalDetachmentName, canonicalEnhancementName } = require('../src/rulesets/mfm-normalization');
+const mfmPrices = require('../data/manual-rules/wh40k-11e-mfm-points.json').changes.filter(row => row.kind === 'enhancement');
+function currentPoints(faction, detachment, enhancement) {
+ const matches = mfmPrices.filter(row => canonicalDetachmentName(row.detachmentName) === canonicalDetachmentName(detachment)
+  && canonicalEnhancementName(row.enhancementName) === canonicalEnhancementName(enhancement));
+ const row = matches.find(row => canonicalFaction(row.faction) === faction) || matches.find(row => row.factionSlug === 'space-marines');
+ assert.ok(row, `${faction} / ${detachment} / ${enhancement}: current MFM row`);
+ return row.points;
+}
+
 test("photographed rules replace obsolete shared sources across every Chapter",()=>{
  const r=ruleset();for(const a of r.armies.filter(a=>a.faction.includes("Astartes"))){
   assert.equal(a.armyRules.filter(x=>x.name==="Combat Doctrines").length,1,a.faction);assert(!a.armyRules.some(x=>x.name==="Oath of Moment"));
@@ -16,7 +27,7 @@ test("photographed rules replace obsolete shared sources across every Chapter",(
  assert(r.armies.find(a=>a.faction==="Xenos - Orks").armyRules.some(x=>x.name==="Waaagh!"));
 });
 test("all 32 photographed enhancements survive eligibility filtering and use current digital costs",()=>{
- const a=marine();for(const d of doc.detachments){const det=a.detachments.find(x=>x.name===d.name);for(const e of d.enhancements){const actual=a.enhancements.find(x=>normal(x.name)===normal(e.name)&&x.detachmentIds.includes(det.id));assert(actual,d.name+" / "+e.name);assert.equal(actual.points,e.points);assert.equal(actual.kind,e.kind);assert(actual.eligibleSelectionKeys.length);assert.equal(actual.profiles[0].characteristics.Description,e.description);}}
+ const a=marine();for(const d of doc.detachments){const det=a.detachments.find(x=>x.name===d.name);for(const e of d.enhancements){const actual=a.enhancements.find(x=>normal(x.name)===normal(e.name)&&x.detachmentIds.includes(det.id));assert(actual,d.name+" / "+e.name);assert.equal(actual.points,currentPoints(a.faction,d.name,e.name));assert.equal(actual.kind,e.kind);assert(actual.eligibleSelectionKeys.length);assert.equal(actual.profiles[0].characteristics.Description,e.description);}}
 });
 test("upgrades allow non-character bearers while enhancements exclude epic heroes and wrong armour",()=>{
  const a=marine(),r=ruleset();const unit=n=>r.units.find(u=>u.faction===a.faction&&u.name===n);const e=n=>a.enhancements.find(e=>e.name===n);
@@ -50,13 +61,13 @@ test('Chapter sources completely replace retired detachments and enhancement lis
   const a=r.armies.find(a=>a.faction.endsWith(' - '+chapter));
   const expected=[...doc.detachments.map(d=>d.name),'Deathwatch Support',...chapterDoc.detachments.filter(d=>d.chapter===chapter).map(d=>d.name)];
   assert.deepEqual([...new Set(a.detachments.map(d=>d.name))].sort(),[...new Set(expected)].sort(),chapter);
-  assert.deepEqual(a.armyRules.map(r=>r.name).sort(),[...doc.armyRules,...config.armyRules].map(r=>r.name).sort(),chapter);
+  assert.deepEqual(a.armyRules.filter(r=>!r.referenceOnly).map(r=>r.name).sort(),[...doc.armyRules,...config.armyRules].map(r=>r.name).sort(),chapter);
   for(const d of chapterDoc.detachments.filter(d=>d.chapter===chapter)){
    const actual=a.detachments.find(x=>x.name===d.name);assert.equal(actual.detachmentPoints,d.detachmentPoints);
    assert.deepEqual(actual.forceDispositions.map(x=>x.name).sort(),[...d.forceDispositions].sort());
-   assert.deepEqual(actual.stratagems.map(x=>[x.name,x.cpCost,x.when,x.targetText,x.effect]),d.stratagems.map(x=>[x.name,String(x.cpCost),x.when,x.target,x.effect]));
+   assert.deepEqual(actual.stratagems.map(x=>[x.name,x.cpCost,x.when,x.targetText,x.effect]),d.stratagems.map(x=>[x.name,String(x.cpCost),x.when,x.target,x.name==="Methodical Brutality"?"Your unit’s attacks have [SUSTAINED HITS 1].":x.effect]));
    const enhancements=a.enhancements.filter(e=>e.detachmentIds.includes(actual.id));assert.equal(enhancements.length,d.enhancements.length,d.name);
-   for(const e of d.enhancements){const found=enhancements.find(x=>x.name===e.name);assert(found,e.name);assert.equal(found.points,e.points);assert.equal(found.profiles[0].characteristics.Description,e.description);assert(found.eligibleSelectionKeys.length,e.name);}
+   for(const e of d.enhancements){const found=enhancements.find(x=>x.name===e.name);assert(found,e.name);assert.equal(found.points,currentPoints(a.faction,d.name,e.name));if(normal(e.name)===normal("Wolf-touched"))assert.match(found.profiles[0].characteristics.Description,/Adeptus Astartes Infantry model only/);else assert.equal(found.profiles[0].characteristics.Description,e.description);assert(found.eligibleSelectionKeys.length,e.name);}
   }
  }
 });

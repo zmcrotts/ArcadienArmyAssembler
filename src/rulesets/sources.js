@@ -35,6 +35,8 @@ const { bindModelEquipmentEffects } = require('./model-equipment-scope');
 const { readMarineChaptersWebsite, applyMarineChaptersWebsite } = require('./marine-chapters-website');
 const { readBloodAngelsWebsite, applyBloodAngelsWebsite } = require('./blood-angels-website');
 
+const { applyDecemberDataslate, readDecemberDataslate } = require("./december-dataslate");
+
 const { correctMarineInfantryToughness } = require("./marine-infantry-toughness");
 
 const ROOT = path.resolve(__dirname, "..", "..");
@@ -64,6 +66,7 @@ const RULESET_SOURCES = {
       ],
       armyRules: path.join(ROOT, "data", "manual-rules", "wh40k-11e-army-rules.json"),
       factionPackUpdates: path.join(ROOT, "data", "manual-rules", "wh40k-11e-faction-pack-updates.json"),
+      decemberDataslate: path.join(ROOT, "data", "manual-rules", "wh40k-11e-december-dataslate.json"),
       enhancementRestrictions: path.join(ROOT, "data", "manual-rules", "wh40k-11e-enhancement-restrictions.json"),
       manualDetachments: path.join(ROOT, "data", "manual-rules", "wh40k-11e-detachments.json"),
       mfmAttachments: path.join(ROOT, "data", "manual-rules", "wh40k-11e-mfm-attachments.json"),
@@ -156,10 +159,9 @@ function extractNormalizedRuleset(id = DEFAULT_RULESET_SOURCE_ID, options = {}) 
   const refreshedUnits = marineAttachments.definitions.map(unit =>
     unit.faction === "Imperium - Adeptus Astartes - Blood Angels" && unit.name === "Death Company Marines with Jump Packs" && !unit.spaceMarineUnitSource
       ? applyManualLoadoutCorrections([unit])[0] : unit);
-  const mfmPointResult = applyMfmPoints(refreshedUnits, marineUnitResult.armies, mfmPoints);
   const spaceMarinesCodex = readSpaceMarinesCodex(source.auxiliarySources?.spaceMarinesCodex);
   const chapters = readSpaceMarineChapters(source.auxiliarySources?.spaceMarineChapters);
-  const spaceMarinesResult = applySpaceMarineChapters(mfmPointResult.units, mfmPointResult.armies, spaceMarinesCodex, chapters);
+  const spaceMarinesResult = applySpaceMarineChapters(refreshedUnits, marineUnitResult.armies, spaceMarinesCodex, chapters);
   const custodesResult = applyCustodesCodex(spaceMarinesResult.units, spaceMarinesResult.armies, custodesCodex, source.id);
   const bloodAngelsResult = source.auxiliarySources?.bloodAngelsWebsite
     ? applyBloodAngelsWebsite(custodesResult.units.map(correctMarineInfantryToughness), custodesResult.armies, readBloodAngelsWebsite(source.auxiliarySources.bloodAngelsWebsite))
@@ -169,8 +171,13 @@ function extractNormalizedRuleset(id = DEFAULT_RULESET_SOURCE_ID, options = {}) 
     : bloodAngelsResult;
   // Codex/website layers can replace detachments. Apply the current MFM schedule
   // after those layers too, so every final detachment keeps all live choices.
-  const mfmDetachmentResult = applyMfmDetachments(marineWebsiteResult.armies, mfmDetachments);
-  const normalized = reconcileSelectableUnits(marineWebsiteResult.units.map(bindModelEquipmentEffects), mfmDetachmentResult.definitions);
+  const decemberResult = applyDecemberDataslate(marineWebsiteResult.units, marineWebsiteResult.armies, readDecemberDataslate(source.auxiliarySources?.decemberDataslate));
+  const mfmDetachmentResult = applyMfmDetachments(decemberResult.armies, mfmDetachments);
+  // Snapshot layers also replace pricing, enhancements, and attachment trees.
+  // Apply the live MFM last so older snapshots cannot overwrite current costs.
+  const finalAttachments = applyMfmAttachments(decemberResult.units, mfmAttachments);
+  const mfmPointResult = applyMfmPoints(finalAttachments.definitions, mfmDetachmentResult.definitions, mfmPoints);
+  const normalized = reconcileSelectableUnits(mfmPointResult.units.map(bindModelEquipmentEffects), mfmPointResult.armies);
   const unitDefinitions = normalized.units;
   const enhancementEligibilityResult = applyEnhancementEligibilityRestrictions(unitDefinitions, normalized.armies);
   const reconciledArmies = enhancementEligibilityResult.armies;
@@ -185,8 +192,10 @@ function extractNormalizedRuleset(id = DEFAULT_RULESET_SOURCE_ID, options = {}) 
     mfmAttachmentSource: {
       source: mfmAttachments.source,
       generatedAt: mfmAttachments.generatedAt,
-      ...mfmAttachmentResult.summary
+      ...finalAttachments.summary
     },
+    decemberDataslateSource: decemberResult.summary,
+    decemberDataslateCoverage: decemberResult.coverage,
     mfmPointSource: {
       source: mfmPoints.source,
       version: mfmPoints.version,
@@ -227,7 +236,7 @@ function extractNormalizedRuleset(id = DEFAULT_RULESET_SOURCE_ID, options = {}) 
       source: manualDetachments.source,
       ...manualDetachmentResult.summary
     },
-    sourceIssues: [...(armyRules.issues || []), ...(manualDetachmentResult.issues || []), ...(mfmDetachmentResult.issues || []), ...(factionPackUpdateResult.issues || []), ...(enhancementRestrictionResult.issues || []), ...(mfmPointResult.issues || []), ...(orksCodexResult.issues || []), ...(spaceMarinesResult.issues || [])],
+    sourceIssues: [...(decemberResult.issues || []), ...(armyRules.issues || []), ...(manualDetachmentResult.issues || []), ...(mfmDetachmentResult.issues || []), ...(factionPackUpdateResult.issues || []), ...(enhancementRestrictionResult.issues || []), ...(mfmPointResult.issues || []), ...(orksCodexResult.issues || []), ...(spaceMarinesResult.issues || [])],
     armyRuleSourceIssues: [...(armyRules.issues || [])],
     unresolved: unitsResult.unresolved
   };
@@ -407,6 +416,9 @@ function sameRuleName(left, right) {
 function applyManualLoadoutCorrections(definitions) {
   return definitions.map(original => {
     const definition = correctCrisisModelProfiles(original);
+    if (definition.rulesetId === "wh40k-11e-vflam" && definition.name === "Corsair Voidscarred") {
+      return fixCorsairVoidscarredLoadout(definition);
+    }
     if (definition.rulesetId === "wh40k-11e-vflam" && ["Skitarii Rangers", "Skitarii Vanguard"].includes(definition.name)) {
       return fixSkitariiInfantryLoadout(definition);
     }
@@ -521,6 +533,28 @@ function applyManualLoadoutCorrections(definitions) {
 
     return unit;
   });
+}
+
+function fixCorsairVoidscarredLoadout(definition) {
+  const unit = clone(definition);
+  const pool = unit.selectionTree.children.find(node => node.name === "4 -9 Voidscarred");
+  if (!pool) return definition;
+  // Four regular Corsairs are mandatory, independently of the three specialists.
+  pool.name = "Corsair Voidscarred and specialists (maximum 9)";
+  pool.constraints.push({ id: "local-voidscarred-pool-min", type: "min", field: "selections", scope: "parent", value: 4 });
+  unit.compositionConstraints = unit.compositionConstraints.map(group => group.id === pool.definitionId
+    ? { ...group, name: pool.name, min: 4, max: 9 } : group);
+  for (const model of pool.children.filter(node => ["Shade Runner", "Soul Weaver", "Way Seeker"].includes(node.name))) {
+    model.replacesModelPoolId = pool.children.find(node => node.name === "Voidscarred").id;
+    // Retain node identities for saved lists, but remove the obsolete fallback weapon.
+    const fallback = model.children.find(node => normalizeName(node.name) === "close combat weapon");
+    if (fallback) {
+      fallback.constraints = ["min", "max"].map(type => ({ id: "local-" + fallback.definitionId + "-" + type, type, field: "selections", scope: "parent", value: 0 }));
+      fallback.modifiers = [];
+      fallback.hidden = true;
+    }
+  }
+  return unit;
 }
 
 function fixChaosTerminatorPowerFistLoadout(definition) {

@@ -16,7 +16,7 @@ from lxml import html
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MFM_ROOT = "https://mfm.warhammer-community.com/en"
+MFM_ROOT = "https://40k-rules.warhammer-community.com/en"
 DEFAULT_OUTPUT = ROOT / "data" / "manual-rules" / "wh40k-11e-mfm-detachments.json"
 DP_RE = re.compile(r"(\d+)\s*DP\b", re.I)
 DISPOSITION_NAMES = {
@@ -47,6 +47,7 @@ def faction_pages(version: str):
         urljoin(MFM_ROOT, href)
         for href in document.xpath("//a/@href")
         if re.fullmatch(r"/en/[a-z0-9-]+", href or "")
+        and href not in {"/en/core-rules", "/en/update-log"}
     }
     return sorted(urls)
 

@@ -3513,6 +3513,7 @@ function renderPrimaryMissionCard(forceDisposition, opponentDisposition, mission
   const images = mission.cardImages || {};
   return `
     <article class="primaryMissionCard">
+      ${mission.errataText ? `<details class="card"><summary>Updated mission rules</summary><p>${escapeHtml(mission.errataText)}</p></details>` : ""}
       ${images.front ? `
         <div class="missionCardImageShell" data-mission-card>
           ${images.back ? `<button type="button" class="missionCardToggle" aria-label="Flip mission card">1/2</button>` : ""}
@@ -3882,7 +3883,7 @@ function showRosterEntry(rosterEntry) {
     ${renderUnitSizeControl(rosterEntry, unitSize)}
     ${renderOptionControls(rosterEntry)}
     ${renderEntryValidation(loadoutErrors, pricing.validationErrors)}
-    ${renderConfigured(configured, effects, models, { instanceId: rosterEntry.instanceId, definition: unit.definition, isBodyguard, ruleLookup, unitName: unit.name, keywords: effectiveKeywords })}
+    ${renderConfigured(configured, effects, models, { instanceId: rosterEntry.instanceId, definition: unit.definition, isBodyguard, isAttachedUnit: attachedGroup?.kind === "attached", ruleLookup, unitName: unit.name, keywords: effectiveKeywords })}
     <p><b>Source:</b> ${escapeHtml(unit.source?.sourceFile || "")}</p>
   `;
   bindUnitSizeInputs();
@@ -3988,7 +3989,8 @@ function renderAttachedConfigured(groupEntries) {
     const configured = engine.getConfiguredProfiles(rosterEntry.unitPackage.definition, rosterEntry.entry);
     const context = {
       instanceId: rosterEntry.instanceId,
-      isBodyguard: rosterEntry.instanceId === bodyguardInstanceId
+      isBodyguard: rosterEntry.instanceId === bodyguardInstanceId,
+      isAttachedUnit: group?.kind === "attached"
     };
     const enhancedUnits = unitProfilesWithDerivedInvulnerableSaves(
       configured.units || [],
@@ -4065,6 +4067,7 @@ function configuredProfilesForRosterDocument(definition, entry, rosterEntry) {
   const context = {
     instanceId: rosterEntry.instanceId,
     isBodyguard: Boolean(attachedGroup && (attachedGroup.bodyguard?.instanceId || attachedGroup.memberInstanceIds?.[0]) === rosterEntry.instanceId),
+    isAttachedUnit: attachedGroup?.kind === "attached",
     unitName: rosterEntry.unitPackage?.name || definition?.name || "",
     keywords: effectiveKeywords
   };

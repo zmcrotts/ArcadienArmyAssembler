@@ -13,7 +13,7 @@ from lxml import html
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MFM_ROOT = "https://mfm.warhammer-community.com/en"
+MFM_ROOT = "https://40k-rules.warhammer-community.com/en"
 FACTION_NAMES = {
     "emperors-children": "Emperor's Children",
     "leagues-of-votann": "Leagues of Votann",

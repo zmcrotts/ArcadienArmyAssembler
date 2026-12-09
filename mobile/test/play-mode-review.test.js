@@ -15,7 +15,7 @@ function harness(roster) {
   const context = { window: { CatalogueSections }, structuredClone,
     document: { getElementById: id => id === "playModeContent" ? content : null, addEventListener() {} } };
   const injection = `window.testApi = { set: value => session = value, groups: playRosterGroups,
-    sections: stratagemReferenceSections, review: renderStratagemReview, eligible: eligibleStratagems };`;
+    tracker: abilityTracker, count: abilityUseCount, matches: abilityUseMatches, sections: stratagemReferenceSections, review: renderStratagemReview, eligible: eligibleStratagems };`;
   vm.runInNewContext(source.replace("  window.ArcadienPlayMode =", injection + "\n  window.ArcadienPlayMode ="), context);
   const session = { roster, phase: "Command", turn: "you", round: 1, status: "active", cp: { you: 3 }, stratagemUses: [], modelState: {} };
   context.window.testApi.set(session);
@@ -91,4 +91,23 @@ test("legacy groups retain their IDs and points while receiving the same orderin
   const { api } = harness({ groupedPresentation: ["two", "one"].map(id => ({ id, kind: "unit", title: "Voidweaver", totalPoints: 75,
     memberInstanceIds: [id], members: [entry(id, "Voidweaver", ["Vehicle"])] })) });
   assert.deepEqual(plain(api.groups()).map(g => [g.id, g.title, g.totalPoints]), [["two", "Voidweaver #1", 75], ["one", "Voidweaver #2", 75]]);
+});
+
+
+test("per-army Tactical Leader usage is shared across units and resets each battle round", () => {
+  const { api, session } = harness({}); session.abilityUses = [];
+  const description = "(Once per battle round, per army) When you target this unit with a core stratagem, that use is -1 CP.";
+  const first = { name: "Tactical Leader", key: "unit-a:leader", tracker: api.tracker("Tactical Leader", description) };
+  const second = { ...first, key: "unit-b:leader" };
+  assert.equal(first.tracker.perArmy, true);
+  session.abilityUses.push({ groupId: "a", abilityKey: first.key, abilityName: "Tactical Leader", scopeKey: "1" });
+  assert.equal(api.count({id:"a"}, first), 1);assert.equal(api.count({id:"b"}, second), 1);
+  assert.equal(api.matches(session.abilityUses[0], {id:"b"}, second, "1"), true, "shared undo can find the original use");
+  session.round = 2; assert.equal(api.count({id:"b"}, second), 0);
+});
+
+test("per-unit ability counters stay independent", () => {
+  const { api, session } = harness({}); session.abilityUses = [{groupId:"a", abilityKey:"a:rule", abilityName:"Example", scopeKey:"1"}];
+  const tracker=api.tracker("Example", "Once per battle round, per unit.");
+  assert.equal(api.count({id:"a"}, {key:"a:rule",tracker}),1);assert.equal(api.count({id:"b"}, {key:"b:rule",tracker}),0);
 });

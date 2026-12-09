@@ -856,7 +856,7 @@
 
   function primaryCard(player) {
     const mission = player === "you" ? session.setup.yourPrimary : session.setup.opponentPrimary;
-    return `<article class="playPrimaryMission"><small>${player === "you" ? "YOUR PRIMARY" : "OPPONENT PRIMARY"}</small><b>${escapeHtml(mission?.name || "Primary Mission")}</b><button data-primary-score="${player}">Score</button>${mission?.cardImages?.front ? `<button class="playTextButton" data-view-image="${escapeHtml(mission.cardImages.front)}">View card</button>` : ""}</article>`;
+    return `<article class="playPrimaryMission"><small>${player === "you" ? "YOUR PRIMARY" : "OPPONENT PRIMARY"}</small><b>${escapeHtml(mission?.name || "Primary Mission")}</b>${mission?.errataText ? `<details><summary>Updated mission rules</summary><p>${escapeHtml(mission.errataText)}</p></details>` : ""}<button data-primary-score="${player}">Score</button>${mission?.cardImages?.front ? `<button class="playTextButton" data-view-image="${escapeHtml(mission.cardImages.front)}">View card</button>` : ""}</article>`;
   }
 
   function renderTerrainLayoutShortcut() {
@@ -1460,6 +1460,7 @@
         ? window.RosterSheets.applyWeaponEffectsToConfigured({...member.configured, weapons:savedWeapons.map(weapon=>weapon.crusadeModified ? {...weapon,name:weapon.crusadeBaseName} : weapon)}, effects, {
             instanceId: member.instanceId,
             isBodyguard: member.instanceId === bodyguardInstanceId,
+            isAttachedUnit: group.kind === "attached",
             unitNames,
             keywords
           })
@@ -1741,7 +1742,17 @@
     return String(item?.description || characteristics.Description || characteristics.Descriptions || characteristics.Effect || characteristics.description || item?.text || "").trim();
   }
 
+  function armyAbilityKey(name) {
+    return normalize(String(name || "").replace(/\([^)]*\)/g, ""));
+  }
+
   function abilityTracker(name, description) {
+    const tracker = abilityTrackerBase(name, description);
+    if (!tracker || !/per army/.test(normalize(description))) return tracker;
+    return { ...tracker, perArmy: true, sharedKey: armyAbilityKey(name), label: `${tracker.label} · per army` };
+  }
+
+  function abilityTrackerBase(name, description) {
     const text = normalize(`${name} ${description}`);
     if (/once per battle for each|once per game for each/.test(text) || text.includes("ammo runt")) return { max: null, scope: "game", label: "Per token" };
     if (/once per battle round|once per round/.test(text)) return { max: 1, scope: "round", label: "Once per round" };
@@ -1767,7 +1778,13 @@
 
   function abilityUseCount(group, item) {
     const scopeKey = abilityScopeKey(item.tracker);
-    return session.abilityUses.filter(use => use.groupId === group.id && use.abilityKey === item.key && use.scopeKey === scopeKey).length;
+    return session.abilityUses.filter(use => abilityUseMatches(use, group, item, scopeKey)).length;
+  }
+
+  function abilityUseMatches(use, group, item, scopeKey) {
+    if (use.scopeKey !== scopeKey) return false;
+    if (item.tracker.perArmy) return (use.sharedKey || armyAbilityKey(use.abilityName)) === item.tracker.sharedKey;
+    return use.groupId === group.id && use.abilityKey === item.key;
   }
 
   function renderUnitRule(item, group) {
@@ -1792,7 +1809,7 @@
     const used = abilityUseCount(group, item);
     if (item.tracker.max != null && used >= item.tracker.max) return;
     recordUndo(`Use ${item.name}`);
-    session.abilityUses.push({ id: uid(), groupId: group.id, unitName: group.title, abilityKey: item.key, abilityName: item.name, scope: item.tracker.scope, scopeKey: abilityScopeKey(item.tracker), round: session.round, turn: session.turn, phase: session.phase, createdAt: new Date().toISOString() });
+    session.abilityUses.push({ id: uid(), groupId: group.id, unitName: group.title, abilityKey: item.key, abilityName: item.name, sharedKey: item.tracker.sharedKey || null, scope: item.tracker.scope, scopeKey: abilityScopeKey(item.tracker), round: session.round, turn: session.turn, phase: session.phase, createdAt: new Date().toISOString() });
     if (isKatahRefresh(item)) session.katahState[group.id] = { ready: true };
     persist();
     if (currentView === "army") renderArmy();
@@ -1803,7 +1820,7 @@
   function restoreAbility(group, item) {
     if (!item?.tracker) return;
     const scopeKey = abilityScopeKey(item.tracker);
-    const index = session.abilityUses.findLastIndex(use => use.groupId === group.id && use.abilityKey === item.key && use.scopeKey === scopeKey);
+    const index = session.abilityUses.findLastIndex(use => abilityUseMatches(use, group, item, scopeKey));
     if (index < 0) return;
     recordUndo(`Restore ${item.name}`);
     session.abilityUses.splice(index, 1);

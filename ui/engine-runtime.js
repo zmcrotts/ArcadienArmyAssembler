@@ -635,6 +635,8 @@ function validateKnownUnitRules(unitDefinition, entry, index) {
   }
 
   function reduceGroup(group, amount, selections, unitDefinition, index) {
+    const minimum = evaluatedLimits(group, { selections, context: {} }, index, unitDefinition).minimum;
+    amount = Math.min(amount, Math.max(0, groupCount(group, { selections }) - minimum));
     let remaining = amount;
     const preferred = defaultChild(group);
     const entries = (group.children || []).filter(child => child.kind !== "group");
@@ -894,6 +896,11 @@ function validateKnownUnitRules(unitDefinition, entry, index) {
 
   function replaceNestedCompositionModel(node, amount, entry, unitDefinition, index) {
     if (amount <= 0 || node.kind !== "model") return;
+    if (node.replacesModelPoolId) {
+      const pool = index.byId.get(node.replacesModelPoolId);
+      if (pool) reduceGroup(pool, amount, entry.selections, unitDefinition, index);
+      return;
+    }
     const compositionIds = new Set((unitDefinition.composition || []).map(item => item.id));
     if (!compositionIds.has(node.definitionId)) return;
 
@@ -1068,7 +1075,7 @@ function validateKnownUnitRules(unitDefinition, entry, index) {
       // A group may have no declared default. In that case defaultChild() falls
       // back to the first visible option for repair purposes, but choosing a
       // different option must not make the whole group mutually exclusive.
-      const replacingDefault = parent.defaultSelectionId && preferred && preferred.id !== nodeId;
+      const replacingDefault = !node.replacesModelPoolId && parent.defaultSelectionId && preferred && preferred.id !== nodeId;
 
       if ((fixed || replacingDefault) && delta !== 0) {
         let remaining = Math.abs(delta);
@@ -1192,6 +1199,8 @@ function validateKnownUnitRules(unitDefinition, entry, index) {
       minimum += record.minimum;
       maximum += record.maximum;
     }
+    // Selected add-on specialists cannot consume the mandatory members of their pool.
+    minimum += records.filter(record => record.node.replacesModelPoolId).reduce((sum, record) => sum + record.current, 0);
     const compositionBounds = enclosingCompositionBounds(index, records, entry, unitDefinition);
     minimum = Math.max(minimum, compositionBounds.minimum);
     maximum = Math.min(maximum, compositionBounds.maximum);

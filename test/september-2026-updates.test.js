@@ -52,7 +52,7 @@ test("MFM names resolve existing melta and Legends definitions without changing 
 test("official Legends moves preserve IDs and remain distinct from active units", () => {
   const faction = "Imperium - Adeptus Astartes - Space Marines";
   const centurions = unit(faction, "Centurion Devastator Squad [Legends]");
-  assert.ok(centurions); assert.equal(centurions.legendsSource, "mfm-1.5"); assert.ok(centurions.selectionKey);
+  assert.ok(centurions); assert.equal(centurions.legendsSource, "mfm-1.7"); assert.ok(centurions.selectionKey);
   assert.ok(unit(faction,"Assault Intercessors with Jump Packs"));
 });
 

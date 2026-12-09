@@ -136,6 +136,8 @@ function applyWeaponEffectsToConfigured(configured = {}, effects = [], context =
 
 function extractWeaponEffects(effects = []) {
   const extracted = asArray(effects).flatMap(effect => {
+    if (effect?.referenceOnly) return [];
+    if (Array.isArray(effect?.weaponEffects) && effect.weaponEffects.length) return effect.weaponEffects.map(item => ({ ...item, bearerInstanceId: item.scope === "bearer" ? effect.bearerInstanceId || effect.providerInstanceId || null : null }));
     if (isWeaponKeywordGlossaryEffect(effect)) return [];
     if (effectRecordRequiresBattleState(effect)) return [];
     const source = effect?.sourceKind || effect?.source || "";
@@ -165,6 +167,7 @@ function uniqueWeaponEffects(effects) {
       (effect.targets || []).join("/"),
       effect.bearerInstanceId || "",
       effect.bodyguardOnly ? "bodyguard" : "",
+      effect.requiresAttachedUnit ? "attached" : "",
       effect.delta ?? ""
       , effect.value ?? ""
     ].join(":");
@@ -176,8 +179,13 @@ function uniqueWeaponEffects(effects) {
 }
 
 function extractWeaponEffectsFromText(text, sourceKind = "") {
-  const normalized = normalizeText(text);
+  const plain = normalizeText(text).replace(/[*^]/g, "");
+  // An unconditional grant on every attack is a static weapon keyword, even
+  // when the datasheet describes the attack rather than the equipped weapon.
+  const normalized = plain.replace(/\beach\s+time\s+a\s+model\s+in\s+(this|that)\s+unit\s+makes\s+(?:a|an)\s+(?:(melee|ranged)\s+)?attack,\s*that\s+attack\s+has\s+(?:the\s+)?(\[[^\]]+\])\s+ability/ig,
+    (_, unit, type, keyword) => `${type ? type + " " : ""}weapons equipped by models in ${unit} unit have the ${keyword} ability`);
   if (!normalized || !effectAppliesAutomatically(normalized, sourceKind)) return [];
+  const requiresAttachedUnit = normalized !== plain && /\bwhile\s+.*\bleading\b/i.test(plain);
 
   const effects = [];
   const weaponType = effectWeaponType(normalized);
@@ -204,9 +212,11 @@ function extractWeaponEffectsFromText(text, sourceKind = "") {
   effects.push(...attackSkillEffects(normalized));
 
   const targets = unitEffectTargets(normalized);
-  return effects.map(effect => (effect.targets?.length || !targets.length)
-    ? effect
-    : { ...effect, targets });
+  return effects.map(effect => ({
+    ...effect,
+    ...(!effect.targets?.length && targets.length ? { targets } : {}),
+    ...(requiresAttachedUnit ? { requiresAttachedUnit: true } : {})
+  }));
 }
 
 function modelAttackCharacteristicEffects(text) {
@@ -557,6 +567,7 @@ function applyWeaponEffectsToWeapon(weapon, effects, context = {}) {
   const originalCharacteristics = clone(characteristics);
   for (const effect of effects) {
     if (effect.bearerInstanceId && effect.bearerInstanceId !== context.instanceId) continue;
+    if (effect.requiresAttachedUnit && !context.isAttachedUnit) continue;
     if (effect.bodyguardOnly && !context.isBodyguard) continue;
     if (!effectTargetsUnit(effect, context)) continue;
     if (effect.weaponType && effect.weaponType !== next.typeName) continue;
@@ -665,6 +676,8 @@ function mergedModifiedCharacteristics(existing = [], changed = []) {
 
 function extractUnitEffects(effects = []) {
   const extracted = asArray(effects).flatMap(effect => {
+    if (effect?.referenceOnly) return [];
+    if (Array.isArray(effect?.unitEffects) && effect.unitEffects.length) return effect.unitEffects.map(item => ({ ...item, bearerInstanceId: item.scope === "bearer" ? effect.bearerInstanceId || null : null, bearerProfileIds: item.scope === "bearer" ? asArray(effect.bearerProfileIds) : [] }));
     if (effectRecordRequiresBattleState(effect)) return [];
     const source = effect?.sourceKind || effect?.source || "";
     return effectTextParts(effect).flatMap(text => staticEffectClauses(text).flatMap(clause =>
@@ -1293,12 +1306,14 @@ function buildCombinedUnitSheet(document, group) {
     rangedWeapons: records.flatMap(item => effectiveWeaponsFor(item, "Ranged Weapons", weaponEffects, {
       instanceId: item.instanceId,
       isBodyguard: item.instanceId === bodyguardInstanceId,
+      isAttachedUnit: group.kind === "attached",
       unitNames: records.map(record => record.name),
       keywords
     })).map(clone),
     meleeWeapons: records.flatMap(item => effectiveWeaponsFor(item, "Melee Weapons", weaponEffects, {
       instanceId: item.instanceId,
       isBodyguard: item.instanceId === bodyguardInstanceId,
+      isAttachedUnit: group.kind === "attached",
       unitNames: records.map(record => record.name),
       keywords
     })).map(clone),
