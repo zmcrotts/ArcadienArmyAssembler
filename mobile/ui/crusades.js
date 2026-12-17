@@ -38,8 +38,15 @@
   let library = [], loaded = false, loadError = null, database = null, selectedId = null;
   let context = null, search = "", layout = "list", dialog = null, queue = Promise.resolve();
   let forceTab = "units", trackerUI = null, bookkeepingUI = null;
+  const forceLabel = force => K?.army(force) ? "Kroot" : force.faction;
   function trackerTabs(force) {
-    return `<nav class="ctForceTabs" aria-label="Order of Battle tabs"><button data-cr-action="force-units" aria-pressed="${forceTab === "units"}">Units</button><button data-cr-action="force-faction" aria-pressed="${forceTab === "faction"}">${K?.army(force)?"Kroot · WD 504":esc(global.ArcadienCrusadeTrackers?.schema(force).name || "Faction progression")}</button>${K?.enabled(force)&&!K.army(force)?`<button data-cr-action="force-kroot" aria-pressed="${forceTab==="kroot"}">Kroot · WD 504</button>`:""}</nav>`;
+    const label = K?.tau(force) ? "Campaign Rules" : global.ArcadienCrusadeTrackers?.schema(force).name || "Faction progression";
+    return `<nav class="ctForceTabs" aria-label="Order of Battle tabs"><button data-cr-action="force-units" aria-pressed="${forceTab === "units"}">Units</button><button data-cr-action="force-faction" aria-pressed="${forceTab === "faction"}">${esc(label)}</button></nav>`;
+  }
+  function campaignRules(force) {
+    if (K?.army(force)) return KU.render(force);
+    const mixed = K?.enabled(force) && (force.units.some(K.kroot) || force.kroot?.active || force.kroot?.history?.length);
+    return trackerUI.render(force) + (mixed ? KU.render(force) : "");
   }
 
   const ready = (async () => {
@@ -156,7 +163,7 @@
     return `<div class="crSectionHeading"><div><span class="crEyebrow">YOUR FORCES, THEIR HISTORY</span><h1>Crusades</h1><p class="muted">A lasting Order of Battle. Every unit has a story.</p></div><div class="crActions"><button data-cr-action="import">Import backup</button><button data-cr-action="import-list">Import list as OoB</button><button class="primaryAction" data-cr-action="new">+ New Order of Battle</button></div></div>
       ${library.length ? `<div class="crForceGrid">${[...library].sort((a,b) => b.updatedAt.localeCompare(a.updatedAt)).map(force => {
         const sum = M.summary(force);
-        return `<button class="crForceCard" data-cr-action="open" data-force="${esc(force.id)}"><span class="crEyebrow">${esc(force.faction)}</span><h2>${esc(force.name)}</h2><span class="crForceSub">${force.units.length} units · ${sum.points} / ${force.supplyLimit} pts</span><span class="crSupply ${sum.points > force.supplyLimit ? "over" : ""}"><i style="width:${Math.min(100, sum.points / Math.max(1,force.supplyLimit) * 100)}%"></i></span><span class="crMiniMetrics"><span>${icon("star")} ${sum.xp} XP</span><span>${icon("honour")} ${sum.honours} honours</span><span>${icon("scar")} ${sum.scars} scars</span></span><span class="crForceFooter">${K?.army(force)?"Kroot · ":""}${esc(force.packs.join(" · "))}<b>View force →</b></span></button>`;
+        return `<button class="crForceCard" data-cr-action="open" data-force="${esc(force.id)}"><span class="crEyebrow">${esc(forceLabel(force))}</span><h2>${esc(force.name)}</h2><span class="crForceSub">${force.units.length} units · ${sum.points} / ${force.supplyLimit} pts</span><span class="crSupply ${sum.points > force.supplyLimit ? "over" : ""}"><i style="width:${Math.min(100, sum.points / Math.max(1,force.supplyLimit) * 100)}%"></i></span><span class="crMiniMetrics"><span>${icon("star")} ${sum.xp} XP</span><span>${icon("honour")} ${sum.honours} honours</span><span>${icon("scar")} ${sum.scars} scars</span></span><span class="crForceFooter">${esc(force.packs.join(" · "))}<b>View force →</b></span></button>`;
       }).join("")}</div>` : `<div class="crEmpty">${icon("honour")}<h2>Your story starts here</h2><p>Create an Order of Battle from one of your saved lists, or start with an empty force.</p><p class="muted">Your units keep their names, ranks, honours and scars between games.</p><button class="primaryAction" data-cr-action="new">+ Create your first force</button></div>`}`;
   }
   function unitRow(unit) {
@@ -179,11 +186,10 @@
   }
   function renderForce(force) {
     const sum = M.summary(force);
-    if(forceTab==="kroot"&&!K?.enabled(force))forceTab="units";
-    if ((forceTab === "faction" || forceTab==="kroot") && trackerUI) return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><h1>${esc(force.name)}</h1><div class="crActions"><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(sum.points + " / " + force.supplyLimit,"Supply · pts")}${metric(force.requisitionPoints,"Requisition Points")}${metric(force.units.length,"Units")}</div></section>${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}${K?.army(force)||forceTab==="kroot"?KU.render(force):trackerUI.render(force)}`;
+    if (forceTab === "faction" && trackerUI) return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(forceLabel(force))}</span><div class="crSectionHeading"><h1>${esc(force.name)}</h1><div class="crActions"><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(sum.points + " / " + force.supplyLimit,"Supply · pts")}${metric(force.requisitionPoints,"Requisition Points")}${metric(force.units.length,"Units")}</div></section>${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}${campaignRules(force)}`;
     const query = search.trim().toLowerCase();
     const units = force.units.filter(unit => `${unit.name} ${unit.unitType} ${M.rankFor(unit.xp).name}`.toLowerCase().includes(query));
-    return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><div><h1>${esc(force.name)}</h1><p class="muted">${K?.army(force)?"Kroot · ":""}${esc(force.packs.join(" · "))}</p></div><div class="crActions"><button data-cr-action="rules">Crusade rules</button><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(force.units.length,"Units")}${metric(`${sum.points} / ${force.supplyLimit}`,"Supply · pts")}${metric(sum.xp,"Total XP")}${metric(force.requisitionPoints,"Requisition Points")}${metric(sum.honours,"Honours & relics")}${metric(sum.scars,"Battle scars")}</div>${sum.points > force.supplyLimit ? `<p class="crWarning" role="status">Supply limit exceeded by ${sum.points - force.supplyLimit} points.</p>` : ""}</section>
+    return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(forceLabel(force))}</span><div class="crSectionHeading"><div><h1>${esc(force.name)}</h1><p class="muted">${esc(force.packs.join(" · "))}</p></div><div class="crActions"><button data-cr-action="rules">Crusade rules</button><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(force.units.length,"Units")}${metric(`${sum.points} / ${force.supplyLimit}`,"Supply · pts")}${metric(sum.xp,"Total XP")}${metric(force.requisitionPoints,"Requisition Points")}${metric(sum.honours,"Honours & relics")}${metric(sum.scars,"Battle scars")}</div>${sum.points > force.supplyLimit ? `<p class="crWarning" role="status">Supply limit exceeded by ${sum.points - force.supplyLimit} points.</p>` : ""}</section>
       ${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}<div class="crSectionHeading crRosterToolbar"><div><h2>Order of Battle</h2><span class="muted">${force.units.length} persistent unit records</span></div><div class="crActions"><button data-cr-action="add">+ Add units</button><button data-cr-action="game" ${!force.units.length ? "disabled" : ""}>Record game</button><button class="primaryAction" data-cr-action="play" ${!force.units.length ? "disabled" : ""}>${context?.hasActiveBattle?.(force.id) ? "Resume battle" : "Play battle"}</button></div></div>
       <div class="crFilters"><label>Find a unit<input type="search" data-cr-search value="${esc(search)}" placeholder="Name, unit type or rank"></label><div class="segmentedControl"><button data-cr-action="list" aria-pressed="${layout === "list"}" class="${layout === "list" ? "active" : ""}">List</button><button data-cr-action="cards" aria-pressed="${layout === "cards"}" class="${layout === "cards" ? "active" : ""}">Cards</button></div></div>
       <div class="crUnits ${layout === "cards" ? "crCards" : ""}">${units.map(unitRow).join("") || `<div class="crEmpty"><p>${force.units.length ? "No units match your search." : "Add units from the catalogue using the same builder as Lists."}</p><button data-cr-action="add">+ Browse units</button></div>`}</div>
@@ -313,22 +319,12 @@
   function newForce() {
     const saves = context.rosters();
     const factions = context.factions();
-    const dialog=modal("New Order of Battle", `${field("name","Force name","", "text")}<label>Start from<select name="source">${options([["","Empty force"],...saves.map(item=>[item.id,item.document.name || "Unnamed roster"])])}</select></label><p class="muted">Build your force from the unit catalogue, or copy a complete saved list with its equipment and unit names.</p><label>Faction for an empty force<select name="faction">${options(factions.map(item=>[item.id,item.label]))}</select></label>${K?`<div data-kin-choice hidden>${KU.faction({packs:[]})}</div>`:""}${field("supply","Supply limit",1000,"number")}`, "Create force", async data => {
+    modal("New Order of Battle", `${field("name","Force name","", "text")}<label>Start from<select name="source">${options([["","Empty force"],...saves.map(item=>[item.id,item.document.name || "Unnamed roster"])])}</select></label><p class="muted">Build your force from the unit catalogue, or copy a complete saved list with its equipment and unit names.</p><label>Faction for an empty force<select name="faction">${options(factions.map(item=>[item.id,item.label]))}</select></label>${field("supply","Supply limit",1000,"number")}`, "Create force", async data => {
       const source = saves.find(item=>item.id===data.get("source"));
       const faction = factions.find(item=>item.id===data.get("faction"));
       const force = M.createForce(source?.document || { faction: faction.faction, subfaction: faction.id }, { name: data.get("name").trim() || source?.document.name || "New Crusade", supplyLimit: data.get("supply") });
-      K?.configure(force,data.get("crusadeFaction")==="kroot");
       await commit(force); selectedId = force.id;
     });
-    if(K){
-      const update=()=>{
-        const d=new FormData(dialog.querySelector("form"));
-        const source=saves.find(s=>s.id===d.get("source"))?.document;
-        const pick=factions.find(s=>s.id===d.get("faction"));
-        dialog.querySelector("[data-kin-choice]").hidden=!K.tau({faction:source?.subfaction||source?.faction||pick?.id,builderDocument:source||pick});
-      };
-      dialog.addEventListener("change",update);update();
-    }
   }
   function importList() {
     const saves = context.rosters();
@@ -352,7 +348,7 @@
   function settings() {
     const force = selected();
     const packs = global.ArcadienCrusadeData?.packs || ["Core"];
-    const dialog=modal("Force details", `${field("name","Force name",force.name)}<p class="muted">Faction: ${esc(force.faction)}</p><div class="crFormGrid">${field("supply","Supply limit",force.supplyLimit,"number")}${field("rp","Requisition Points",force.requisitionPoints,"number")}</div>${K?.tau(force)?KU.faction(force):""}<fieldset><legend>Available Crusade books</legend>${packs.map(pack=>`<label class="crCheck"><input type="checkbox" name="pack" value="${esc(pack)}" ${force.packs.includes(pack) ? "checked" : ""} ${pack === "Core" ? "disabled" : ""}>${esc(pack)}</label>`).join("")}</fieldset><label>Force notes<textarea name="notes" rows="3">${esc(force.notes)}</textarea></label>`, "Save details", async data => {
+    const dialog=modal("Force details", `${field("name","Force name",force.name)}${K?.tau(force)?KU.faction(force):`<p class="muted">Faction: ${esc(forceLabel(force))}</p>`}<div class="crFormGrid">${field("supply","Supply limit",force.supplyLimit,"number")}${field("rp","Requisition Points",force.requisitionPoints,"number")}</div><fieldset><legend>Available Crusade books</legend>${packs.map(pack=>`<label class="crCheck"><input type="checkbox" name="pack" value="${esc(pack)}" ${force.packs.includes(pack) ? "checked" : ""} ${pack === "Core" ? "disabled" : ""}>${esc(pack)}</label>`).join("")}</fieldset><label>Force notes<textarea name="notes" rows="3">${esc(force.notes)}</textarea></label>`, "Save details", async data => {
       const next = M.clone(force); next.name = data.get("name").trim();
       if (!next.name) throw new Error("Enter a force name.");
       next.supplyLimit = M.count(data.get("supply"),"Supply limit"); next.requisitionPoints = M.count(data.get("rp"),"Requisition Points");
@@ -531,7 +527,6 @@
         if (action === "new") newForce();
         else if (action === "import-list") importList();
         else if (action === "open") { selectedId = button.dataset.force; search = ""; forceTab = "units"; refresh(); }
-        else if(action==="force-kroot"){forceTab="kroot";refresh();}
         else if (action === "force-units" || action === "force-faction") { forceTab = action === "force-units" ? "units" : "faction"; refresh(); }
         else if (action === "back") { selectedId = null; search = ""; refresh(); }
         else if (action === "settings") settings();
