@@ -4,6 +4,7 @@
   const M = global.ArcadienCrusadeModel;
   const E = global.ArcadienCrusadeEligibility;
   const W = global.ArcadienCrusadeWeapons;
+  const K=global.ArcadienKroot, KU=global.ArcadienKrootUI;
   const X = global.ArcadienCrusadeBookkeeping;
   const LOCAL_KEY = "arcadienOrdersOfBattleV1";
   const esc = value => String(value ?? "").replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
@@ -38,7 +39,7 @@
   let context = null, search = "", layout = "list", dialog = null, queue = Promise.resolve();
   let forceTab = "units", trackerUI = null, bookkeepingUI = null;
   function trackerTabs(force) {
-    return `<nav class="ctForceTabs" aria-label="Order of Battle tabs"><button data-cr-action="force-units" aria-pressed="${forceTab === "units"}">Units</button><button data-cr-action="force-faction" aria-pressed="${forceTab === "faction"}">${esc(global.ArcadienCrusadeTrackers?.schema(force).name || "Faction progression")}</button></nav>`;
+    return `<nav class="ctForceTabs" aria-label="Order of Battle tabs"><button data-cr-action="force-units" aria-pressed="${forceTab === "units"}">Units</button><button data-cr-action="force-faction" aria-pressed="${forceTab === "faction"}">${K?.army(force)?"Kroot · WD 504":esc(global.ArcadienCrusadeTrackers?.schema(force).name || "Faction progression")}</button>${K?.enabled(force)&&!K.army(force)?`<button data-cr-action="force-kroot" aria-pressed="${forceTab==="kroot"}">Kroot · WD 504</button>`:""}</nav>`;
   }
 
   const ready = (async () => {
@@ -155,7 +156,7 @@
     return `<div class="crSectionHeading"><div><span class="crEyebrow">YOUR FORCES, THEIR HISTORY</span><h1>Crusades</h1><p class="muted">A lasting Order of Battle. Every unit has a story.</p></div><div class="crActions"><button data-cr-action="import">Import backup</button><button data-cr-action="import-list">Import list as OoB</button><button class="primaryAction" data-cr-action="new">+ New Order of Battle</button></div></div>
       ${library.length ? `<div class="crForceGrid">${[...library].sort((a,b) => b.updatedAt.localeCompare(a.updatedAt)).map(force => {
         const sum = M.summary(force);
-        return `<button class="crForceCard" data-cr-action="open" data-force="${esc(force.id)}"><span class="crEyebrow">${esc(force.faction)}</span><h2>${esc(force.name)}</h2><span class="crForceSub">${force.units.length} units · ${sum.points} / ${force.supplyLimit} pts</span><span class="crSupply ${sum.points > force.supplyLimit ? "over" : ""}"><i style="width:${Math.min(100, sum.points / Math.max(1,force.supplyLimit) * 100)}%"></i></span><span class="crMiniMetrics"><span>${icon("star")} ${sum.xp} XP</span><span>${icon("honour")} ${sum.honours} honours</span><span>${icon("scar")} ${sum.scars} scars</span></span><span class="crForceFooter">${esc(force.packs.join(" · "))}<b>View force →</b></span></button>`;
+        return `<button class="crForceCard" data-cr-action="open" data-force="${esc(force.id)}"><span class="crEyebrow">${esc(force.faction)}</span><h2>${esc(force.name)}</h2><span class="crForceSub">${force.units.length} units · ${sum.points} / ${force.supplyLimit} pts</span><span class="crSupply ${sum.points > force.supplyLimit ? "over" : ""}"><i style="width:${Math.min(100, sum.points / Math.max(1,force.supplyLimit) * 100)}%"></i></span><span class="crMiniMetrics"><span>${icon("star")} ${sum.xp} XP</span><span>${icon("honour")} ${sum.honours} honours</span><span>${icon("scar")} ${sum.scars} scars</span></span><span class="crForceFooter">${K?.army(force)?"Kroot · ":""}${esc(force.packs.join(" · "))}<b>View force →</b></span></button>`;
       }).join("")}</div>` : `<div class="crEmpty">${icon("honour")}<h2>Your story starts here</h2><p>Create an Order of Battle from one of your saved lists, or start with an empty force.</p><p class="muted">Your units keep their names, ranks, honours and scars between games.</p><button class="primaryAction" data-cr-action="new">+ Create your first force</button></div>`}`;
   }
   function unitRow(unit) {
@@ -178,10 +179,11 @@
   }
   function renderForce(force) {
     const sum = M.summary(force);
-    if (forceTab === "faction" && trackerUI) return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><h1>${esc(force.name)}</h1><div class="crActions"><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(sum.points + " / " + force.supplyLimit,"Supply · pts")}${metric(force.requisitionPoints,"Requisition Points")}${metric(force.units.length,"Units")}</div></section>${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}${trackerUI.render(force)}`;
+    if(forceTab==="kroot"&&!K?.enabled(force))forceTab="units";
+    if ((forceTab === "faction" || forceTab==="kroot") && trackerUI) return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><h1>${esc(force.name)}</h1><div class="crActions"><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(sum.points + " / " + force.supplyLimit,"Supply · pts")}${metric(force.requisitionPoints,"Requisition Points")}${metric(force.units.length,"Units")}</div></section>${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}${K?.army(force)||forceTab==="kroot"?KU.render(force):trackerUI.render(force)}`;
     const query = search.trim().toLowerCase();
     const units = force.units.filter(unit => `${unit.name} ${unit.unitType} ${M.rankFor(unit.xp).name}`.toLowerCase().includes(query));
-    return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><div><h1>${esc(force.name)}</h1><p class="muted">${esc(force.packs.join(" · "))}</p></div><div class="crActions"><button data-cr-action="rules">Crusade rules</button><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(force.units.length,"Units")}${metric(`${sum.points} / ${force.supplyLimit}`,"Supply · pts")}${metric(sum.xp,"Total XP")}${metric(force.requisitionPoints,"Requisition Points")}${metric(sum.honours,"Honours & relics")}${metric(sum.scars,"Battle scars")}</div>${sum.points > force.supplyLimit ? `<p class="crWarning" role="status">Supply limit exceeded by ${sum.points - force.supplyLimit} points.</p>` : ""}</section>
+    return `<button class="crBack" data-cr-action="back">← All Crusades</button><section class="crForceHero"><span class="crEyebrow">LOCAL ORDER OF BATTLE · ${esc(force.faction)}</span><div class="crSectionHeading"><div><h1>${esc(force.name)}</h1><p class="muted">${K?.army(force)?"Kroot · ":""}${esc(force.packs.join(" · "))}</p></div><div class="crActions"><button data-cr-action="rules">Crusade rules</button><button data-cr-action="settings">Force details</button><button data-cr-action="export">Export backup</button></div></div><div class="crMetrics">${metric(force.units.length,"Units")}${metric(`${sum.points} / ${force.supplyLimit}`,"Supply · pts")}${metric(sum.xp,"Total XP")}${metric(force.requisitionPoints,"Requisition Points")}${metric(sum.honours,"Honours & relics")}${metric(sum.scars,"Battle scars")}</div>${sum.points > force.supplyLimit ? `<p class="crWarning" role="status">Supply limit exceeded by ${sum.points - force.supplyLimit} points.</p>` : ""}</section>
       ${trackerTabs(force)}${bookkeepingUI?.toolbar(force)||""}<div class="crSectionHeading crRosterToolbar"><div><h2>Order of Battle</h2><span class="muted">${force.units.length} persistent unit records</span></div><div class="crActions"><button data-cr-action="add">+ Add units</button><button data-cr-action="game" ${!force.units.length ? "disabled" : ""}>Record game</button><button class="primaryAction" data-cr-action="play" ${!force.units.length ? "disabled" : ""}>${context?.hasActiveBattle?.(force.id) ? "Resume battle" : "Play battle"}</button></div></div>
       <div class="crFilters"><label>Find a unit<input type="search" data-cr-search value="${esc(search)}" placeholder="Name, unit type or rank"></label><div class="segmentedControl"><button data-cr-action="list" aria-pressed="${layout === "list"}" class="${layout === "list" ? "active" : ""}">List</button><button data-cr-action="cards" aria-pressed="${layout === "cards"}" class="${layout === "cards" ? "active" : ""}">Cards</button></div></div>
       <div class="crUnits ${layout === "cards" ? "crCards" : ""}">${units.map(unitRow).join("") || `<div class="crEmpty"><p>${force.units.length ? "No units match your search." : "Add units from the catalogue using the same builder as Lists."}</p><button data-cr-action="add">+ Browse units</button></div>`}</div>
@@ -224,10 +226,11 @@
   function startBattle(draft = null) {
     const force = selected();
     if (context.hasActiveBattle(force.id)) return context.openBattle(force.id);
-    const current = modal("Muster for battle", `<p>Select the units you are bringing. Their equipment and Crusade upgrades will be copied into this game.</p>${field("pointsLimit","Battle size · pts",draft?.pointsLimit ?? force.supplyLimit,"number")}<fieldset><legend>Participating units</legend>${force.units.map(unit=>`<label class="crCheck"><input type="checkbox" name="unit" value="${esc(unit.id)}" ${!draft || draft.unitIds.includes(unit.id) ? "checked" : ""}><span><b>${esc(unit.name)}</b><small>${esc(unit.unitType)} · ${unit.points} pts · ${M.rankFor(unit.xp).name}</small></span></label>`).join("")}</fieldset><p class="crMusterTotal" role="status"></p>`, "Next: agendas", async data => {
+    const current = modal("Muster for battle", `<p>Select the units you are bringing. Their equipment and Crusade upgrades will be copied into this game.</p>${KU?.lord(force,draft)||""}${field("pointsLimit","Battle size · pts",draft?.pointsLimit ?? force.supplyLimit,"number")}<fieldset><legend>Participating units</legend>${force.units.map(unit=>`<label class="crCheck"><input type="checkbox" name="unit" value="${esc(unit.id)}" ${!draft || draft.unitIds.includes(unit.id) ? "checked" : ""}><span><b>${esc(unit.name)}</b><small>${esc(unit.unitType)} · ${unit.points} pts · ${M.rankFor(unit.xp).name}</small></span></label>`).join("")}</fieldset><p class="crMusterTotal" role="status"></p>`, "Next: agendas", async data => {
       const unitIds = data.getAll("unit"), pointsLimit = Number(data.get("pointsLimit"));
-      M.battleDocument(force, unitIds, [], {pointsLimit});
-      chooseBattleAgendas(unitIds, pointsLimit);
+      const warlord=data.get("warlord");
+      M.battleDocument(force, unitIds, [], {pointsLimit,warlord});
+      chooseBattleAgendas(unitIds, pointsLimit,[],warlord);
     });
     const update = () => {
       const data = new FormData(current.querySelector("form")), ids = new Set(data.getAll("unit"));
@@ -236,21 +239,22 @@
     };
     current.addEventListener("change", update); update();
   }
-  function chooseBattleAgendas(unitIds, pointsLimit, chosen = []) {
+  function chooseBattleAgendas(unitIds, pointsLimit, chosen = [], warlord=null) {
     const force = selected();
     const pages = [...E.agendaPages(force, unitIds, global.ArcadienCrusadeData),...E.crusadeBooks(force,global.ArcadienCrusadeData,unitIds)];
+    if(K?.enabled(force)&&force.units.some(u=>unitIds.includes(u.id)&&K.kroot(u)))pages.push({agendas:K.agendas});
     const agendas = [...pages.flatMap(page=>page.agendas), ...(force.agendas || [])];
     const grouped = new Map();
     for (const agenda of agendas) { const source = agenda.source || "Custom"; if(!grouped.has(source))grouped.set(source,[]);grouped.get(source).push(agenda); }
     const current = modal("Choose battle agendas", `<div class="crBattleBrief"><div><span class="crEyebrow">02 / BATTLE OBJECTIVES</span><strong>${esc(force.name)}</strong><small>${unitIds.length} units · ${pointsLimit} pt battle</small></div><span class="crSelectionCount" role="status">${chosen.length} selected</span></div>
-      <p class="crDialogIntro">Choose what your force will fight for. Review each agenda's conditions and your mission's allowance.</p>
+      ${KU?.setback(force)||""}<p class="crDialogIntro">Choose what your force will fight for. Review each agenda's conditions and your mission's allowance.</p>
       ${agendas.length ? [...grouped].map(([source,items])=>`<fieldset class="crAgendaGroup"><legend>${esc(source)} <span>${items.length}</span></legend><div class="crAgendaGrid">${items.map(agenda=>`<article class="crAgendaCard"><label class="crAgendaSelect"><input type="checkbox" name="agenda" value="${esc(agenda.id)}" ${chosen.includes(agenda.id)?"checked":""}><span><b>${esc(agenda.name)}</b><small>${agenda.conditional?"Special agenda · check conditions":agenda.edition?`${agenda.edition}th edition · ${agenda.pack ? "Campaign agenda" : "Faction agenda"}`:"Custom agenda"}</small></span>${icon("honour")}</label><details class="crAgendaReference"><summary>Rules &amp; XP <span class="crDisclosureArrow">⌄</span></summary><div class="crAgendaCardBody">${agenda.flavour?`<p class="crRuleFlavour">${esc(agenda.flavour)}</p>`:""}${formatRules(agenda.blocks,agenda.description)}${agenda.sourceUrl?`<a class="crSourceLink" href="${esc(agenda.sourceUrl)}" target="_blank" rel="noopener noreferrer">View source <span>↗</span></a>`:""}</div></details></article>`).join("")}</div></fieldset>`).join("") : `<p class="muted">No imported agenda table matches these units. Add a custom agenda below.</p>`}
       <details class="crCustomAgenda" ${agendas.length ? "" : "open"}><summary>+ Add a custom agenda</summary><div class="crCustomAgendaFields">${field("agendaName","Agenda name","")}<label>Source book / table<input name="agendaSource" placeholder="e.g. Tyrannic War · Agendas"></label><label>Rules / XP conditions<textarea name="agendaRules" rows="5"></textarea></label><button type="button" data-save-agenda>Save agenda &amp; select it</button></div></details>
       <p class="crEditionNote">Faction agendas use 10th-edition rules. Check compatibility with your game.</p><button type="button" class="crTextButton" data-muster-back>← Change participating units</button>`, "Continue to Play Mode", async data => {
       if (String(data.get("agendaName") || "").trim()) throw new Error("Save the new agenda before continuing.");
       const chosenAgendas = agendas.filter(item=>data.getAll("agenda").includes(item.id));
       if (!chosenAgendas.length) throw new Error("Choose at least one agenda for this battle.");
-      const document = M.battleDocument(force, unitIds, chosenAgendas, {pointsLimit});
+      const document = M.battleDocument(force, unitIds, chosenAgendas, {pointsLimit,warlord,check:data.get("check"),setback:data.get("setback")});
       for (const record of document.rosterEntries) {
         const unit = force.units.find(item=>item.id===record.instanceId);
         record.configured.weapons = W.profiles(unit);
@@ -259,7 +263,8 @@
     });
     current.classList.add("crAgendaDialog");
     current.addEventListener("change",()=>{current.querySelector(".crSelectionCount").textContent=`${new FormData(current.querySelector("form")).getAll("agenda").length} selected`;});
-    current.querySelector("[data-muster-back]").onclick = () => { closeDialog(); startBattle({unitIds,pointsLimit}); };
+    KU?.bindRisk(current,force);
+    current.querySelector("[data-muster-back]").onclick = () => { closeDialog(); startBattle({unitIds,pointsLimit,warlord}); };
     current.querySelector("[data-save-agenda]").onclick = async () => {
       const button = current.querySelector("[data-save-agenda]"); button.disabled = true;
       try {
@@ -268,13 +273,14 @@
         if (!name || !description) throw new Error("Give the agenda a name and its rules or XP conditions.");
         const next = M.clone(selected()), agenda = {id:M.uid(),name,description,source:String(data.get("agendaSource") || "Custom").trim() || "Custom"};
         next.agendas = [...(next.agendas || []), agenda]; next.updatedAt = new Date().toISOString();
-        await commit(next); chooseBattleAgendas(unitIds, pointsLimit, [...data.getAll("agenda"),agenda.id]); refresh();
+        await commit(next); chooseBattleAgendas(unitIds, pointsLimit, [...data.getAll("agenda"),agenda.id],warlord); refresh();
       } catch (error) { const target = current.querySelector(".crFormError"); target.hidden=false;target.textContent=error.message; button.disabled=false; }
     };
   }
   function factionCrusadeRules() {
     const force=selected(),data=global.ArcadienCrusadeData;
     const pages=[...E.crusadeBooks(force,data),...E.agendaPages(force,null,data)];
+    if(K?.enabled(force))pages.unshift(KU.reference(data));
     const entries=[];
     for(const page of pages)for(const section of page.sections){
       let entry=null;
@@ -289,7 +295,7 @@
     current.querySelector('[data-cr-cancel]').hidden=true;
     const show=index=>{
       const entry=entries[index],article=current.querySelector("[data-rule-reader]");
-      article.innerHTML=entry?`<header class="crReaderArticleHeader"><span class="crEyebrow">${esc(entry.faction)}</span><h3>${esc(entry.title)}</h3><span class="crEditionBadge">10th edition</span></header>${formatRules(entry.blocks,entry.description)}<a class="crSourceLink" href="${esc(entry.sourceUrl)}" target="_blank" rel="noopener noreferrer">Original source ↗</a>`:`<div class="crEmpty"><h3>No faction reference available</h3><p>No Crusade section is included for this force.</p></div>`;
+      article.innerHTML=entry?`<header class="crReaderArticleHeader"><span class="crEyebrow">${esc(entry.faction)}</span><h3>${esc(entry.title)}</h3><span class="crEditionBadge">10th edition</span></header>${formatRules(entry.blocks,entry.description)}${entry.sourceUrl?`<a class="crSourceLink" href="${esc(entry.sourceUrl)}" target="_blank" rel="noopener noreferrer">Original source ↗</a>`:""}`:`<div class="crEmpty"><h3>No faction reference available</h3><p>No Crusade section is included for this force.</p></div>`;
       article.scrollTop=0;
       for(const button of current.querySelectorAll('[data-reader-entry]'))button.setAttribute('aria-current',String(Number(button.dataset.readerEntry)===index));
     };
@@ -307,12 +313,22 @@
   function newForce() {
     const saves = context.rosters();
     const factions = context.factions();
-    modal("New Order of Battle", `${field("name","Force name","", "text")}<label>Start from<select name="source">${options([["","Empty force"],...saves.map(item=>[item.id,item.document.name || "Unnamed roster"])])}</select></label><p class="muted">Build your force from the unit catalogue, or copy a complete saved list with its equipment and unit names.</p><label>Faction for an empty force<select name="faction">${options(factions.map(item=>[item.id,item.label]))}</select></label>${field("supply","Supply limit",1000,"number")}`, "Create force", async data => {
+    const dialog=modal("New Order of Battle", `${field("name","Force name","", "text")}<label>Start from<select name="source">${options([["","Empty force"],...saves.map(item=>[item.id,item.document.name || "Unnamed roster"])])}</select></label><p class="muted">Build your force from the unit catalogue, or copy a complete saved list with its equipment and unit names.</p><label>Faction for an empty force<select name="faction">${options(factions.map(item=>[item.id,item.label]))}</select></label>${K?`<div data-kin-choice hidden>${KU.faction({packs:[]})}</div>`:""}${field("supply","Supply limit",1000,"number")}`, "Create force", async data => {
       const source = saves.find(item=>item.id===data.get("source"));
       const faction = factions.find(item=>item.id===data.get("faction"));
       const force = M.createForce(source?.document || { faction: faction.faction, subfaction: faction.id }, { name: data.get("name").trim() || source?.document.name || "New Crusade", supplyLimit: data.get("supply") });
+      K?.configure(force,data.get("crusadeFaction")==="kroot");
       await commit(force); selectedId = force.id;
     });
+    if(K){
+      const update=()=>{
+        const d=new FormData(dialog.querySelector("form"));
+        const source=saves.find(s=>s.id===d.get("source"))?.document;
+        const pick=factions.find(s=>s.id===d.get("faction"));
+        dialog.querySelector("[data-kin-choice]").hidden=!K.tau({faction:source?.subfaction||source?.faction||pick?.id,builderDocument:source||pick});
+      };
+      dialog.addEventListener("change",update);update();
+    }
   }
   function importList() {
     const saves = context.rosters();
@@ -336,12 +352,22 @@
   function settings() {
     const force = selected();
     const packs = global.ArcadienCrusadeData?.packs || ["Core"];
-    modal("Force details", `${field("name","Force name",force.name)}<p class="muted">Faction: ${esc(force.faction)}</p><div class="crFormGrid">${field("supply","Supply limit",force.supplyLimit,"number")}${field("rp","Requisition Points",force.requisitionPoints,"number")}</div><fieldset><legend>Available Crusade books</legend>${packs.map(pack=>`<label class="crCheck"><input type="checkbox" name="pack" value="${esc(pack)}" ${force.packs.includes(pack) ? "checked" : ""} ${pack === "Core" ? "disabled" : ""}>${esc(pack)}</label>`).join("")}</fieldset><label>Force notes<textarea name="notes" rows="3">${esc(force.notes)}</textarea></label>`, "Save details", async data => {
+    const dialog=modal("Force details", `${field("name","Force name",force.name)}<p class="muted">Faction: ${esc(force.faction)}</p><div class="crFormGrid">${field("supply","Supply limit",force.supplyLimit,"number")}${field("rp","Requisition Points",force.requisitionPoints,"number")}</div>${K?.tau(force)?KU.faction(force):""}<fieldset><legend>Available Crusade books</legend>${packs.map(pack=>`<label class="crCheck"><input type="checkbox" name="pack" value="${esc(pack)}" ${force.packs.includes(pack) ? "checked" : ""} ${pack === "Core" ? "disabled" : ""}>${esc(pack)}</label>`).join("")}</fieldset><label>Force notes<textarea name="notes" rows="3">${esc(force.notes)}</textarea></label>`, "Save details", async data => {
       const next = M.clone(force); next.name = data.get("name").trim();
       if (!next.name) throw new Error("Enter a force name.");
       next.supplyLimit = M.count(data.get("supply"),"Supply limit"); next.requisitionPoints = M.count(data.get("rp"),"Requisition Points");
-      next.packs = ["Core",...data.getAll("pack")]; next.notes = data.get("notes"); next.updatedAt = new Date().toISOString(); await commit(next);
+      next.packs = ["Core",...data.getAll("pack")]; if(K?.tau(next)){
+        if(context.hasActiveBattle?.(force.id)&&(K.army(force)!==(data.get("crusadeFaction")==="kroot")||K.enabled(next)!==K.enabled(force)))throw Error("Finish the active battle before changing Crusade faction or White Dwarf.");
+        if(!K.enabled(next)&&force.kroot?.active&&data.get("crusadeFaction")!=="kroot")throw Error("Finish or abandon the active Pact before disabling White Dwarf.");
+        K.configure(next,data.get("crusadeFaction")==="kroot");
+      }
+      next.notes = data.get("notes"); next.updatedAt = new Date().toISOString(); await commit(next);
     });
+    const choice=dialog.querySelector('[name="crusadeFaction"]'),wd=dialog.querySelector('[name="pack"][value="White Dwarf"]');
+    if(choice&&wd){
+      choice.onchange=()=>{if(choice.value==="kroot")wd.checked=true;};
+      wd.onchange=()=>{if(!wd.checked)choice.value="tau";};
+    }
   }
   function editUnit(unit) {
     const force = selected();
@@ -384,13 +410,13 @@
       if(kind==="weapon"){weaponUnit(unit);return;}
       const packSelect=current.querySelector('[name="pack"]'), oldPack=packSelect.value;
       const availableSources=[...force.packs,"Faction"].filter(pack=>candidates.some(record=>record.kind===kind && record.pack===pack));
-      packSelect.innerHTML=options(availableSources.map(pack=>[pack,pack==="Faction"?"Unit faction":pack]),oldPack);
+      packSelect.innerHTML=options([["","All enabled sources"],...availableSources.map(pack=>[pack,pack==="Faction"?"Unit faction":pack])],oldPack);
       const pack=packSelect.value;
       current.querySelector('[data-cr-rarity]').hidden=kind!=="relic";
       const rarity=current.querySelector('[name="rarity"]').value;
       const includeRestricted=current.querySelector('[name="restricted"]').checked;
       const query = current.querySelector('[name="query"]').value.toLowerCase();
-      const scoped=candidates.filter(item=>item.kind===kind && item.pack===pack && (kind!=="relic" || !rarity || item.rarity===rarity));
+      const scoped=candidates.filter(item=>item.kind===kind && (pack ? item.pack===pack : availableSources.includes(item.pack)) && (kind!=="relic" || !rarity || item.rarity===rarity));
       const visible=scoped.filter(item=>includeRestricted || item.eligibility.status!=="restricted");
       const tableSelect=current.querySelector('[name="table"]'), oldTable=tableSelect.value;
       const tables=[...new Set(visible.map(item=>E.tableLabel(item,catalog)))].sort();
@@ -492,6 +518,8 @@
     const section = root.querySelector(".crusades");
     if (!section) return;
     section.onclick = async event => {
+      const kin=event.target.closest("[data-kroot]");
+      if(kin?.dataset.kroot&&KU){if(context.hasActiveBattle?.(selectedId))return global.alert("Finish the active battle first.");KU.handle(selected(),kin.dataset.kroot,modal,commit);return;}
       const bookkeepingButton=event.target.closest("[data-cb-action]");
       if(bookkeepingButton&&bookkeepingUI){try{await bookkeepingUI.handle(bookkeepingButton);}catch(error){global.alert(error.message);}return;}
       const trackerButton = event.target.closest("[data-ct-action], [data-dg-action]");
@@ -503,6 +531,7 @@
         if (action === "new") newForce();
         else if (action === "import-list") importList();
         else if (action === "open") { selectedId = button.dataset.force; search = ""; forceTab = "units"; refresh(); }
+        else if(action==="force-kroot"){forceTab="kroot";refresh();}
         else if (action === "force-units" || action === "force-faction") { forceTab = action === "force-units" ? "units" : "faction"; refresh(); }
         else if (action === "back") { selectedId = null; search = ""; refresh(); }
         else if (action === "settings") settings();

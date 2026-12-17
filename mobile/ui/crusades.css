@@ -145,6 +145,25 @@ html[data-custom-theme="true"] .crusades,html[data-custom-theme="true"] .crDialo
 .crHistory{padding:13px 14px;border:1px solid var(--cr-line);border-radius:8px;background:var(--cr-panel)}.crNotes{padding:15px;border:1px solid var(--cr-line);border-left:3px solid var(--cr-accent);border-radius:7px;background:var(--cr-panel)}
 .playCrusadeAgenda .crRuleContent{padding:16px;border:1px solid #40515d;border-radius:8px;background:#152027;margin:16px 0}.playCrusadeAgenda .playAgendaTallies{padding:14px;border:1px solid #40515d;border-radius:8px;background:#1c2932}.playCrusadeAgenda summary{padding:5px 0}.playAgendaTallies input{min-height:40px;border:1px solid #4c6270;border-radius:7px;background:#121c22;color:#fff;padding:8px;text-align:center}
 
+.crKin {display:grid;gap:12px;margin-top:16px;line-height:1.55}
+.crKin :is(h2,h3,p){margin:0}
+.crKin progress{width:100%;accent-color:var(--cr-accent)}
+.crKin details{padding:12px;background:var(--cr-raised);border-radius:8px}
+.crKin summary{cursor:pointer;font-weight:700}
+.crKin button{justify-self:start}
+.crKin li{margin-block:8px}
+.crKin details p{margin-top:10px}
+
+/* Cover Chromium's pale inactive list selection when focus moves to a filter. */
+@media (forced-colors: none) {
+  .crDialog select[name="award"] option:checked {
+    background-color: #165768;
+    box-shadow: inset 0 0 0 100vmax #165768;
+    color: #fff;
+    -webkit-text-fill-color: #fff;
+  }
+}
+
 @media(max-width:700px){
  .crAgendaGrid{grid-template-columns:1fr}.crAgendaSelect b{font-size:14px}.crDialog{width:calc(100% - 20px);border-radius:12px}.crDialog>form{max-height:calc(100dvh - 24px)}.crDialog>form>header{padding:19px 18px 16px}.crDialog>form>header h2{font-size:22px}.crDialogBody{padding:18px;gap:18px}.crDialog>form>footer{padding:13px 18px;gap:8px}.crDialog>form>footer button{font-size:12px;padding:10px 12px}.crBattleBrief{padding:14px;gap:12px}.crBattleBrief strong{font-size:16px}.crSelectionCount{font-size:10px;padding:6px}
  .crReader{display:block;height:auto;min-height:0}.crReferenceDialog .crDialogBody{overflow:auto}.crReaderNav{padding:15px 16px;gap:12px;border-right:0;border-bottom:1px solid var(--cr-line)}.crReaderNav>.crEyebrow{padding:0}.crReaderSearch{padding:0}.crReaderNav nav{display:flex;overflow-x:auto;overflow-y:hidden;gap:7px;padding:0 0 5px;scroll-snap-type:x proximity}.crReaderNav nav>button{flex:0 0 158px;min-height:64px;scroll-snap-align:start}.crReaderArticle{overflow:visible;padding:22px 18px}.crReaderArticleHeader h3{font-size:23px}.crRuleContent{font-size:13px;line-height:1.75}.crRuleBoxBody{padding:14px}.crRuleTable th,.crRuleTable td{padding:9px 10px;font-size:11px}.crServiceRecord{padding:13px 8px;gap:0}.crServiceRecord .crMetric{padding:0 8px}.crServiceRecord .crMetric strong{font-size:18px}.crServiceRecord .crMetric small{font-size:8px}.crUnitBody{padding:14px}.crDatasheet,.crUnitRecords{padding:14px}.crWeaponTable th,.crWeaponTable td{padding:10px 8px}

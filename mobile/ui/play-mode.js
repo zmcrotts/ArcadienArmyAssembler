@@ -750,7 +750,8 @@
   function renderCrusadeAgendas() {
     const crusade = session.roster.crusade;
     if (!crusade) return "";
-    return `<section class="playCrusadeAgendas"><header><small>CRUSADE · ${escapeHtml(crusade.forceName)}</small><h2>Battle agendas</h2></header><p>Track each unit's tally and notes. Confirm XP in the Order of Battle after the game.</p>${(crusade.agendas || []).map(agenda => {
+    const pact=crusade.pact,K=window.ArcadienKroot;
+    return `<section class="playCrusadeAgendas"><header><small>CRUSADE · ${escapeHtml(crusade.forceName)}</small><h2>Battle agendas</h2></header>${pact&&K?`<p><b>${escapeHtml(K.tables.task[pact.task-1])} · ${pact.points}/${K.target(pact)}</b> · ${escapeHtml(K.setbacks[pact.setback-1]||"No setback")}</p>`:""}<p>Track each unit's tally and notes. Confirm XP in the Order of Battle after the game.</p>${(crusade.agendas || []).map(agenda => {
       const progress = session.agendaProgress?.[agenda.id] || {}, disabled = session.status === "final" ? "disabled" : "";
       return `<details class="playCrusadeAgenda"><summary>${escapeHtml(agenda.name)}<small>${escapeHtml(agenda.source || "Custom")}</small></summary>${window.ArcadienCrusades?.formatRules ? window.ArcadienCrusades.formatRules(agenda.blocks,agenda.description) : `<p>${escapeHtml(agenda.description)}</p>`}<div class="playAgendaTallies">${(crusade.units || []).map(unit=>`<label>${escapeHtml(unit.name)}<input aria-label="${escapeHtml(agenda.name)} tally for ${escapeHtml(unit.name)}" type="number" min="0" max="1000000" step="1" value="${Number(progress.tallies?.[unit.id] || 0)}" data-agenda="${escapeHtml(agenda.id)}" data-agenda-unit="${escapeHtml(unit.id)}" ${disabled}></label>`).join("")}</div><label>Agenda notes<textarea data-agenda="${escapeHtml(agenda.id)}" data-agenda-notes ${disabled}>${escapeHtml(progress.notes || "")}</textarea></label></details>`;
     }).join("")}</section>`;

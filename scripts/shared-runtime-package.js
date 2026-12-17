@@ -16,6 +16,7 @@ const SHARED_RUNTIME_FILES = Object.freeze([
   ["src/domain/crusade.js", "domain/crusade.js"],
   ["src/domain/crusade-trackers.js", "domain/crusade-trackers.js"],
   ["src/domain/crusade-death-guard.js", "domain/crusade-death-guard.js"],
+  ["src/domain/crusade-kroot.js", "domain/crusade-kroot.js"],
   ["src/domain/crusade-bookkeeping.js", "domain/crusade-bookkeeping.js"],
   ["src/domain/crusade-eligibility.js", "domain/crusade-eligibility.js"],
   ["src/domain/crusade-weapons.js", "domain/crusade-weapons.js"],

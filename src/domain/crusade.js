@@ -114,10 +114,12 @@
     }
     result.updatedAt = new Date().toISOString();
     const bookkeeping = global.ArcadienCrusadeBookkeeping || (typeof require === "function" ? require("./crusade-bookkeeping") : null);
+    krootRules()?.recruits(force,result);
     bookkeeping?.reconcileBuilder(force, result);
     const validated=validateForce(result);
     return bookkeeping?.recordBuilder(force, validated) || validated;
   }
+  const krootRules=()=>global.ArcadienKroot || (typeof require==="function"?require("./crusade-kroot"):null);
   function battleDocument(force, unitIds, agendas = [], options = {}) {
     const selected = new Set(unitIds);
     if (!selected.size || selected.size !== unitIds.length || unitIds.some(id => !force.units.some(unit => unit.id === id))) throw new Error("Select at least one available unit, without duplicates.");
@@ -152,6 +154,7 @@
       document.crusade.extraCrusadePoints = trackers.blessingClaims(force).filter(b=>b.claims.length).length;
       document.crusade.deathGuard = {duration:pathogen.duration,potency:pathogen.potency,properties:pathogen.properties.map(p=>({id:p.definition.id,name:p.definition.name,effect:p.definition.effect,drawback:p.definition.drawback,suppressed:Boolean(p.record.values.suppressed)})),blessings:trackers.blessingClaims(force).filter(b=>b.claims.length).map(b=>({id:b.id,name:b.name,description:b.description})),temporaryTraits:force.units.filter(u=>selected.has(u.id)&&u.deathGuard?.temporaryTrait).map(u=>({unitId:u.id,...clone(u.deathGuard.temporaryTrait)}))};
     }
+    krootRules()?.muster(force,document,options);
     if (agendas.some(item => !item.id || !String(item.name || "").trim() || typeof item.description !== "string") || new Set(agendas.map(item => item.id)).size !== agendas.length) throw new Error("Select valid, distinct agendas.");
     return document;
   }
@@ -240,6 +243,7 @@
     for (const battle of value.battles || []) if (!battle || !["Victory", "Defeat", "Draw"].includes(battle.result)
       || !Number.isFinite(Date.parse(battle.date)) || !Array.isArray(battle.unitIds)
       || !battle.unitIds.every(id => ids.has(id))) throw new Error("The game history contains an invalid record.");
+    if(value.kroot) krootRules()?.validate(value);
     if (value.bookkeeping || value.requisitions || value.battles?.some(b=>b.snapshot) || [...value.units,...(value.retiredUnits||[])].some(u=>u.progression)) {
       const bookkeeping=global.ArcadienCrusadeBookkeeping||(typeof require==="function"?require("./crusade-bookkeeping"):null);
       bookkeeping?.validate(value);
@@ -249,7 +253,7 @@
   function summary(force) {
     const extra=deathGuardRules(force)?(global.ArcadienCrusadeTrackers||(typeof require==="function"?require("./crusade-trackers"):null))?.blessingClaims(force).filter(b=>b.claims.length).length||0:0;
     return force.units.reduce((sum, unit) => {
-      sum.points += unit.points; sum.xp += unit.xp;
+      if(!unit.fabledHunter) sum.points += unit.points; sum.xp += unit.xp;
       sum.honours += unit.awards.filter(item => item.kind !== "scar").length;
       sum.scars += unit.awards.filter(item => item.kind === "scar").length;
       sum.crusadePoints += unit.awards.reduce((points, award) => points + Number(award.crusadePoints || 0), 0);

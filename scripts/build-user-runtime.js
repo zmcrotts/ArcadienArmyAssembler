@@ -21,6 +21,7 @@ const FILES = [
   ["mobile/ui/crusade-trackers-ui.js", "crusade-trackers-ui.js"],
   ["mobile/ui/crusade-death-guard-ui.js", "crusade-death-guard-ui.js"],
   ["mobile/ui/view-state.js", "view-state.js"],
+  ["mobile/ui/crusade-kroot-ui.js", "crusade-kroot-ui.js"],
   ["mobile/ui/crusade-bookkeeping-ui.js", "crusade-bookkeeping-ui.js"],
   ["mobile/ui/crusades.css", "crusades.css"],
   ["mobile/ui/app.webmanifest", "app.webmanifest"],
@@ -43,6 +44,7 @@ function buildIndex() {
     .replace('../../src/domain/crusade.js?v=1', 'domain/crusade.js?v=1')
     .replace('../../src/domain/crusade-trackers.js?v=1', 'domain/crusade-trackers.js?v=1')
     .replace('../../src/domain/crusade-death-guard.js?v=1', 'domain/crusade-death-guard.js?v=1')
+    .replace('../../src/domain/crusade-kroot.js?v=1', 'domain/crusade-kroot.js?v=1')
     .replace('../../src/domain/crusade-bookkeeping.js?v=1', 'domain/crusade-bookkeeping.js?v=1')
     .replace('../../src/domain/crusade-eligibility.js?v=1', 'domain/crusade-eligibility.js?v=1')
     .replace('../../src/domain/crusade-weapons.js?v=1', 'domain/crusade-weapons.js?v=1')

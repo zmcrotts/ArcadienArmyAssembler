@@ -5525,7 +5525,10 @@ function getTotalPoints() {
 }
 
 function getTotalPointsUncached() {
-  const unitPoints = rosterWithPoints().reduce((sum, entry) => sum + entry.points, 0);
+  const unitPoints = rosterWithPoints().reduce((sum, entry) => {
+    const temporary = crusadeEditorId && window.ArcadienCrusades?.unitRecord(crusadeEditorId, entry.instanceId)?.fabledHunter;
+    return sum + (temporary ? 0 : entry.points);
+  }, 0);
   const optionPoints = currentArmyDefinition()
     ? armyEngine.calculateArmyOptionPoints(currentArmyDefinition(), armyState)
     : 0;
